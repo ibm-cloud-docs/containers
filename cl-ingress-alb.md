@@ -246,7 +246,7 @@ Review the version history for Ingress ALB.
 ### 02 December 2025, Version 1.12.1 - 1.12.1_301902064_iks
 {: #cl-ingress-alb-1121_301902064_iks}
 
-- Resolves the following CVEs: [CVE-2024-58251](https://nvd.nist.gov/vuln/detail/cve-2024-58251){: external}, [CVE-2025-46394](https://nvd.nist.gov/vuln/detail/cve-2025-46394){: external}, [CVE-2025-31133](https://nvd.nist.gov/vuln/detail/cve-2025-31133){: external}, [CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565){: external}, and [CVE-2025-52881](https://nvd.nist.gov/vuln/detail/cve-2025-52881){: external}.
+- Resolves the following CVEs: [CVE-2024-58251](https://nvd.nist.gov/vuln/detail/cve-2024-58251){: external}, [CVE-2025-46394](https://nvd.nist.gov/vuln/detail/cve-2025-46394){: external}, [CVE-2025-31133](https://nvd.nist.gov/vuln/detail/cve-2025-31133){: external}, CVE-2025-52565, and [CVE-2025-52881](https://nvd.nist.gov/vuln/detail/cve-2025-52881){: external}.
 
 
 ### 17 November 2025, Version 1.12.1 - 1.12.1_297379442_iks
@@ -380,7 +380,7 @@ Review the version history for Ingress ALB.
 ### 02 December 2025, Version 1.13.2 - 1.13.2_301309576_iks
 {: #cl-ingress-alb-1132_301309576_iks}
 
-- Resolves the following CVEs: [CVE-2024-58251](https://nvd.nist.gov/vuln/detail/cve-2024-58251){: external}, [CVE-2025-46394](https://nvd.nist.gov/vuln/detail/cve-2025-46394){: external}, [CVE-2025-31133](https://nvd.nist.gov/vuln/detail/cve-2025-31133){: external}, [CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565){: external}, and [CVE-2025-52881](https://nvd.nist.gov/vuln/detail/cve-2025-52881){: external}.
+- Resolves the following CVEs: [CVE-2024-58251](https://nvd.nist.gov/vuln/detail/cve-2024-58251){: external}, [CVE-2025-46394](https://nvd.nist.gov/vuln/detail/cve-2025-46394){: external}, [CVE-2025-31133](https://nvd.nist.gov/vuln/detail/cve-2025-31133){: external}, CVE-2025-52565, and [CVE-2025-52881](https://nvd.nist.gov/vuln/detail/cve-2025-52881){: external}.
 
 
 ### 17 November 2025, Version 1.13.2 - 1.13.2_297386853_iks
@@ -420,7 +420,7 @@ Review the version history for Ingress ALB.
 ### 02 December 2025, Version 1.11.2 - 1.11.2_301599557_iks
 {: #cl-ingress-alb-1112_301599557_iks}
 
-- Resolves the following CVEs: [CVE-2024-58251](https://nvd.nist.gov/vuln/detail/cve-2024-58251){: external}, [CVE-2025-46394](https://nvd.nist.gov/vuln/detail/cve-2025-46394){: external}, [CVE-2025-31133](https://nvd.nist.gov/vuln/detail/cve-2025-31133){: external}, [CVE-2025-52565](https://nvd.nist.gov/vuln/detail/CVE-2025-52565){: external}, and [CVE-2025-52881](https://nvd.nist.gov/vuln/detail/cve-2025-52881){: external}.
+- Resolves the following CVEs: [CVE-2024-58251](https://nvd.nist.gov/vuln/detail/cve-2024-58251){: external}, [CVE-2025-46394](https://nvd.nist.gov/vuln/detail/cve-2025-46394){: external}, [CVE-2025-31133](https://nvd.nist.gov/vuln/detail/cve-2025-31133){: external}, CVE-2025-52565, and [CVE-2025-52881](https://nvd.nist.gov/vuln/detail/cve-2025-52881){: external}.
 
 
 ### 17 November 2025, Version 1.11.2 - 1.11.2_297368181_iks
