@@ -7723,17 +7723,19 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [30 April 2026, Version 1.28 - 1.28.6](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1286)
 
-* [Unsupported: Version 1.27](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.27)
+* [Version 1.27](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.27)
 
     * [28 April 2026, Version 1.27 - 1.27.9](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1279)
 
     * [27 March 2026, Version 1.27 - 1.27.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1278)
 
-* [Unsupported: Version 1.26](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.26)
+* [Version 1.26](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.26)
 
     * [21 January 2026, Version 1.26 - 1.26.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1268)
 
     * [15 December 2025, Version 1.26 - 1.26.6](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1266)
+
+    * [21 January 2025, Version 1.26 - 1.26.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1268)
 
 * [Unsupported: Version 1.25](/docs/containers?topic=containers-cl-add-ons-istio#v125)
 
@@ -7742,6 +7744,76 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Unsupported: Version 1.24](/docs/containers?topic=containers-cl-add-ons-istio#v124)
 
     * [26 September 2025, Version 1.24.6](/docs/containers?topic=containers-cl-add-ons-istio#1246)
+
+* [Unsupported: Version 1.23](/docs/containers?topic=containers-cl-add-ons-istio#v123)
+
+    * [29 April 2025, Version 1.23.6](/docs/containers?topic=containers-cl-add-ons-istio#1236)
+
+    * [4 March 2025, Version 1.23.5](/docs/containers?topic=containers-cl-add-ons-istio#1235)
+
+    * [20 September 2024, Version 1.23.1](/docs/containers?topic=containers-cl-add-ons-istio#1231)
+
+* [Unsupported: Version 1.22](/docs/containers?topic=containers-cl-add-ons-istio#v122)
+
+    * [20 August 2024, Version 1.22.3](/docs/containers?topic=containers-cl-add-ons-istio#1223)
+
+    * [18 August 2024, Version 1.22.4](/docs/containers?topic=containers-cl-add-ons-istio#1224)
+
+    * [21 June 2024, Version 1.22.1](/docs/containers?topic=containers-cl-add-ons-istio#1221)
+
+    * [3 Dec 2024, Version 1.22.6](/docs/containers?topic=containers-cl-add-ons-istio#1226)
+
+    * [9 Oct 2024, Version 1.22.5](/docs/containers?topic=containers-cl-add-ons-istio#1225)
+
+* [Unsupported: Version 1.21](/docs/containers?topic=containers-cl-add-ons-istio#v121)
+
+    * [20 August 2024, Version 1.21.5](/docs/containers?topic=containers-cl-add-ons-istio#1215)
+
+    * [19 June 2024, Version 1.21.3](/docs/containers?topic=containers-cl-add-ons-istio#1213)
+
+    * [8 May 2024, Version 1.21.2](/docs/containers?topic=containers-cl-add-ons-istio#1212)
+
+    * [26 April 2024, Version 1.21.1](/docs/containers?topic=containers-cl-add-ons-istio#1211)
+
+    * [9 Oct 2024, Version 1.21.6](/docs/containers?topic=containers-cl-add-ons-istio#1216)
+
+* [Unsupported: Version 1.20](/docs/containers?topic=containers-cl-add-ons-istio#v120)
+
+    * [20 August 2024, Version 1.20.8](/docs/containers?topic=containers-cl-add-ons-istio#1208)
+
+    * [19 June 2024, Version 1.20.7](/docs/containers?topic=containers-cl-add-ons-istio#1207)
+
+    * [8 May 2024, Version 1.20.6](/docs/containers?topic=containers-cl-add-ons-istio#1206)
+
+    * [24 April 2024, Version 1.20.5](/docs/containers?topic=containers-cl-add-ons-istio#1205)
+
+    * [03 April 2024, Version 1.20.4](/docs/containers?topic=containers-cl-add-ons-istio#1204)
+
+    * [06 March 2024, Version 1.20.3](/docs/containers?topic=containers-cl-add-ons-istio#1203)
+
+    * [07 February 2024, Version 1.20.2](/docs/containers?topic=containers-cl-add-ons-istio#1202)
+
+    * [10 January 2024, Version 1.20.1](/docs/containers?topic=containers-cl-add-ons-istio#1201)
+
+    * [7 December 2023, Version 1.20.0](/docs/containers?topic=containers-cl-add-ons-istio#1200)
+
+* [Unsupported: Version 1.19](/docs/containers?topic=containers-cl-add-ons-istio#v119)
+
+    * [24 April 2024, Version 1.19.9](/docs/containers?topic=containers-cl-add-ons-istio#1199)
+
+    * [03 April 2024, Version 1.19.8](/docs/containers?topic=containers-cl-add-ons-istio#1198)
+
+    * [06 March 2024, Version 1.19.7](/docs/containers?topic=containers-cl-add-ons-istio#1197)
+
+    * [07 February 2024, Version 1.19.6](/docs/containers?topic=containers-cl-add-ons-istio#1196)
+
+    * [10 January 2024, Version 1.19.5](/docs/containers?topic=containers-cl-add-ons-istio#1195)
+
+    * [5 December 2023, Version 1.19.4](/docs/containers?topic=containers-cl-add-ons-istio#1194)
+
+    * [07 February 2024, Version 1.18.7](/docs/containers?topic=containers-cl-add-ons-istio#1187)
+
+    * [10 January 2024, Version 1.18.6](/docs/containers?topic=containers-cl-add-ons-istio#1186)
 
 [Cluster autoscaler add-on version change log](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler)
 
