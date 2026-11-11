@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-10"
+lastupdated: "2026-11-11"
 
 
 keywords: change log, version history, Ingress ALB

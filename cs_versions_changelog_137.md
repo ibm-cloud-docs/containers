@@ -3,7 +3,7 @@
 copyright:
   years: 2026, 2026
 
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-10"
 
 
 keywords: change log, version history, 1.37
@@ -64,7 +64,7 @@ CoreDNS v1.14.7
 
 
 etcd v3.6.15
-:   See the [etcd release notes](https://github.com/coreos/etcd/releases/v3.6.15){: external}.
+:   See the [etcd release notes](https://github.com/etcd-io/etcd/releases/v3.6.15){: external}.
 
 
 IBM Cloud Block Storage driver and plug-in v2.5.29
@@ -96,7 +96,7 @@ Kubernetes add-on resizer 1.8.24
 
 
 Kubernetes Metrics Server v0.9.0
-:   See the [Kubernetes Metrics Server release notes](https://github.com/kubernetes-incubator/metrics-server/releases/tag/v0.9.0){: external}.
+:   See the [Kubernetes Metrics Server release notes](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.0){: external}.
 
 
 Kubernetes snapshot controller v8.6.0
