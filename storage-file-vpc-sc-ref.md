@@ -63,7 +63,7 @@ kubectl get sc CLASS
 ## Storage classes for OpenShift Virtualization
 {: #storage-file-vpc-sc-ocpvirt}
 
-The following storage classes are supported for {{site.data.keyword.openshiftshort}} Virtualization. For more information about {{site.data.keyword.openshiftshort}} Virtualization, see [File Storage for VPC with virtualization](https://cloud.ibm.com/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
+The following storage classes are supported for {{site.data.keyword.openshiftshort}} Virtualization. For an overview of {{site.data.keyword.openshiftshort}} Virtualization, see [Getting started with {{site.data.keyword.openshiftshort}} Virtualization](https://cloud.ibm.com/docs/openshift?topic=openshift-virt-overview). For details about using {{site.data.keyword.filestorage_vpc_short}} with virtualization, see [File Storage for VPC with virtualization](https://cloud.ibm.com/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
 
 | Name | Description | Generation |
 | --- | --- | --- |
