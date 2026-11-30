@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-11-30"
 
 
 keywords: kubernetes
@@ -269,7 +269,7 @@ If you have a GPU machine type, you can speed up the processing time required fo
 
 
 
-**Important driver changes starting with Kubernetes version 1.36**: IBM Cloud Kubernetes Service no longer installs NVIDIA GPU drivers on worker nodes with GPUs starting from Kubernetes version 1.36. If you plan to run GPU workloads on version 1.36 or later clusters, you must manage GPU driver installation and lifecycle on your own worker nodes. For clusters running version 1.35 or earlier, IBM-provided GPU drivers continue to be available. For migration guidance, see [Migrating to self-managed NVIDIA GPU drivers](#gpu-migrate-136).
+**Important driver changes starting with Kubernetes version 1.36**: IBM Cloud Kubernetes Service no longer installs NVIDIA GPU drivers on worker nodes with GPUs starting from Kubernetes version 1.36. If you plan to run GPU workloads on version 1.36 or later clusters, you must manage GPU driver installation and lifecycle on your own worker nodes. For clusters running version 1.35 or earlier, IBM-provided GPU drivers continue to be available. For installation and migration guidance, see [Installing NVIDIA GPU drivers on Kubernetes 1.36 and later](#gpu-migrate-136).
 {: important}
 
 
@@ -459,10 +459,10 @@ Now that you deployed a test GPU workload, you might want to set up your cluster
 
 
 
-## Migrating to self-managed NVIDIA GPU drivers
+## Installing self-managed NVIDIA GPU drivers
 {: #gpu-migrate-136}
 
-For detailed guidance on migrating from IBM-provided GPU drivers to self-managed drivers when upgrading to Kubernetes version 1.36, see [Migrating to self-managed NVIDIA GPU drivers for Kubernetes 1.36](/docs/containers?topic=containers-gpu-migrate-136).
+For guidance on installing GPU drivers on new clusters that run Kubernetes version 1.36 or later, and on migrating from IBM-provided GPU drivers when you upgrade from version 1.35 or earlier, see [Installing NVIDIA GPU drivers on Kubernetes 1.36 and later](/docs/containers?topic=containers-gpu-migrate-136).
 
 
 

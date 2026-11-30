@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-11-30"
 
 
 keywords: kubernetes, containers, 136, version 136, 136 update actions
@@ -77,7 +77,7 @@ Kubernetes Dashboard is deprecated
 :   The open source Kubernetes Dashboard is deprecated and archived. The Kubernetes Dashboard is no longer installed on newly provisioned clusters and is removed from clusters on earlier versions when you upgrade to 1.36. [The Headlamp add-on](/docs/containers?topic=containers-headlamp-addon) is available as a replacement Kubernetes UI.
 
 NVIDIA GPU drivers no longer automatically installed
-:   Starting with Kubernetes version 1.36, {{site.data.keyword.containerlong_notm}} no longer automatically installs NVIDIA GPU drivers on GPU worker nodes. You must install and manage GPU drivers yourself to run GPU workloads. For more information, see [Migrating to self-managed GPU drivers](/docs/containers?topic=containers-gpu-migrate-136).
+:   Starting with Kubernetes version 1.36, {{site.data.keyword.containerlong_notm}} no longer automatically installs NVIDIA GPU drivers on GPU worker nodes. You must install and manage GPU drivers yourself to run GPU workloads. For more information, see [Installing NVIDIA GPU drivers on Kubernetes 1.36 and later](/docs/containers?topic=containers-gpu-migrate-136).
 
 ### Update before master
 {: #before-master-136}
