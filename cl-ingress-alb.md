@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-30"
 
 
 keywords: change log, version history, Ingress ALB
@@ -421,6 +421,19 @@ Review the version history for Ingress ALB.
 - Resolves the following CVEs: [CVE-2026-33811](https://nvd.nist.gov/vuln/detail/cve-2026-33811){: external}, [CVE-2026-39823](https://nvd.nist.gov/vuln/detail/cve-2026-39823){: external}, [CVE-2026-39820](https://nvd.nist.gov/vuln/detail/cve-2026-39820){: external}, [CVE-2026-33814](https://nvd.nist.gov/vuln/detail/cve-2026-33814){: external}, [CVE-2026-39836](https://nvd.nist.gov/vuln/detail/cve-2026-39836){: external}, [CVE-2026-39825](https://nvd.nist.gov/vuln/detail/cve-2026-39825){: external}, [CVE-2026-42499](https://nvd.nist.gov/vuln/detail/cve-2026-42499){: external}, and [CVE-2026-39826](https://nvd.nist.gov/vuln/detail/cve-2026-39826){: external}.
 
 
+## Version 1.15.16
+{: #cl-ingress-alb-1.15.16}
+
+
+### 25 November 2026, Version 1.15.16 - 1.15.16_386696069_iks
+{: #cl-ingress-alb-11516_386696069_iks}
+
+[Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-93479](https://nvd.nist.gov/vuln/detail/cve-2026-93479){: external}, [CVE-2026-97205](https://nvd.nist.gov/vuln/detail/cve-2026-97205){: external}, [CVE-2026-95101](https://nvd.nist.gov/vuln/detail/cve-2026-95101){: external}, [CVE-2026-40460](https://nvd.nist.gov/vuln/detail/cve-2026-40460){: external}, [CVE-2026-40701](https://nvd.nist.gov/vuln/detail/cve-2026-40701){: external}, [CVE-2026-42934](https://nvd.nist.gov/vuln/detail/cve-2026-42934){: external}, [CVE-2026-56434](https://nvd.nist.gov/vuln/detail/cve-2026-56434){: external}, [CVE-2026-97629](https://nvd.nist.gov/vuln/detail/cve-2026-97629){: external}, [CVE-2026-1642](https://nvd.nist.gov/vuln/detail/cve-2026-1642){: external}, [CVE-2026-60005](https://nvd.nist.gov/vuln/detail/cve-2026-60005){: external}, [CVE-2026-123633](https://nvd.nist.gov/vuln/detail/cve-2026-123633){: external}, [CVE-2026-123007](https://nvd.nist.gov/vuln/detail/cve-2026-123007){: external}, [CVE-2026-123634](https://nvd.nist.gov/vuln/detail/cve-2026-123634){: external}, [CVE-2026-121810](https://nvd.nist.gov/vuln/detail/cve-2026-121810){: external}, [CVE-2026-118899](https://nvd.nist.gov/vuln/detail/cve-2026-118899){: external}, [CVE-2026-125283](https://nvd.nist.gov/vuln/detail/cve-2026-125283){: external}, [CVE-2026-120967](https://nvd.nist.gov/vuln/detail/cve-2026-120967){: external}, [CVE-2026-123640](https://nvd.nist.gov/vuln/detail/cve-2026-123640){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [GHSA-hrxh-6v49-42gf](https://github.com/advisories/ghsa-hrxh-6v49-42gf){: external}, [CVE-2026-84304](https://nvd.nist.gov/vuln/detail/cve-2026-84304){: external}, [CVE-2026-84303](https://nvd.nist.gov/vuln/detail/cve-2026-84303){: external}, [CVE-2026-84445](https://nvd.nist.gov/vuln/detail/cve-2026-84445){: external}, [CVE-2026-102941](https://nvd.nist.gov/vuln/detail/cve-2026-102941){: external}, [CVE-2026-78659](https://nvd.nist.gov/vuln/detail/cve-2026-78659){: external}, [CVE-2026-78660](https://nvd.nist.gov/vuln/detail/cve-2026-78660){: external}, [CVE-2026-78669](https://nvd.nist.gov/vuln/detail/cve-2026-78669){: external}, [CVE-2026-78663](https://nvd.nist.gov/vuln/detail/cve-2026-78663){: external}, [CVE-2026-97032](https://nvd.nist.gov/vuln/detail/cve-2026-97032){: external}, [CVE-2026-33814](https://nvd.nist.gov/vuln/detail/cve-2026-33814){: external}, [CVE-2026-39821](https://nvd.nist.gov/vuln/detail/cve-2026-39821){: external}, [CVE-2026-25680](https://nvd.nist.gov/vuln/detail/cve-2026-25680){: external}, and [CVE-2026-56852](https://nvd.nist.gov/vuln/detail/cve-2026-56852){: external}.
+- Updates Go to version `1.27`.
+
+
 ## Version 1.15.12
 {: #cl-ingress-alb-1.15.12}
 
@@ -441,10 +454,15 @@ Review the version history for Ingress ALB.
 {: #cl-ingress-alb-1.15.10}
 
 
+### 25 November 2026, Version 1.15.10 - 1.15.10_386168818_iks
+{: #cl-ingress-alb-11510_386168818_iks}
+
+- Resolves the following CVEs: [CVE-2026-4738](https://nvd.nist.gov/vuln/detail/cve-2026-4738){: external}.
+- Updates Go to version `1.27`.
+
+
 ### 09 November 2026, Version 1.15.10 - 1.15.10_384448368_iks
 {: #cl-ingress-alb-11510_384448368_iks}
-
-[Default version]{: tag-green}
 
 - Updates Go to version `1.26`.
 
