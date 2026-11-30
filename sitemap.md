@@ -518,6 +518,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [November 2026](/docs/containers?topic=containers-containers-relnotes#containers-nov26)
 
+    * [13 November 2026](/docs/containers?topic=containers-containers-relnotes#containers-nov1326)
+
+        * Istio cluster add-on patch updates.
+
     * [9 November 2026](/docs/containers?topic=containers-containers-relnotes#containers-nov0926)
 
         * IBM Object CSI Driver cluster add-on patch updates.
@@ -5391,6 +5395,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 [Storage class reference](/docs/containers?topic=containers-storage-file-vpc-sc-ref#storage-file-vpc-sc-ref)
 
+* [Storage classes for OpenShift Virtualization](/docs/containers?topic=containers-storage-file-vpc-sc-ref#storage-file-vpc-sc-ocpvirt)
+
 
 ### Object Storage
 {: #sitemap_object_storage}
@@ -7659,6 +7665,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.31](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.31)
 
+    * [13 November 2026, Version 1.31 - 1.31.4](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1314)
+
     * [05 November 2026, Version 1.31 - 1.31.3](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1313)
 
     * [12 October 2026, Version 1.31 - 1.31.1](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1311)
@@ -7666,6 +7674,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [23 September 2026, Version 1.31 - 1.31.0](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1310)
 
 * [Version 1.30](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.30)
+
+    * [13 November 2026, Version 1.30 - 1.30.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1308)
 
     * [05 November 2026, Version 1.30 - 1.30.7](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1307)
 
@@ -7678,6 +7688,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [21 July 2026, Version 1.30 - 1.30.2](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1302)
 
 * [Version 1.29](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.29)
+
+    * [13 November 2026, Version 1.29 - 1.29.10-distroless](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-12910-distroless)
 
     * [05 November 2026, Version 1.29 - 1.29.10](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-12910)
 
@@ -7694,6 +7706,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [12 May 2026, Version 1.29 - 1.29.2](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1292)
 
 * [Version 1.28](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.28)
+
+    * [13 November 2026, Version 1.28 - 1.28.10-distroless](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-12810-distroless)
 
     * [15 July 2026, Version 1.28 - 1.28.10](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-12810)
 
@@ -7927,16 +7941,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [16 January 2024, Version patch update 1.2.0_322](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#120322_ca)
 
-    * [27 November 2023, Version 1.2.0 - 1.2.0_290](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-120_290)
-
-    * [27 November 2023, Version patch update 1.2.0_290](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#120290_ca)
-
-    * [15 November 2023, Version 1.2.0 - 1.2.0_228](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-120_228)
-
-    * [15 November 2023, Version patch update 1.2.0_228](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#120228_ca)
-
-* [Version 1.1.0](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-1.1.0)
-
     * [16 February 2024, Version 1.1.0 - 1.1.0_362](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-110_362)
 
     * [16 February 2024, Version patch update 1.1.0_362](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#110362_ca)
@@ -7953,27 +7957,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [16 January 2024, Version patch update 1.0.9_328](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#109328_ca)
 
-    * [27 November 2023, Version 1.0.9 - 1.0.9_290](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-109_290)
-
-    * [27 November 2023, Version patch update 1.0.9_290](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#109290_ca)
-
-    * [13 November 2023, Version 1.0.9 - 1.0.9_195](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-109_195)
-
-    * [13 November 2023, Version patch update 1.0.9_195](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#109195_ca)
-
     * [01 February 2024, Version 1.0.8 - 1.0.8_346](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-108_346)
-
-    * [27 November 2023, Version 1.0.8 - 1.0.8_292](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-108_292)
-
-    * [27 November 2023, Version patch update 1.0.8_292](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#108292_ca)
-
-    * [13 November 2023, Version 1.0.8 - 1.0.8_233](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-108_233)
-
-    * [13 November 2023, Version patch update 1.0.8_233](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#108233_ca)
-
-    * [27 November 2023, Version patch update 1.0.7_291](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#107291_ca)
-
-    * [13 November 2023, Version patch update 1.0.7_185](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#107_185_ca)
 
 [IBM Storage Operator add-on version change log](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator)
 
@@ -8201,14 +8185,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [10 January 2024, Version 5.1.19_486](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#5.1.19_486_is_block_relnote)
 
-    * [27 November 2023, Version 5.1.16_446](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#5.1.16_446_is_block_relnote)
-
-    * [13 November 2023, Version 5.1.15_419](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#5.1.15_419_is_block_relnote)
-
-    * [27 November 2023, Version 5.0.23_437](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#5.0.23_437_is_block_relnote)
-
-    * [13 November 2023, Version 5.0.21_401](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#5.0.21_401_is_block_relnote)
-
 [VPC File CSI Driver add-on version change log](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver)
 
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
@@ -8302,12 +8278,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [08 February 2024, Version 1.2.6_130](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#1.2.6_130_is_file_relnote)
 
     * [10 January 2024, Version 1.2.5_107](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#1.2.5_107_is_file_relnote)
-
-    * [27 November 2023, Version 1.2.3_97](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#1.2.3_97_is_file_relnote)
-
-    * [27 November 2023, Version 1.1.10_93](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#1.1.10_93_is_file_relnote)
-
-    * [13 November 2023, Version 1.1.9_87](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#1.1.9_87_is_file_relnote)
 
 [IBM Object CSI Driver add-on version change log](/docs/containers?topic=containers-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver)
 
@@ -8638,6 +8608,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [01 June 2026, Version 3.7.0 - 3.7.0_342381291_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-370_342381291_iks)
 
+* [Version 1.15.16](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-1.15.16)
+
+    * [25 November 2026, Version 1.15.16 - 1.15.16_386696069_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-11516_386696069_iks)
+
 * [Version 1.15.12](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-1.15.12)
 
     * [09 November 2026, Version 1.15.12 - 1.15.12_383456558_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-11512_383456558_iks)
@@ -8645,6 +8619,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [05 November 2026, Version 1.15.12 - 1.15.12_382791975_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-11512_382791975_iks)
 
 * [Version 1.15.10](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-1.15.10)
+
+    * [25 November 2026, Version 1.15.10 - 1.15.10_386168818_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-11510_386168818_iks)
 
     * [09 November 2026, Version 1.15.10 - 1.15.10_384448368_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-11510_384448368_iks)
 

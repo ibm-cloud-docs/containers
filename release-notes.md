@@ -31,6 +31,17 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 
 
 
+### 13 November 2026
+{: #containers-nov1326}
+{: release-note}
+
+Istio cluster add-on patch updates.
+:   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-istio).
+
+
+
+
+
 ### 9 November 2026
 {: #containers-nov0926}
 {: release-note}
