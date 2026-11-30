@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-11-30"
 
 
 keywords: kubernetes, release notes, containers, {{site.data.keyword.containerlong_notm}}
@@ -383,7 +383,7 @@ VPC Block CSI Driver cluster add-on patch updates.
 
 
 Self-managed NVIDIA GPU driver documentation updates for Kubernetes version 1.36 and later
-:   For more information, see [Migrating to self-managed NVIDIA GPU drivers for Kubernetes 1.36](/docs/containers?topic=containers-gpu-migrate-136).
+:   For more information, see [Installing NVIDIA GPU drivers on Kubernetes 1.36 and later](/docs/containers?topic=containers-gpu-migrate-136).
 
 Istio cluster add-on patch updates.
 :   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-istio).

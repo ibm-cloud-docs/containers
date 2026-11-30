@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-03"
+lastupdated: "2026-11-30"
 
 keywords: kubernetes, traefik, ingress controller
 
@@ -964,6 +964,8 @@ When you create a classic cluster, IBM provides a Let's Encrypt certificate for 
 {: #perf_tuning}
 
 Worker nodes are automatically provisioned with optimized kernel tuning that suits most workloads. If your cluster has specific high-throughput or low-latency requirements, you can [adjust the Linux kernel `sysctl` parameters on worker nodes](/docs/containers?topic=containers-kernel) to further tune ALB performance. Change these settings only when you have a clear performance optimization requirement, as incorrect values can destabilize the node.
+
+Traefik ALBs write a JSON-format access log entry for every request that they process. This logging is always enabled, and you can't disable it or change its format, buffering, fields, or filters. Because every request is logged, access logging adds processing overhead that grows with your request rate. In IBM performance tests with a simple HTTP workload, the maximum request throughput of a Traefik ALB was about 13,000 requests per second, compared with about 22,000 requests per second with access logging turned off. The throughput without access logging is comparable to the throughput of an NGINX-based ALB under the same conditions. Response times were also correspondingly higher with access logging. During these tests, the worker nodes that ran the ALB pods reached close to 90% CPU utilization, so the logging overhead is mainly a CPU cost. If you migrate from an NGINX-based ALB or expect a high request rate, test your workload and plan for extra capacity, such as [more ALB pod replicas](/docs/containers?topic=containers-ingress-alb-manage#alb_replicas) or worker nodes with more CPU. Results vary based on factors such as request size, TLS usage, the number of Ingress resources, and worker node flavor, so use these figures as a guideline and not as a guarantee.
 
 ## Next steps
 {: #traefik-ingress-customization-next}

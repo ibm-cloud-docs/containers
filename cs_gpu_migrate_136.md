@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-11-30"
 
 keywords: kubernetes, gpu, nvidia, driver, migration, 1.36
 
@@ -12,10 +12,10 @@ subcollection: containers
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Migrating to self-managed NVIDIA GPU drivers for Kubernetes 1.36
+# Installing NVIDIA GPU drivers on Kubernetes 1.36 and later
 {: #gpu-migrate-136}
 
-Starting with Kubernetes version 1.36, {{site.data.keyword.containerlong_notm}} no longer automatically installs NVIDIA GPU drivers on GPU worker nodes. You must install and manage GPU drivers yourself to run GPU workloads.
+Starting with Kubernetes version 1.36, {{site.data.keyword.containerlong_notm}} no longer automatically installs NVIDIA GPU drivers on GPU worker nodes. You must install and manage GPU drivers yourself to run GPU workloads. Use the NVIDIA GPU Operator to install drivers on a new cluster, or to upgrade an existing cluster from version 1.35 or earlier.
 {: shortdesc}
 
 ## What's changing?
@@ -30,55 +30,16 @@ Version 1.36 and later
 Versions 1.35 and earlier
 :   GPU drivers are automatically installed and managed by IBM on all GPU worker nodes.
 
-
 ## What's the impact?
 {: #gpu-migrate-impact}
 
 Pods that request GPU resources remain in `Pending` state until you install the required GPU drivers on the worker node. After the drivers are installed, pending pods automatically transition to `Running` state.
-
-## Understanding the migration process
-{: #gpu-migrate-process}
-
-The migration to self-managed GPU drivers follows a specific sequence to ensure your GPU workloads continue running during the upgrade:
-
-1. **Pre-installation phase**: You install the NVIDIA GPU Operator on your cluster while it's still running version 1.35 or earlier. During installation, you label the existing GPU nodes to prevent the operator from deploying driver resources, which would conflict with the pre-installed drivers.
-
-2. **Control plane upgrade**: You'll upgrade the cluster control plane to version 1.36.
-
-3. **Worker node upgrade**: Replace each worker node to upgrade them version 1.36. When you do this, the labels that prevented driver deployment are automatically removed. This allows the NVIDIA GPU Operator to deploy its driver stack on the new nodes.
-
-4. **Automatic workload recovery**: Once the operator installs drivers on a replaced node, any pending GPU workloads automatically transition to `Running` state.
-
-## Preparing for migration before version 1.36 is available
-{: #gpu-migrate-prepare}
-
-You can complete the pre-installation steps before version 1.36 is released to prepare your cluster for a smoother migration:
-
-1. Label your existing GPU worker nodes to prevent the operator from deploying resources that would conflict with pre-installed drivers.
-
-    ```sh
-    kubectl label node/NODE_NAME nvidia.com/gpu.deploy.operands=false
-    kubectl label node/NODE_NAME nvidia.com/gpu.deploy.driver=false
-    ```
-    {: pre}
-
-2. Install the NVIDIA GPU Operator following the [NVIDIA GPU Operator installation guide](https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/getting-started.html){: external}.
-
-3. Verify that the operator is installed but not deploying driver resources on your labeled nodes.
-
-    ```sh
-    kubectl get pods -n gpu-operator -o wide
-    ```
-    {: pre}
-
-By completing these preparation steps early, you reduce the work required during the actual upgrade to version 1.36. When version 1.36 becomes available, you only need to upgrade the control plane and replace the worker nodes.
 
 ## Before you begin
 {: #gpu-migrate-prereqs}
 
 - Review the [NVIDIA GPU Operator documentation](https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/getting-started.html){: external}.
 - Ensure you have cluster administrator access.
-- Plan your upgrade strategy based on your cluster configuration (single GPU node vs. multiple GPU nodes).
 - Outbound traffic protection disabled on the VPC cluster. This is required so that worker nodes can reach `nvcr.io` to pull GPU Operator images.
 
     ```sh
@@ -86,15 +47,10 @@ By completing these preparation steps early, you reduce the work required during
     ```
     {: pre}
 
-## Migration examples
-{: #gpu-migrate-examples}
-
-Review the following examples to install the NVIDIA GPU Operator on a new cluster or migrate an existing cluster.
-
-## Example 1: New cluster on version 1.36 or later
+## Installing the GPU Operator on a new cluster
 {: #gpu-migrate-new-cluster}
 
-This example demonstrates installing the NVIDIA GPU Operator on a newly created cluster running Kubernetes version 1.36 or later with GPU worker nodes.
+This procedure installs the NVIDIA GPU Operator on a newly created cluster that runs Kubernetes version 1.36 or later and has GPU worker nodes.
 
 ### Step 1: Verify cluster and worker nodes
 {: #gpu-migrate-new-verify-nodes}
@@ -215,12 +171,54 @@ gpu-burn-yz2cd   1/1     Running   0          30s   172.17.10.121    10.240.1.11
 ```
 {: screen}
 
-## Example 1: Single GPU node in an existing cluster
+## Upgrading an existing cluster from version 1.35 or earlier
+{: #gpu-migrate-upgrade}
+
+If your cluster runs version 1.35 or earlier, IBM installed the GPU drivers on your worker nodes. Install the NVIDIA GPU Operator before you upgrade so that your GPU workloads recover automatically on the upgraded worker nodes.
+
+### How the upgrade works
+{: #gpu-migrate-process}
+
+The upgrade to self-managed GPU drivers follows a specific sequence to ensure your GPU workloads continue running:
+
+1. **Pre-installation phase**: You install the NVIDIA GPU Operator on your cluster while it's still running version 1.35 or earlier. During installation, you label the existing GPU nodes to prevent the operator from deploying driver resources, which would conflict with the pre-installed drivers.
+
+2. **Control plane upgrade**: You'll upgrade the cluster control plane to version 1.36.
+
+3. **Worker node upgrade**: Replace each worker node to upgrade them version 1.36. When you do this, the labels that prevented driver deployment are automatically removed. This allows the NVIDIA GPU Operator to deploy its driver stack on the new nodes.
+
+4. **Automatic workload recovery**: Once the operator installs drivers on a replaced node, any pending GPU workloads automatically transition to `Running` state.
+
+### Preparing your cluster for the upgrade
+{: #gpu-migrate-prepare}
+
+Complete the following steps while your cluster still runs version 1.35 or earlier.
+
+1. Label your existing GPU worker nodes to prevent the operator from deploying resources that would conflict with pre-installed drivers.
+
+    ```sh
+    kubectl label node/NODE_NAME nvidia.com/gpu.deploy.operands=false
+    kubectl label node/NODE_NAME nvidia.com/gpu.deploy.driver=false
+    ```
+    {: pre}
+
+2. Install the NVIDIA GPU Operator following the [NVIDIA GPU Operator installation guide](https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/getting-started.html){: external}.
+
+3. Verify that the operator is installed but not deploying driver resources on your labeled nodes.
+
+    ```sh
+    kubectl get pods -n gpu-operator -o wide
+    ```
+    {: pre}
+
+Then, plan your upgrade strategy based on your cluster configuration (single GPU node or multiple GPU nodes), and follow the matching example.
+
+### Example 1: Single GPU node
 {: #gpu-migrate-single-node}
 
 This example demonstrates migrating a cluster with a single GPU node. Because the sole GPU node will be unavailable during the upgrade, you add a temporary second GPU worker to maintain capacity.
 
-### Step 1: Get the initial cluster state
+#### Step 1: Get the initial cluster state
 {: #gpu-migrate-single-initial-state}
 
 1. Check the cluster control plane version.
@@ -256,10 +254,10 @@ This example demonstrates migrating a cluster with a single GPU node. Because th
     ```
     {: screen}
 
-### Step 2: Install the NVIDIA GPU Operator
+#### Step 2: Install the NVIDIA GPU Operator
 {: #gpu-migrate-single-install-operator}
 
-If you followed the steps in [Preparing for migration before version 1.36 is available](#gpu-migrate-prepare), you might have already completed this step.
+If you followed the steps in [Preparing your cluster for the upgrade](#gpu-migrate-prepare), you might have already completed this step.
 
 1. Label the existing GPU worker node to prevent the operator from deploying resources that would conflict with pre-installed drivers.
 
@@ -295,7 +293,7 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     ```
     {: screen}
 
-### Step 3: Upgrade the cluster control plane
+#### Step 3: Upgrade the cluster control plane
 {: #gpu-migrate-single-upgrade-master}
 
 1. Upgrade the cluster control plane to version 1.36.
@@ -323,7 +321,7 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     ```
     {: screen}
 
-### Step 4: Add a temporary GPU worker node
+#### Step 4: Add a temporary GPU worker node
 {: #gpu-migrate-single-add-temp}
 
 1. Add a temporary second GPU worker to the cluster with Kubernetes version 1.36.
@@ -375,7 +373,7 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     ```
     {: pre}
 
-### Step 5: Migrate workloads and upgrade the original node
+#### Step 5: Migrate workloads and upgrade the original node
 {: #gpu-migrate-single-upgrade-original}
 
 1. Migrate your GPU workloads to the temporary 1.36 worker node. You can use node selectors, taints, or manual pod deletion to move workloads.
@@ -424,7 +422,7 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     ```
     {: screen}
 
-### Step 6: Remove the temporary node (optional)
+#### Step 6: Remove the temporary node (optional)
 {: #gpu-migrate-single-cleanup}
 
 After the original node is healthy and workloads are stable, you can optionally remove the temporary GPU node.
@@ -443,12 +441,12 @@ After the original node is healthy and workloads are stable, you can optionally 
     ```
     {: pre}
 
-## Example 2: Multiple GPU nodes in an existing cluster
+### Example 2: Multiple GPU nodes
 {: #gpu-migrate-multiple-nodes}
 
 This example demonstrates migrating a cluster with two GPU nodes from Kubernetes version 1.35 to 1.36. With multiple nodes, you can upgrade nodes one at a time while maintaining GPU capacity.
 
-### Step 1: Get the initial cluster state
+#### Step 1: Get the initial cluster state
 {: #gpu-migrate-multiple-initial-state}
 
 1. Check the cluster control plane version.
@@ -485,10 +483,10 @@ This example demonstrates migrating a cluster with two GPU nodes from Kubernetes
     ```
     {: screen}
 
-### Step 2: Install the NVIDIA GPU Operator
+#### Step 2: Install the NVIDIA GPU Operator
 {: #gpu-migrate-multiple-install-operator}
 
-If you followed the steps in [Preparing for migration before version 1.36 is available](#gpu-migrate-prepare), you might have already completed this step.
+If you followed the steps in [Preparing your cluster for the upgrade](#gpu-migrate-prepare), you might have already completed this step.
 
 1. Label the existing GPU worker nodes to prevent the operator from deploying resources that would conflict with pre-installed drivers.
 
@@ -527,7 +525,7 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     ```
     {: screen}
 
-### Step 3: Upgrade the cluster control plane
+#### Step 3: Upgrade the cluster control plane
 {: #gpu-migrate-multiple-upgrade-master}
 
 1. Upgrade the cluster control plane to version 1.36.
@@ -555,7 +553,7 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     ```
     {: screen}
 
-### Step 4: Upgrade the first worker node
+#### Step 4: Upgrade the first worker node
 {: #gpu-migrate-multiple-upgrade-first-worker}
 
 1. Replace the first worker node.
@@ -630,7 +628,7 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     ```
     {: screen}
 
-### Step 5: Upgrade remaining nodes
+#### Step 5: Upgrade remaining nodes
 {: #gpu-migrate-multiple-upgrade-remaining}
 
 1. Repeat Step 4 for each remaining GPU node, upgrading one node at a time.
@@ -671,7 +669,6 @@ If you followed the steps in [Preparing for migration before version 1.36 is ava
     gpu-burn-ttcbt   1/1     Running   0          6m46s   172.17.75.77     10.240.0.73   <none>           <none>
     ```
     {: screen}
-
 ## Next steps
 {: #gpu-migrate-next-steps}
 
