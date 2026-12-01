@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-01"
 
 
 keywords: containers
@@ -2838,7 +2838,13 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [From the API](/docs/containers?topic=containers-vpc-migrate-assess&interface=api#vpc-migrate-assess-api)
 
-* [Review add-on compatibility](/docs/containers?topic=containers-vpc-migrate-assess&interface=api#vpc-migrate-assess-addons)
+* [Changing the Cloud Object Storage instance](/docs/containers?topic=containers-vpc-migrate-assess&interface=api#vpc-migrate-assess-change-cos)
+
+    * [From the console](/docs/containers?topic=containers-vpc-migrate-assess&interface=ui#vpc-migrate-assess-change-cos-ui)
+
+    * [From the CLI](/docs/containers?topic=containers-vpc-migrate-assess&interface=cli#vpc-migrate-assess-change-cos-cli)
+
+* [Review add-on compatibility](/docs/containers?topic=containers-vpc-migrate-assess&interface=cli#vpc-migrate-assess-addons)
 
     * [From the console](/docs/containers?topic=containers-vpc-migrate-assess&interface=ui#vpc-migrate-assess-addons-ui)
 
@@ -9947,8 +9953,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Classic clusters](/docs/containers?topic=containers-ingress_subdomain#no-ingress-subdomain-classic)
 
     * [VPC clusters](/docs/containers?topic=containers-ingress_subdomain#no-ingress-subdomain-vpc)
-
-[Why do migrated custom ALBs use NGINX instead of Traefik?](/docs/containers?topic=containers-ts-migrate-alb-traefik#ts-migrate-alb-traefik)
 
 [Why does no Ingress subdomain exist after I create clusters of the same or similar name?](/docs/containers?topic=containers-cs_rate_limit#cs_rate_limit)
 

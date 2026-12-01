@@ -667,7 +667,6 @@ toc:
               - ts-ingress-app.md
               - ts-ingress-vpc-app.md
               - ts-ingress-iks-no-subdomain-create.md
-              - ts-migrate-alb-traefik.md
               - ts-ingress-subdomain-dupe-name.md
               - ts-ingress-alb-pods-nodes.md
               - ts-ingress-alb-no-deploy-zone.md

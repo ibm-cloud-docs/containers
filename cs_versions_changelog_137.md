@@ -3,7 +3,7 @@
 copyright:
   years: 2026, 2026
 
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-01"
 
 
 keywords: change log, version history, 1.37
@@ -129,8 +129,8 @@ Kubernetes 1.37.1
 :   For more information, see the [change logs](https://github.com/kubernetes/kubernetes/releases/tag/v1.37.1){: external}.
 
 
-containerd 2.2.10
-:   For more information, see the [change logs](https://github.com/containerd/containerd/releases/tag/v2.2.10){: external}.
+containerd 2.3.7
+:   For more information, see the [change logs](https://github.com/containerd/containerd/releases/tag/v2.3.7){: external}.
 
 
 HAProxy e4345026edf8a112257b2c50ed3c8d373c87f59f
@@ -159,8 +159,8 @@ Kubernetes 1.37.1
 :   For more information, see the [change logs](https://github.com/kubernetes/kubernetes/releases/tag/v1.37.1){: external}.
 
 
-containerd 2.2.10
-:   For more information, see the [change logs](https://github.com/containerd/containerd/releases/tag/v2.2.10){: external}.
+containerd 2.3.7
+:   For more information, see the [change logs](https://github.com/containerd/containerd/releases/tag/v2.3.7){: external}.
 
 
 HAProxy a0d552a2759d3396f874ee765dc912055898f8bb
