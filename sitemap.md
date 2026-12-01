@@ -2838,7 +2838,13 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [From the API](/docs/containers?topic=containers-vpc-migrate-assess&interface=api#vpc-migrate-assess-api)
 
-* [Review add-on compatibility](/docs/containers?topic=containers-vpc-migrate-assess&interface=api#vpc-migrate-assess-addons)
+* [Changing the Cloud Object Storage instance](/docs/containers?topic=containers-vpc-migrate-assess&interface=api#vpc-migrate-assess-change-cos)
+
+    * [From the console](/docs/containers?topic=containers-vpc-migrate-assess&interface=ui#vpc-migrate-assess-change-cos-ui)
+
+    * [From the CLI](/docs/containers?topic=containers-vpc-migrate-assess&interface=cli#vpc-migrate-assess-change-cos-cli)
+
+* [Review add-on compatibility](/docs/containers?topic=containers-vpc-migrate-assess&interface=cli#vpc-migrate-assess-addons)
 
     * [From the console](/docs/containers?topic=containers-vpc-migrate-assess&interface=ui#vpc-migrate-assess-addons-ui)
 

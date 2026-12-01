@@ -17,9 +17,6 @@ subcollection: containers
 
 
 
-
-
-
 # Ingress ALB
 {: #cl-ingress-alb}
 
