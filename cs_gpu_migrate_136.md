@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-01"
 
 keywords: kubernetes, gpu, nvidia, driver, migration, 1.36
 
@@ -663,12 +663,14 @@ If you followed the steps in [Preparing your cluster for the upgrade](#gpu-migra
     {: pre}
 
     Example output:
+
     ```sh
     NAME             READY   STATUS    RESTARTS   AGE     IP               NODE          NOMINATED NODE   READINESS GATES
     gpu-burn-46pml   1/1     Running   0          18m     172.17.116.205   10.240.0.72   <none>           <none>
     gpu-burn-ttcbt   1/1     Running   0          6m46s   172.17.75.77     10.240.0.73   <none>           <none>
     ```
     {: screen}
+
 ## Next steps
 {: #gpu-migrate-next-steps}
 

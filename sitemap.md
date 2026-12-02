@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-02"
 
 
 keywords: containers
@@ -515,6 +515,14 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
+
+* [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [1 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0126)
+
+        * IBM Storage Operator cluster add-on patch updates.
+
+        * VPC File CSI Driver cluster add-on patch updates.
 
 * [November 2026](/docs/containers?topic=containers-containers-relnotes#containers-nov26)
 
@@ -2825,6 +2833,22 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Does migration affect my pricing or license?](/docs/containers?topic=containers-vpc-migrate-overview#vpc-migrate-faq-pricing)
 
 * [Next steps](/docs/containers?topic=containers-vpc-migrate-overview#vpc-migrate-overview-next)
+
+[Checking API key permissions](/docs/containers?topic=containers-vpc-migrate-api-key-permissions#vpc-migrate-api-key-permissions)
+
+* [Step 1: Identify the API key owner](/docs/containers?topic=containers-vpc-migrate-api-key-permissions#vpc-migrate-api-key-permissions-owner)
+
+* [Step 2: Check the permissions of the owner](/docs/containers?topic=containers-vpc-migrate-api-key-permissions#vpc-migrate-api-key-permissions-check)
+
+    * [From the console](/docs/containers?topic=containers-vpc-migrate-api-key-permissions&interface=ui#vpc-migrate-api-key-permissions-check-ui)
+
+    * [From the CLI](/docs/containers?topic=containers-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-check-cli)
+
+* [Required permissions](/docs/containers?topic=containers-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-required)
+
+    * [Service-to-service authorizations](/docs/containers?topic=containers-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-s2s)
+
+* [Next steps](/docs/containers?topic=containers-vpc-migrate-api-key-permissions&interface=cli#vpc-migrate-api-key-permissions-next)
 
 [Assessing your Classic cluster](/docs/containers?topic=containers-vpc-migrate-assess#vpc-migrate-assess)
 
@@ -7971,6 +7995,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.0](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-1.0)
 
+    * [01 December 2026, Version 1.0 - v1.0.71_386093802](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1071_386093802)
+
     * [09 November 2026, Version 1.0 - v1.0.69_383028708](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1069_383028708)
 
     * [05 November 2026, Version 1.0 - v1.0.68_381690929](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1068_381690929)
@@ -8196,6 +8222,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
 
 * [Version 2.0](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-2.0)
+
+    * [01 December 2026, Version 2.0 - v2.0.64_386093580](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2064_386093580)
 
     * [09 November 2026, Version 2.0 - v2.0.62_383039676](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2062_383039676)
 
