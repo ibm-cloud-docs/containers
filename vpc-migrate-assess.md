@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-02"
 
 keywords: containers, classic, vpc, migrate, assess, inventory, metadata, cos, cleanup
 
@@ -26,6 +26,7 @@ Inspect your Classic cluster and generate the VPC metadata that drives the rest 
 {: #vpc-migrate-assess-prereqs}
 
 - You have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for {{site.data.keyword.containerlong_notm}} on the Classic cluster. See [Assigning cluster access](/docs/containers?topic=containers-iam-platform-access-roles).
+- The owner of the IAM API key for the cluster's region and resource group has the access that migration requires. See [Checking API key permissions for migration](/docs/containers?topic=containers-vpc-migrate-api-key-permissions).
 - A Cloud Object Storage (COS) instance is provisioned in the same account. Metadata files (`{clusterID}_classic.json` and `{clusterID}_vpc.json`) are written to this instance.
 - If your Classic cluster connects to on-premises networks using Classic VPN or Direct Link 1.0, plan to set up equivalent VPC connectivity before you start workload migration. See [Step 4: Plan private connectivity](/docs/containers?topic=containers-vpc-migrate-plan#vpc-migrate-plan-connectivity).
 - [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
