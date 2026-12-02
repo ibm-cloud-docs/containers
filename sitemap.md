@@ -8357,6 +8357,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 2.2](/docs/containers?topic=containers-cl-object-storage-plug-in#cl-object-storage-plug-in-2.2)
 
+    * [01 December 2026, Version 2.2 - 2.2.62](/docs/containers?topic=containers-cl-object-storage-plug-in#cl-object-storage-plug-in-2262)
+
     * [02 November 2026, Version 2.2 - 2.2.61](/docs/containers?topic=containers-cl-object-storage-plug-in#cl-object-storage-plug-in-2261)
 
     * [28 October 2026, Version 2.2 - 2.2.60](/docs/containers?topic=containers-cl-object-storage-plug-in#cl-object-storage-plug-in-2260)
