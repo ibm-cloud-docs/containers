@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-03"
 
 
 keywords: containers
@@ -525,6 +525,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
         * VPC File CSI Driver cluster add-on patch updates.
 
 * [November 2026](/docs/containers?topic=containers-containers-relnotes#containers-nov26)
+
+    * [30 November 2026](/docs/containers?topic=containers-containers-relnotes#containers-nov3026)
+
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [13 November 2026](/docs/containers?topic=containers-containers-relnotes#containers-nov1326)
 
@@ -6157,6 +6161,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.37](/docs/containers?topic=containers-changelog_137#137_components)
 
+* [30 November 2026, Worker node fix pack 1.37.2_1523](/docs/containers?topic=containers-changelog_137#cl-boms-1372_1523_W)
+
 * [03 November 2026, Master fix pack 1.37.1_1517](/docs/containers?topic=containers-changelog_137#cl-boms_master-1371_1517_M)
 
 * [02 November 2026, Worker node fix pack 1.37.1_1521](/docs/containers?topic=containers-changelog_137#cl-boms-1371_1521_W)
@@ -6227,6 +6233,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Overview](/docs/containers?topic=containers-changelog_136#changelog_overview_136)
 
 * [Version 1.36](/docs/containers?topic=containers-changelog_136#136_components)
+
+* [30 November 2026, Worker node fix pack 1.36.6_1544](/docs/containers?topic=containers-changelog_136#cl-boms-1366_1544_W)
 
 * [02 November 2026, Worker node fix pack 1.36.5_1540](/docs/containers?topic=containers-changelog_136#cl-boms-1365_1540_W)
 
@@ -6320,6 +6328,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Overview](/docs/containers?topic=containers-changelog_135#changelog_overview_135)
 
 * [Version 1.35](/docs/containers?topic=containers-changelog_135#135_components)
+
+* [30 November 2026, Worker node fix pack 1.35.10_1553](/docs/containers?topic=containers-changelog_135#cl-boms-13510_1553_W)
 
 * [02 November 2026, Worker node fix pack 1.35.9_1551](/docs/containers?topic=containers-changelog_135#cl-boms-1359_1551_W)
 
@@ -6437,6 +6447,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Overview](/docs/containers?topic=containers-changelog_134#changelog_overview_134)
 
 * [Version 1.34](/docs/containers?topic=containers-changelog_134#134_components)
+
+* [30 November 2026, Worker node fix pack 1.34.13_1575](/docs/containers?topic=containers-changelog_134#cl-boms-13413_1575_W)
 
 * [02 November 2026, Worker node fix pack 1.34.12_1573](/docs/containers?topic=containers-changelog_134#cl-boms-13412_1573_W)
 
