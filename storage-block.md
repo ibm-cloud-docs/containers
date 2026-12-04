@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-12-04"
 
 
 keywords: kubernetes, containers
@@ -49,7 +49,7 @@ The steps on this page apply to classic clusters only. On VPC clusters, the {{si
 In this quick start guide, you create a 24Gi silver tier {{site.data.keyword.blockstorageshort}} volume in your cluster by creating a PVC to dynamically provision the volume. Then, you create an app deployment that mounts your PVC.
 {: shortdesc}
 
-First time using {{site.data.keyword.blockstorageshort}} in your cluster? Come back here after you have the [installed the {{site.data.keyword.blockstorageshort}} plug-in](#install_block).
+First time using {{site.data.keyword.blockstorageshort}} in your cluster? Come back here after you have [reviewed the storage configurations](#block_predefined_storageclass).
 {: important}
 
 1. Save the following persistent volume claim (PVC) configuration to a file called `pvc.yaml`.
@@ -171,273 +171,9 @@ First time using {{site.data.keyword.blockstorageshort}} in your cluster? Come b
     
 You've successfully created a deployment that uses {{site.data.keyword.blockstorageshort}}! For more information, see the following links.
 
-* [Installing the {{site.data.keyword.blockstorageshort}} plug-in](#install_block)
 * [Adding {{site.data.keyword.blockstorageshort}} to apps](#add_block).
 * [Storage class reference](#block_storageclass_reference).
 * [Customizing storage classes](#block_custom_storageclass).
-
-
-
-## Installing the {{site.data.keyword.cloud_notm}} {{site.data.keyword.blockstorageshort}} plug-in in your cluster
-{: #install_block}
-
-Install the {{site.data.keyword.cloud_notm}} {{site.data.keyword.blockstorageshort}} plug-in with a Helm chart to set up pre-defined storage classes for {{site.data.keyword.blockstorageshort}}. You can use these storage classes to create a PVC to provision {{site.data.keyword.blockstorageshort}} for your apps.
-{: shortdesc}
-
-Classic clusters do not need to install the {{site.data.keyword.cloud_notm}} {{site.data.keyword.blockstorageshort}} plug-in. The driver and plug-in are installed on these clusters by default.
-{: tip}
-
-Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
-
-1. Make sure that your worker node applies the latest patch for your minor version to run your worker node with the latest security settings. The patch version also ensures that the root password on the worker node is renewed. 
-
-    If you did not apply updates or reload your worker node within the last 90 days, your root password on the worker node expires and the installation of the storage plug-in might fail. 
-    {: note}
-
-    1. List the current patch version of your worker nodes.
-        ```sh
-        ibmcloud ks worker ls --cluster CLUSTER_NAME_OR_ID
-        ```
-        {: pre}
-
-        Example output
-        ```sh
-        OK
-        ID                                                  Public IP        Private IP     Machine Type           State    Status   Zone    Version
-        kube-dal10-crb1a23b456789ac1b20b2nc1e12b345ab-w26   169.xx.xxx.xxx    10.xxx.xx.xxx   b3c.4x16.encrypted     normal   Ready    dal10   1.36_1523*
-        ```
-        {: screen}
-
-        If your worker node does not apply the latest patch version, you see an asterisk (`*`) in the **Version** column of your CLI output.
-
-    2. Review the [Kubernetes version information](/docs/containers?topic=containers-cs_versions) to find the latest changes.
-
-    3. Apply the latest patch version by reloading your worker node. Follow the instructions in the [ibmcloud ks worker reload command](/docs/containers?topic=containers-kubernetes-service-cli#worker-reload-cli) to safely reschedule any running pods on your worker node before you reload your worker node. Note that during the reload, your worker node machine is updated with the latest image and data is deleted if not [stored outside the worker node](/docs/containers?topic=containers-storage-plan).
-
-1. [Follow the instructions](/docs/containers?topic=containers-helm#install_v3) to install the Helm version 3 client on your local machine.
-
-
-1. Add the {{site.data.keyword.cloud_notm}} Helm chart repository to the cluster where you want to use the {{site.data.keyword.cloud_notm}} {{site.data.keyword.blockstorageshort}} plug-in.
-
-    If you enabled [VRF](/docs/account?topic=account-vrf-service-endpoint&interface=ui) and [service endpoints](/docs/account?topic=account-vrf-service-endpoint#service-endpoint) in your {{site.data.keyword.cloud_notm}} account, you can use the private {{site.data.keyword.cloud_notm}} Helm repository to keep your image pull traffic on the private network. If you can't enable VRF or service endpoints in your account, use the public registry domain: `helm repo add iks-charts https://icr.io/helm/iks-charts`.
-    {: note}
-
-    ```sh
-    helm repo add iks-charts https://icr.io/helm/iks-charts
-    ```
-    {: pre}
-
-1. Update the Helm repo to retrieve the latest version of all Helm charts in this repo.
-
-    ```sh
-    helm repo update
-    ```
-    {: pre}
-
-1. Install the {{site.data.keyword.cloud_notm}} {{site.data.keyword.blockstorageshort}} plug-in and give your installation a name, for example: `block-storage-plugin`. When you install the plug-in, pre-defined block storage classes are added to your cluster.
-
-    ```sh
-    helm install <name> iks-charts/ibmcloud-block-storage-plugin -n <namespace>
-    ```
-    {: pre}
-
-    Example output
-
-    ```sh
-    NAME:   <name>
-    LAST DEPLOYED: Wed Apr 18 10:02:55 2018
-    NAMESPACE: default
-    STATUS: DEPLOYED
-
-    RESOURCES:
-    ==> v1beta1/DaemonSet
-    NAME                           DESIRED  CURRENT  READY  UP-TO-DATE  AVAILABLE  NODE SELECTOR  AGE
-    ibmcloud-block-storage-driver  0        0        0      0           0          <none>         0s
-
-    ==> v1beta1/Deployment
-    NAME                           DESIRED  CURRENT  UP-TO-DATE  AVAILABLE  AGE
-    ibmcloud-block-storage-plugin  1        0        0           0          0s
-
-    ==> v1/StorageClass
-    NAME                      PROVISIONER        AGE
-    ibmc-block-bronze         ibm.io/ibmc-block  0s
-    ibmc-block-custom         ibm.io/ibmc-block  0s
-    ibmc-block-gold           ibm.io/ibmc-block  0s
-    ibmc-block-retain-bronze  ibm.io/ibmc-block  0s
-    ibmc-block-retain-custom  ibm.io/ibmc-block  0s
-    ibmc-block-retain-gold    ibm.io/ibmc-block  0s
-    ibmc-block-retain-silver  ibm.io/ibmc-block  0s
-    ibmc-block-silver         ibm.io/ibmc-block  0s
-
-    ==> v1/ServiceAccount
-    NAME                           SECRETS  AGE
-    ibmcloud-block-storage-plugin  1        0s
-
-    ==> v1beta1/ClusterRole
-    NAME                           AGE
-    ibmcloud-block-storage-plugin  0s
-
-    ==> v1beta1/ClusterRoleBinding
-    NAME                           AGE
-    ibmcloud-block-storage-plugin  0s
-
-    NOTES:
-    Thank you for installing: ibmcloud-block-storage-plugin.   Your release is named: <name>
-    ```
-    {: screen}
-
-1. Verify the installation.
-
-    ```sh
-    kubectl get pod -n <namespace> | grep block
-    ```
-    {: pre}
-
-    Example output
-    
-    ```sh
-    ibmcloud-block-storage-driver-kh4mt                              1/1       Running   0          27d       10.118.98.19   10.118.98.19
-    ibmcloud-block-storage-plugin-58c5f9dc86-pbl4t                   1/1       Running   0          14d       172.21.0.204   10.118.98.19
-    ```
-    {: screen}
-
-    The installation is successful when you see one `ibmcloud-block-storage-plugin` pod and one or more `ibmcloud-block-storage-driver` pods. The number of `ibmcloud-block-storage-driver` pods equals the number of worker nodes in your cluster. All pods must be in a **Running** state.
-
-1. Verify the storage classes for {{site.data.keyword.blockstorageshort}} were added to your cluster.
-
-    ```sh
-    kubectl get sc | grep block
-    ```
-    {: pre}
-
-    Example output
-    
-    ```sh
-    ibmc-block-bronze                      ibm.io/ibmc-block   Delete          Immediate           true                   148m
-    ibmc-block-custom                      ibm.io/ibmc-block   Delete          Immediate           true                   148m
-    ibmc-block-gold                        ibm.io/ibmc-block   Delete          Immediate           true                   148m
-    ibmc-block-retain-bronze               ibm.io/ibmc-block   Retain          Immediate           true                   148m
-    ibmc-block-retain-custom               ibm.io/ibmc-block   Retain          Immediate           true                   148m
-    ibmc-block-retain-gold                 ibm.io/ibmc-block   Retain          Immediate           true                   148m
-    ibmc-block-retain-silver               ibm.io/ibmc-block   Retain          Immediate           true                   148m
-    ibmc-block-silver                      ibm.io/ibmc-block   Delete          Immediate           true                   148m
-    ```
-    {: screen}
-
-1. Repeat these steps for every cluster where you want to provision block storage.
-
-You can now continue to [create a PVC](#add_block) to provision block storage for your app.
-
-
-### Updating the {{site.data.keyword.cloud_notm}} Block Storage plug-in
-{: #update_block}
-
-You can upgrade the existing {{site.data.keyword.cloud_notm}} Block Storage plug-in to the latest version.
-{: shortdesc}
-
-Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
-
-1. Update the Helm repo to retrieve the latest version of all Helm charts in this repo.
-
-    ```sh
-    helm repo update
-    ```
-    {: pre}
-
-2. Optional: Download the latest Helm chart to your local machine. Then, extract the package and review the `release.md` file to find the latest release information.
-
-    ```sh
-    helm pull iks-charts/ibmcloud-block-storage-plugin --untar
-    ```
-    {: pre}
-
-3. Find the release name and namespace of the block storage Helm chart that you installed in your cluster.
-
-    ```sh
-    helm ls -A
-    ```
-    {: pre}
-
-    Example output
-    
-    ```sh
-    NAME            NAMESPACE   REVISION    UPDATED                             STATUS      CHART                                   APP VERSION
-    block-plugin    default     1           2022-01-21 09:02:46.11622 -0500 EST deployed        bmcloud-block-storage-plugin-v2.1.5
-    ```
-    {: screen}
-
-4. Upgrade the {{site.data.keyword.cloud_notm}} Block Storage plug-in to the latest version. Include the release name and the namespace that you retrieved earlier.
-
-    ```sh
-    helm upgrade RELEASE-NAME iks-charts/ibmcloud-block-storage-plugin -n NAMESPACE
-    ```
-    {: pre}
-
-5. Optional: When you update the plug-in, the `default` storage class is unset. If you want to set the default storage class to a storage class of your choice, run the following command.
-
-    ```sh
-    kubectl patch storageclass STORAGECLASS -p '{"metadata": {"annotations":{"storageclass.kubernetes.io/is-default-class":"true"}}}'
-    ```
-    {: pre}
-
-### Removing the {{site.data.keyword.cloud_notm}} Block Storage plug-in
-{: #rm_block}
-
-If you don't want to provision and use {{site.data.keyword.cloud_notm}} Block Storage in your cluster, you can uninstall the Helm chart.
-{: shortdesc}
-
-Removing the plug-in does not remove existing PVCs, PVs, or data. When you remove the plug-in, all the related pods and daemon sets are removed from your cluster. You can't provision new block storage for your cluster or use existing block storage PVCs and PVs after you remove the plug-in.
-{: important}
-
-Before you begin:
-- [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
-- Make sure that you don't have any PVCs or PVs in your cluster that use block storage.
-
-To remove the plug-in:
-
-1. Find the release name and the namespace of the block storage Helm chart that you installed in your cluster.
-
-    ```sh
-    helm ls -A
-    ```
-    {: pre}
-
-    Example output
-    
-    ```sh
-    NAME            NAMESPACE   REVISION    UPDATED                             STATUS   CHART                                  APP VERSION
-    block-plugin    default     1           2022-01-21 09:02:46.11622 -0500 EST deployed    ibmcloud-block-storage-plugin-v2.1.5
-    ```
-    {: screen}
-
-2. Delete the {{site.data.keyword.cloud_notm}} Block Storage plug-in.
-
-    ```sh
-    helm uninstall NAME -n kube-system
-    ```
-    {: pre}
-
-3. Verify that the block storage pods are removed.
-
-    ```sh
-    kubectl get pods -n kube-system | grep block
-    ```
-    {: pre}
-
-    The removal of the pods is successful if no pods are displayed in your CLI output.
-
-4. Verify that the block storage classes are removed. The removal of the storage classes is successful if no storage classes are displayed in your CLI output.
-
-    ```sh
-    kubectl get sc | grep block
-    ```
-    {: pre}
-
-    
-
-
-
-
 
 
 ## Deciding on the block storage configuration
@@ -832,7 +568,6 @@ Block storage comes with a `ReadWriteOnce` access mode. You can mount it to only
 
 Before you begin:
 - If you have a firewall, [allow egress access](/docs/containers?topic=containers-firewall#vyatta_firewall) for the IBM Cloud infrastructure IP ranges of the zones that your clusters are in so that you can create PVCs.
-- Install the [{{site.data.keyword.cloud_notm}} block storage plug-in](#install_block).
 - [Decide on a pre-defined storage class](#block_predefined_storageclass) or create a [customized storage class](#block_custom_storageclass).
 
 Looking to deploy block storage in a stateful set? For more information, see [Using block storage in a stateful set](#block_statefulset).

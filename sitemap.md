@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-04"
 
 
 keywords: containers
@@ -5776,12 +5776,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Quick start for {{site.data.keyword.cloud_notm}} {{site.data.keyword.blockstorageshort}}](/docs/containers?topic=containers-block_storage#block_qs)
 
-* [Installing the {{site.data.keyword.cloud_notm}} {{site.data.keyword.blockstorageshort}} plug-in in your cluster](/docs/containers?topic=containers-block_storage#install_block)
-
-    * [Updating the {{site.data.keyword.cloud_notm}} Block Storage plug-in](/docs/containers?topic=containers-block_storage#update_block)
-
-    * [Removing the {{site.data.keyword.cloud_notm}} Block Storage plug-in](/docs/containers?topic=containers-block_storage#rm_block)
-
 * [Deciding on the block storage configuration](/docs/containers?topic=containers-block_storage#block_predefined_storageclass)
 
 * [Setting up encryption for {{site.data.keyword.blockstorageshort}}](/docs/containers?topic=containers-block_storage#block_encryption_setup)
@@ -7842,8 +7836,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [07 February 2024, Version 1.19.6](/docs/containers?topic=containers-cl-add-ons-istio#1196)
 
     * [10 January 2024, Version 1.19.5](/docs/containers?topic=containers-cl-add-ons-istio#1195)
-
-    * [5 December 2023, Version 1.19.4](/docs/containers?topic=containers-cl-add-ons-istio#1194)
 
     * [07 February 2024, Version 1.18.7](/docs/containers?topic=containers-cl-add-ons-istio#1187)
 
