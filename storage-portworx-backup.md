@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-23"
+lastupdated: "2026-12-04"
 
 
 keywords: portworx, kubernetes, containers
@@ -37,7 +37,7 @@ Portworx Backup is not supported for {{site.data.keyword.satelliteshort}} cluste
 
 Before you begin:
 - Make sure that your cluster meets the [minimum Portworx requirements](https://docs.portworx.com/portworx-enterprise/platform/prerequisites){: external} for compute, memory, and supported storage.
-- [Install or update the {{site.data.keyword.cloud_notm}} Block Storage plug-in in your cluster](/docs/containers?topic=containers-block_storage#install_block).
+- [Log in to your cluster](/docs/openshift?topic=openshift-access_cluster).
 - Provision and attach 320Gi of block storage to your cluster. See [Setting {{site.data.keyword.cloud_notm}} Block Storage](/docs/containers?topic=containers-block_storage) or [Setting up Block Storage for VPC](/docs/containers?topic=containers-vpc-block).
 
 
