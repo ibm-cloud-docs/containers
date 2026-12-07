@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-07"
 
 keywords: containers, classic, vpc, migrate, migration, quickstart, wizard
 
@@ -36,7 +36,7 @@ This quickstart shows you how to open the migration wizard and what to expect in
 Make sure that you have the following items.
 
 - A Classic cluster. To check, go to **Containers** > **Clusters** in the [{{site.data.keyword.cloud_notm}} console](https://cloud.ibm.com/containers/cluster-management/clusters){: external} and confirm that at least one cluster shows **Classic** as the infrastructure type.
-- At least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for {{site.data.keyword.containerlong_notm}} on both the Classic cluster and the VPC cluster. See [Assigning cluster access](/docs/containers?topic=containers-iam-platform-access-roles).
+- At least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for {{site.data.keyword.containerlong_notm}} on both the Classic cluster and the VPC cluster. To assign access, see [Assigning access in the console](/docs/iam?topic=iam-account-services#console-acct-mgmt). For more information about required permissions, see [IAM roles and actions](/docs/containers?topic=containers-iam-platform-access-roles).
 - An {{site.data.keyword.cos_full_notm}} (COS) instance in the same account. The migration service uses COS to store generated metadata and migration plans.
 - An {{site.data.keyword.cloud_notm}} Backup and Recovery Service (BRS) instance in the same account as your Classic cluster. The BRS instance can be in any resource group in that account. BRS is required to migrate workload and storage data.
 - [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-07"
 
 
 keywords: change log, version history, Istio
@@ -547,15 +547,6 @@ Updates in this version
 - Resolves the following CVEs: [USN-6517-1](https://ubuntu.com/security/notices/USN-6517-1){: external}, [CVE-2022-48522](https://nvd.nist.gov/vuln/detail/cve-2022-48522){: external}, [CVE-2023-47038](https://nvd.nist.gov/vuln/detail/cve-2023-47038){: external}, USN-6477-1, [CVE-2023-4016](https://nvd.nist.gov/vuln/detail/cve-2023-4016){: external}, USN-6427-1, [CVE-2023-44487](https://nvd.nist.gov/vuln/detail/cve-2023-44487){: external}, [USN-6535-1](https://ubuntu.com/security/notices/USN-6535-1){: external}, [CVE-2023-46218](https://nvd.nist.gov/vuln/detail/cve-2023-46218){: external}, [CVE-2023-46219](https://nvd.nist.gov/vuln/detail/cve-2023-46219){: external}, [USN-6541-1](https://ubuntu.com/security/notices/USN-6541-1){: external}, [CVE-2023-4806](https://nvd.nist.gov/vuln/detail/cve-2023-4806){: external}, [CVE-2023-4813](https://nvd.nist.gov/vuln/detail/cve-2023-4813){: external}, [CVE-2023-5156](https://nvd.nist.gov/vuln/detail/cve-2023-5156){: external}, USN-6499-1, and [CVE-2023-5981](https://nvd.nist.gov/vuln/detail/cve-2023-5981){: external}.
 
 
-### 7 December 2023, Version 1.20.0
-{: #1200}
-
-
-- See the Istio release notes for [Istio 1.20.0](https://istio.io/latest/news/releases){: external}.
-
-
-## Unsupported: Version 1.19
-{: #v119}
 
 
 ### 24 April 2024, Version 1.19.9

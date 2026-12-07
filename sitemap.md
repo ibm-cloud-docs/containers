@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-07"
 
 
 keywords: containers
@@ -7822,10 +7822,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [07 February 2024, Version 1.20.2](/docs/containers?topic=containers-cl-add-ons-istio#1202)
 
     * [10 January 2024, Version 1.20.1](/docs/containers?topic=containers-cl-add-ons-istio#1201)
-
-    * [7 December 2023, Version 1.20.0](/docs/containers?topic=containers-cl-add-ons-istio#1200)
-
-* [Unsupported: Version 1.19](/docs/containers?topic=containers-cl-add-ons-istio#v119)
 
     * [24 April 2024, Version 1.19.9](/docs/containers?topic=containers-cl-add-ons-istio#1199)
 
