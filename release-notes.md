@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-09"
 
 
 keywords: kubernetes, release notes, containers, {{site.data.keyword.containerlong_notm}}
@@ -28,6 +28,13 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 
 ## December 2026
 {: #containers-dec26}
+
+### 9 December 2026
+{: #containers-dec0926}
+{: release-note}
+
+Add-on Istio version `1.32` is available.
+:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
 
 
 

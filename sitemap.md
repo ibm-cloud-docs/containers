@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-09"
 
 
 keywords: containers
@@ -517,6 +517,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [9 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0926)
+
+        * Add-on Istio version `1.32` is available.
 
     * [1 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0126)
 
@@ -5385,7 +5389,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Zonal file shares — Setting up encryption in transit](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-dp2-eit)
 
-* [Regional file shares — Setting up encryption in transit (Beta)](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit)
+* [Regional file shares — Setting up encryption in transit](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit)
 
     * [How it works](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit-how)
 
@@ -8468,6 +8472,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-supported-versions)
 
 * [Version 0.1.0](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-0.1.0)
+
+    * [09 December 2026, Version 0.1.0 - headlamp-0.1.0-386758544](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-headlamp-010-386758544)
 
     * [03 November 2026, Version 0.1.0 - headlamp-0.1.0-380724406](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-headlamp-010-380724406)
 
