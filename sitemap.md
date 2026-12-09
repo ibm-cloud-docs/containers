@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-09"
 
 
 keywords: containers
@@ -517,6 +517,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [9 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0926)
+
+        * Add-on Istio version `1.32` is available.
 
     * [1 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0126)
 
@@ -2217,8 +2221,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
         * Ingress ALB versions `1.9.4_6346_iks`, `1.8.4_6345_iks`, `1.6.4_6344_iks` are available for {{site.data.keyword.containerlong_notm}}.
 
 
-## Containers
-{: #sitemap_containers1}
+## Container tutorials
+{: #sitemap_container_tutorials}
 
 
 [Create a VPC cluster with the CLI (recommended)](/docs/containers?topic=containers-vpc_ks_tutorial#vpc_ks_tutorial)
@@ -2262,8 +2266,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Tutorials library for Kubernetes Service](https://cloud.ibm.com/docs?tab=tutorials&tags=containers&page=1&pageSize=20){: external}
 
 
-## Classic to VPC migration
-{: #sitemap_classic_to_vpc_migration1}
+## Classic to VPC migration tutorials
+{: #sitemap_classic_to_vpc_migration_tutorials}
 
 
 [Migration wizard quickstart guide](/docs/containers?topic=containers-vpc-migrate-quickstart#vpc-migrate-quickstart)
@@ -5159,11 +5163,29 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 [Storage overview](/docs/containers?topic=containers-storage-plan#storage-plan)
 
+* [Storage options at a glance](/docs/containers?topic=containers-storage-plan#storage-plan-comparison)
+
+* [How to choose your storage type](/docs/containers?topic=containers-storage-plan#storage-plan-how-to-choose)
+
 * [Non-persistent storage options](/docs/containers?topic=containers-storage-plan#storage-plan-non-persistent)
 
-* [Single zone clusters](/docs/containers?topic=containers-storage-plan#storage-plan-single-zone)
+* [Single zone cluster storage](/docs/containers?topic=containers-storage-plan#storage-plan-single-zone)
 
-* [Multizone clusters](/docs/containers?topic=containers-storage-plan#storage-plan-multizone)
+    * [{{site.data.keyword.filestorage_short}}](/docs/containers?topic=containers-storage-plan#storage-plan-file-classic)
+
+    * [{{site.data.keyword.blockstorageshort}}](/docs/containers?topic=containers-storage-plan#storage-plan-block-classic)
+
+    * [{{site.data.keyword.filestorage_vpc_short}}](/docs/containers?topic=containers-storage-plan#storage-plan-file-vpc)
+
+    * [{{site.data.keyword.block_storage_is_short}}](/docs/containers?topic=containers-storage-plan#storage-plan-block-vpc)
+
+* [Multizone cluster storage](/docs/containers?topic=containers-storage-plan#storage-plan-multizone)
+
+    * [{{site.data.keyword.cos_full_notm}}](/docs/containers?topic=containers-storage-plan#storage-plan-cos)
+
+    * [Portworx](/docs/containers?topic=containers-storage-plan#storage-plan-portworx)
+
+    * [{{site.data.keyword.cloud_notm}} Databases](/docs/containers?topic=containers-storage-plan#storage-plan-databases)
 
 * [Next steps](/docs/containers?topic=containers-storage-plan#plan-document-next)
 
@@ -5385,7 +5407,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Zonal file shares — Setting up encryption in transit](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-dp2-eit)
 
-* [Regional file shares — Setting up encryption in transit (Beta)](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit)
+* [Regional file shares — Setting up encryption in transit](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit)
 
     * [How it works](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit-how)
 
@@ -8468,6 +8490,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-supported-versions)
 
 * [Version 0.1.0](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-0.1.0)
+
+    * [09 December 2026, Version 0.1.0 - headlamp-0.1.0-386758544](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-headlamp-010-386758544)
 
     * [03 November 2026, Version 0.1.0 - headlamp-0.1.0-380724406](/docs/containers?topic=containers-cl-add-ons-headlamp#cl-add-ons-headlamp-headlamp-010-380724406)
 

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-09"
 
 
 keywords: change log, version history, Headlamp
@@ -50,6 +50,15 @@ Review the version history for Headlamp.
 
 ## Version 0.1.0
 {: #cl-add-ons-headlamp-0.1.0}
+
+
+### 09 December 2026, Version 0.1.0 - headlamp-0.1.0-386758544
+{: #cl-add-ons-headlamp-headlamp-010-386758544}
+
+[Default version]{: tag-green}
+
+- Removed 'nginx.ingress.kubernetes.io/configuration-snippet' ingress annotation to enable Nginx to Traefik migration 
+- `nginx 0.1.0-386758544`
 
 
 ### 03 November 2026, Version 0.1.0 - headlamp-0.1.0-380724406

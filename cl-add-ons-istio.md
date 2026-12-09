@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-09"
 
 
 keywords: change log, version history, Istio
@@ -58,8 +58,6 @@ Review the version history for Istio.
 ### 13 November 2026, Version 1.31 - 1.31.4
 {: #cl-add-ons-istio-1314}
 
-[Default version]{: tag-green}
-
 - Resolves the following CVEs: [CVE-2026-85091](https://nvd.nist.gov/vuln/detail/cve-2026-85091){: external}, [CVE-2026-86145](https://nvd.nist.gov/vuln/detail/cve-2026-86145){: external}, [CVE-2026-89156](https://nvd.nist.gov/vuln/detail/cve-2026-89156){: external}, [CVE-2026-89157](https://nvd.nist.gov/vuln/detail/cve-2026-89157){: external}, [CVE-2026-89158](https://nvd.nist.gov/vuln/detail/cve-2026-89158){: external}, [CVE-2026-89160](https://nvd.nist.gov/vuln/detail/cve-2026-89160){: external}, [CVE-2026-89161](https://nvd.nist.gov/vuln/detail/cve-2026-89161){: external}, [CVE-2026-103111](https://nvd.nist.gov/vuln/detail/cve-2026-103111){: external}, and [CVE-2026-111497](https://nvd.nist.gov/vuln/detail/cve-2026-111497){: external}.
 - Updates in this version: See the Istio release notes for [Istio 1.31.4](https://istio.io/latest/news/releases/1.31.x/announcing-1.31.4/){: external}.
 
@@ -90,8 +88,6 @@ Review the version history for Istio.
 
 ### 13 November 2026, Version 1.30 - 1.30.8
 {: #cl-add-ons-istio-1308}
-
-[Default version]{: tag-green}
 
 - Resolves the following CVEs: [CVE-2026-85091](https://nvd.nist.gov/vuln/detail/cve-2026-85091){: external}, [CVE-2026-86145](https://nvd.nist.gov/vuln/detail/cve-2026-86145){: external}, [CVE-2026-89156](https://nvd.nist.gov/vuln/detail/cve-2026-89156){: external}, [CVE-2026-89157](https://nvd.nist.gov/vuln/detail/cve-2026-89157){: external}, [CVE-2026-89158](https://nvd.nist.gov/vuln/detail/cve-2026-89158){: external}, [CVE-2026-89160](https://nvd.nist.gov/vuln/detail/cve-2026-89160){: external}, [CVE-2026-89161](https://nvd.nist.gov/vuln/detail/cve-2026-89161){: external}, [CVE-2026-103111](https://nvd.nist.gov/vuln/detail/cve-2026-103111){: external}, and [CVE-2026-111497](https://nvd.nist.gov/vuln/detail/cve-2026-111497){: external}.
 - Updates in this version: See the Istio release notes for [Istio 1.30.8](https://istio.io/latest/news/releases/1.30.x/announcing-1.30.8/){: external}.
