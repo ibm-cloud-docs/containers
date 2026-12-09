@@ -2221,8 +2221,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
         * Ingress ALB versions `1.9.4_6346_iks`, `1.8.4_6345_iks`, `1.6.4_6344_iks` are available for {{site.data.keyword.containerlong_notm}}.
 
 
-## Containers
-{: #sitemap_containers1}
+## Container tutorials
+{: #sitemap_container_tutorials}
 
 
 [Create a VPC cluster with the CLI (recommended)](/docs/containers?topic=containers-vpc_ks_tutorial#vpc_ks_tutorial)
@@ -2266,8 +2266,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Tutorials library for Kubernetes Service](https://cloud.ibm.com/docs?tab=tutorials&tags=containers&page=1&pageSize=20){: external}
 
 
-## Classic to VPC migration
-{: #sitemap_classic_to_vpc_migration1}
+## Classic to VPC migration tutorials
+{: #sitemap_classic_to_vpc_migration_tutorials}
 
 
 [Migration wizard quickstart guide](/docs/containers?topic=containers-vpc-migrate-quickstart#vpc-migrate-quickstart)
