@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-12-09"
 
 
 keywords: kubernetes, envoy, sidecar, mesh, bookinfo
@@ -25,26 +25,12 @@ With the move to Helm for the Istio add-on version 1.24 and later, the `IstioOpe
 ## Setting up Helm
 {: #istio-helm-install}
 
-Before you begin deploying and managing custom gateways, set up Helm 3.18.4 or earlier.
-
-
-1. Install Helm 3.18.4 or earlier.
-
-    ```sh 
-    curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3
-    chmod 700 get_helm.sh
-    helm_version_pin="v3.18.4"
-    DESIRED_VERSION="${helm_version_pin}" ./get_helm.sh
-    which helm
-    helm version
-    rm get_helm.sh
-    ```
-    {: pre}
+1. [Install Helm](/docs/containers?topic=containers-helm#install_v3).
 
 1. Add Istio's Helm repo.
 
-    ```sh 
-    helm repo add istio https://istio-release.storage.googleapis.com/charts
+    ```sh
+    helm repo add istio https://blob.istio.io/istio-release/charts
     ```
     {: pre}
 
