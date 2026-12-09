@@ -5163,11 +5163,29 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 [Storage overview](/docs/containers?topic=containers-storage-plan#storage-plan)
 
+* [Storage options at a glance](/docs/containers?topic=containers-storage-plan#storage-plan-comparison)
+
+* [How to choose your storage type](/docs/containers?topic=containers-storage-plan#storage-plan-how-to-choose)
+
 * [Non-persistent storage options](/docs/containers?topic=containers-storage-plan#storage-plan-non-persistent)
 
-* [Single zone clusters](/docs/containers?topic=containers-storage-plan#storage-plan-single-zone)
+* [Single zone cluster storage](/docs/containers?topic=containers-storage-plan#storage-plan-single-zone)
 
-* [Multizone clusters](/docs/containers?topic=containers-storage-plan#storage-plan-multizone)
+    * [{{site.data.keyword.filestorage_short}}](/docs/containers?topic=containers-storage-plan#storage-plan-file-classic)
+
+    * [{{site.data.keyword.blockstorageshort}}](/docs/containers?topic=containers-storage-plan#storage-plan-block-classic)
+
+    * [{{site.data.keyword.filestorage_vpc_short}}](/docs/containers?topic=containers-storage-plan#storage-plan-file-vpc)
+
+    * [{{site.data.keyword.block_storage_is_short}}](/docs/containers?topic=containers-storage-plan#storage-plan-block-vpc)
+
+* [Multizone cluster storage](/docs/containers?topic=containers-storage-plan#storage-plan-multizone)
+
+    * [{{site.data.keyword.cos_full_notm}}](/docs/containers?topic=containers-storage-plan#storage-plan-cos)
+
+    * [Portworx](/docs/containers?topic=containers-storage-plan#storage-plan-portworx)
+
+    * [{{site.data.keyword.cloud_notm}} Databases](/docs/containers?topic=containers-storage-plan#storage-plan-databases)
 
 * [Next steps](/docs/containers?topic=containers-storage-plan#plan-document-next)
 
