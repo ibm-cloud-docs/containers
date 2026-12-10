@@ -3,7 +3,7 @@
 copyright:
   years: 2026, 2026
 
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-10"
 
 
 keywords: change log, version history, 1.37
@@ -39,6 +39,64 @@ Some change logs are for _worker node fix packs_, and apply only to worker nodes
 
 ## Version 1.37
 {: #137_components}
+
+
+## 10 December 2026, Master fix pack 1.37.2_1522
+{: #cl-boms_master-1372_1522_M}
+
+The following list shows the components that are in the master fix pack 1.37.2_1522. Master patch updates are applied automatically.
+{: shortdesc}
+
+Calico v3.32.3
+:   See the [Calico release notes](https://docs.tigera.io/calico/3.32/release-notes/#calico-open-source-3323-bug-fix-release){: external}.
+
+
+Cluster health image v1.6.23
+:   New version contains updates and security fixes.
+
+
+CoreDNS v1.14.7
+:   See the [CoreDNS release notes](https://coredns.io/tags/notes/){: external}.
+
+
+etcd v3.6.16
+:   See the [etcd release notes](https://github.com/coreos/etcd/releases/v3.6.16){: external}.
+
+
+IBM Cloud Block Storage driver and plug-in v2.5.30
+:   New version contains updates and security fixes.
+
+
+IBM Cloud Controller Manager v1.37.2-1
+:   New version contains updates and security fixes.
+
+
+IBM Cloud File Storage for Classic plug-in and monitor v459
+:   New version contains updates and security fixes.
+
+
+IBM Cloud RBAC Operator bafb100
+:   New version contains updates and security fixes.
+
+
+Key Management Service provider 2.10.32
+:   New version contains updates and security fixes.
+
+
+Kubernetes v1.37.2
+:   See the [Kubernetes release notes](https://github.com/kubernetes/kubernetes/releases/tag/v1.37.2){: external}.
+
+
+Kubernetes Metrics Server v0.9.1
+:   See the [Kubernetes Metrics Server release notes](https://github.com/kubernetes-incubator/metrics-server/releases/tag/v0.9.1){: external}.
+
+
+Portieris admission controller v0.16.1
+:   See the [Portieris admission controller release notes](https://github.com/IBM/portieris/releases/tag/v0.16.1){: external}
+
+
+Tigera Operator v1.42.7
+:   See the [Tigera Operator release notes](https://github.com/tigera/operator/releases/tag/v1.42.7){: external}.
 
 
 ## 30 November 2026, Worker node fix pack 1.37.2_1523
