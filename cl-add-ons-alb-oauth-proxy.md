@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-10"
 
 
 keywords: change log, version history, ALB OAuth Proxy
@@ -50,6 +50,12 @@ Review the version history for ALB OAuth Proxy.
 
 ## Version 2.0.0
 {: #cl-add-ons-alb-oauth-proxy-2.0.0}
+
+
+### 03 December 2026, Version 2.0.0 - 2.0.0_388160147
+{: #cl-add-ons-alb-oauth-proxy-200_388160147}
+
+- `oauth2-proxy v7.15.3-384446905`
 
 
 ### 27 October 2026, Version 2.0.0 - 2.0.0_379572292

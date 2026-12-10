@@ -526,6 +526,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * Add-on Istio version `1.32` is available.
 
+    * [3 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0326)
+
+        * ALB OAuth Proxy cluster add-on patch updates.
+
     * [1 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0126)
 
         * IBM Storage Operator cluster add-on patch updates.
@@ -8432,6 +8436,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-alb-oauth-proxy#cl-add-ons-alb-oauth-proxy-supported-versions)
 
 * [Version 2.0.0](/docs/containers?topic=containers-cl-add-ons-alb-oauth-proxy#cl-add-ons-alb-oauth-proxy-2.0.0)
+
+    * [03 December 2026, Version 2.0.0 - 2.0.0_388160147](/docs/containers?topic=containers-cl-add-ons-alb-oauth-proxy#cl-add-ons-alb-oauth-proxy-200_388160147)
 
     * [27 October 2026, Version 2.0.0 - 2.0.0_379572292](/docs/containers?topic=containers-cl-add-ons-alb-oauth-proxy#cl-add-ons-alb-oauth-proxy-200_379572292)
 
