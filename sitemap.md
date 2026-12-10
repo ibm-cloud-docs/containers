@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-10"
 
 
 keywords: containers
@@ -517,6 +517,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [10 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1026)
+
+        * {{site.data.keyword.containerlong_notm}} master fix packs are available.
 
     * [9 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec0926)
 
@@ -6177,6 +6181,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.37](/docs/containers?topic=containers-changelog_137#137_components)
 
+* [10 December 2026, Master fix pack 1.37.2_1522](/docs/containers?topic=containers-changelog_137#cl-boms_master-1372_1522_M)
+
 * [30 November 2026, Worker node fix pack 1.37.2_1523](/docs/containers?topic=containers-changelog_137#cl-boms-1372_1523_W)
 
 * [03 November 2026, Master fix pack 1.37.1_1517](/docs/containers?topic=containers-changelog_137#cl-boms_master-1371_1517_M)
@@ -6249,6 +6255,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Overview](/docs/containers?topic=containers-changelog_136#changelog_overview_136)
 
 * [Version 1.36](/docs/containers?topic=containers-changelog_136#136_components)
+
+* [10 December 2026, Master fix pack 1.36.6_1543](/docs/containers?topic=containers-changelog_136#cl-boms_master-1366_1543_M)
 
 * [30 November 2026, Worker node fix pack 1.36.6_1544](/docs/containers?topic=containers-changelog_136#cl-boms-1366_1544_W)
 
@@ -6344,6 +6352,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Overview](/docs/containers?topic=containers-changelog_135#changelog_overview_135)
 
 * [Version 1.35](/docs/containers?topic=containers-changelog_135#135_components)
+
+* [10 December 2026, Master fix pack 1.35.10_1552](/docs/containers?topic=containers-changelog_135#cl-boms_master-13510_1552_M)
 
 * [30 November 2026, Worker node fix pack 1.35.10_1553](/docs/containers?topic=containers-changelog_135#cl-boms-13510_1553_W)
 
@@ -6463,6 +6473,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Overview](/docs/containers?topic=containers-changelog_134#changelog_overview_134)
 
 * [Version 1.34](/docs/containers?topic=containers-changelog_134#134_components)
+
+* [10 December 2026, Master fix pack 1.34.13_1574](/docs/containers?topic=containers-changelog_134#cl-boms_master-13413_1574_M)
 
 * [30 November 2026, Worker node fix pack 1.34.13_1575](/docs/containers?topic=containers-changelog_134#cl-boms-13413_1575_W)
 
