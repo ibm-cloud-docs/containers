@@ -52,6 +52,18 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 Add-on Istio version `1.32` is available.
 :   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
 
+### 3 December 2026
+{: #containers-dec0326}
+{: release-note}
+
+
+
+ALB OAuth Proxy cluster add-on patch updates.
+:   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-alb-oauth-proxy).
+
+
+
+
 
 
 ### 1 December 2026
