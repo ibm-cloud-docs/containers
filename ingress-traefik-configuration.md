@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-10"
 
 keywords: kubernetes, traefik, ingress controller
 
@@ -650,28 +650,99 @@ Protect your apps from unauthenticated access by integrating [{{site.data.keywor
             ```
             {: codeblock}
 
-    3. Optional: If your app supports the [web app strategy](/docs/appid?topic=appid-key-concepts#term-web-strategy) in addition to or instead of the [API strategy](/docs/appid?topic=appid-key-concepts#term-api-strategy), add the `authSigninURL` to your ForwardAuth Middleware. All letters in the service instance name must be lowercase.
+    3. Optional: If your app supports the [web app strategy](/docs/appid?topic=appid-key-concepts#term-web-strategy) in addition to or instead of the [API strategy](/docs/appid?topic=appid-key-concepts#term-api-strategy), configure sign-in redirection by choosing one of the following options:
+        
+        * **Option 1: Static URL redirection (ForwardAuth)**: Add the `authSigninURL` field to your ForwardAuth Middleware. Traefik ForwardAuth Middleware `authSigninURL` field can hold a static string. All letters in the service instance name must be lowercase.
 
-        ```yaml
-        apiVersion: traefik.io/v1alpha1
-        kind: Middleware
-        metadata:
-          name: oauth-verify
-          namespace: default
-        spec:
-          forwardAuth:
-            address: "https://oauth2-<App_ID_service_instance_name>.<namespace_of_Ingress_resource>.svc.cluster.local/oauth2-<App_ID_service_instance_name>/auth"
-            authResponseHeaders:
-              - X-Auth-Request-Access-Token
-              - Authorization
-            authSigninURL: /oauth2-<App_ID_service_instance_name>/sign_in?rd={url}
-            tls:
-              insecureSkipVerify: true
-        ```
-        {: codeblock}
+            ```yaml
+            apiVersion: traefik.io/v1alpha1
+            kind: Middleware
+            metadata:
+              name: oauth-verify
+              namespace: default
+            spec:
+              forwardAuth:
+                address: "https://oauth2-<App_ID_service_instance_name>.<namespace_of_Ingress_resource>.svc.cluster.local/oauth2-<App_ID_service_instance_name>/auth"
+                authResponseHeaders:
+                  - X-Auth-Request-Access-Token
+                  - Authorization
+                authSigninURL: /oauth2-<App_ID_service_instance_name>/sign_in
+                tls:
+                  insecureSkipVerify: true
+            ```
+            {: codeblock}
 
-        * If you specify `authSigninURL` and authentication for a client fails, the client is redirected to the OAuth2-Proxy, which then redirects the client to the {{site.data.keyword.appid_short_notm}} login page.
-        * If you don't specify `authSigninURL`, a client must authenticate with a valid bearer token. If authentication fails, the request is rejected with a `401 Unauthorized` error.
+            To redirect successfully authenticated users to a specific path instead of the domain root, append a static redirect parameter (for example: `authSigninURL: /oauth2-<App_ID_service_instance_name>/sign_in?rd=<url_encoded_path>`).
+            {: note}
+
+        * **Option 2: Dynamic URL redirection (Errors Middleware and Chain)**: Dynamically redirect users back to their requested URL after authentication (similar to `$escaped_request_uri` in Ingress-Nginx).
+
+            1. Create an Errors Middleware. The Errors Middleware replaces the `{url}` placeholder in the `query` field with the URL-encoded full original request URL (including scheme, host, path, and query parameters):
+
+                ```yaml
+                apiVersion: traefik.io/v1alpha1
+                kind: Middleware
+                metadata:
+                  name: oauth-signin-page
+                  namespace: default
+                spec:
+                  errors:
+                    query: /oauth2-<App_ID_service_instance_name>/sign_in?rd={url}
+                    service:
+                      name: oauth2-<App_ID_service_instance_name>
+                      port: 443
+                      serversTransport: oauth2-<App_ID_service_instance_name>
+                    status:
+                      - "401"
+                    statusRewrites:
+                      "401": 302
+                ```
+                {: codeblock}
+
+            2. In your ForwardAuth Middleware, ensure that `authSigninURL` is omitted so that unauthenticated requests return a `401 Unauthorized` status for the Errors Middleware to handle:
+
+                ```yaml
+                apiVersion: traefik.io/v1alpha1
+                kind: Middleware
+                metadata:
+                  name: oauth-verify
+                  namespace: default
+                spec:
+                  forwardAuth:
+                    address: "https://oauth2-<App_ID_service_instance_name>.<namespace_of_Ingress_resource>.svc.cluster.local/oauth2-<App_ID_service_instance_name>/auth"
+                    authResponseHeaders:
+                      - X-Auth-Request-Access-Token
+                      - Authorization
+                    tls:
+                      insecureSkipVerify: true
+                ```
+                {: codeblock}
+
+                If your ALB sits behind another upstream reverse proxy (such as Cloudflare or an external load balancer) and you want ForwardAuth to trust and forward the existing `X-Forwarded-*` headers to the authentication service, add `trustForwardHeader: true` to the `spec.forwardAuth` section.
+                {: note}
+
+            3. Create a Chain Middleware to combine the Errors and ForwardAuth middlewares. The order of middlewares in the chain is significant: `oauth-signin-page` must be listed first so that it intercepts the `401` response returned by `oauth-verify` and rewrites it to a `302` redirect.
+
+                ```yaml
+                apiVersion: traefik.io/v1alpha1
+                kind: Middleware
+                metadata:
+                  name: oauth-chain
+                  namespace: default
+                spec:
+                  chain:
+                    middlewares:
+                      - name: oauth-signin-page
+                        namespace: default
+                      - name: oauth-verify
+                        namespace: default
+                ```
+                {: codeblock}
+
+            4. Update the OAuth2-Proxy configuration to permit redirection to your application domain. Add your domain (for example, `app.example.com` or `*.example.com` for subdomains) to `whitelist_domains` in the OAuth2-Proxy ConfigMap (step 10). Because Traefik expands `{url}` to the full URL (including scheme and host), OAuth2-Proxy requires the domain to be in the allowed domains list to permit redirection.
+
+        * If you specify `authSigninURL` (Option 1), or configure dynamic redirection with Errors Middleware (Option 2), unauthenticated clients are redirected to the OAuth2-Proxy, which then redirects them to the {{site.data.keyword.appid_short_notm}} login page.
+        * If you don't configure sign-in redirection, a client must authenticate with a valid bearer token. If authentication fails, the request is rejected with a `401 Unauthorized` error.
 
 6. Optional: If your setup requires it, create a Traefik [ServersTransport](https://doc.traefik.io/traefik/reference/routing-configuration/kubernetes/crd/http/serverstransport/#opt-serverstransport-insecureSkipVerify){: external} resource to skip TLS verification for requests forwarded to your app's Service resource.
 
@@ -689,10 +760,19 @@ Protect your apps from unauthenticated access by integrating [{{site.data.keywor
     Apply the `ServersTransport` to your Service resource by using the Traefik Service [annotation](https://doc.traefik.io/traefik/reference/routing-configuration/kubernetes/ingress/#opt-traefik-ingress-kubernetes-ioservice-serverstransport){: external}.
     {: note}
 
-7. Edit your Ingress resources to enforce {{site.data.keyword.appid_short_notm}} authentication by applying the ForwardAuth Middleware that you created. Use the following Traefik Ingress [annotation](https://doc.traefik.io/traefik/reference/routing-configuration/kubernetes/ingress/#opt-traefik-ingress-kubernetes-iorouter-middlewares){: external}.
+7. Edit your Ingress resources to enforce {{site.data.keyword.appid_short_notm}} authentication by applying the ForwardAuth Middleware or Chain Middleware that you created. Use the following Traefik Ingress [annotation](https://doc.traefik.io/traefik/reference/routing-configuration/kubernetes/ingress/#opt-traefik-ingress-kubernetes-iorouter-middlewares){: external}. Replace `<namespace_of_middleware>` with the namespace where you created the Middleware resource (for example, `default`).
+
+    * For static redirection (Option 1) or API strategy:
 
     ```sh
-    traefik.ingress.kubernetes.io/router.middlewares: "default-oauth-verify@kubernetescrd"
+    traefik.ingress.kubernetes.io/router.middlewares: "<namespace_of_middleware>-oauth-verify@kubernetescrd"
+    ```
+    {: pre}
+
+    * For dynamic redirection (Option 2):
+
+    ```sh
+    traefik.ingress.kubernetes.io/router.middlewares: "<namespace_of_middleware>-oauth-chain@kubernetescrd"
     ```
     {: pre}
 
