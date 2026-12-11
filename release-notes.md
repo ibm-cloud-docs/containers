@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-11"
 
 
 keywords: kubernetes, release notes, containers, {{site.data.keyword.containerlong_notm}}
@@ -28,6 +28,16 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 
 ## December 2026
 {: #containers-dec26}
+
+
+### 11 December 2026
+{: #containers-dec1126}
+{: release-note}
+
+Istio cluster add-on patch updates.
+:   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-istio).
+
+
 
 ### 10 December 2026
 {: #containers-dec1026}

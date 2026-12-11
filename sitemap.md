@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-11"
 
 
 keywords: containers
@@ -517,6 +517,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [11 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1126)
+
+        * Istio cluster add-on patch updates.
 
     * [10 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1026)
 
@@ -7739,6 +7743,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.31](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.31)
 
+    * [11 December 2026, Version 1.31 - 1.31.5](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1315)
+
     * [13 November 2026, Version 1.31 - 1.31.4](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1314)
 
     * [05 November 2026, Version 1.31 - 1.31.3](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1313)
@@ -7748,6 +7754,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [23 September 2026, Version 1.31 - 1.31.0](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1310)
 
 * [Version 1.30](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.30)
+
+    * [11 December 2026, Version 1.30 - 1.30.9](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1309)
 
     * [13 November 2026, Version 1.30 - 1.30.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1308)
 
