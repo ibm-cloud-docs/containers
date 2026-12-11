@@ -524,6 +524,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * IBM Object CSI Driver cluster add-on patch updates.
 
+        * CLI version 1.0.907 is available.
+
     * [10 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1026)
 
         * {{site.data.keyword.containerlong_notm}} master fix packs are available.
@@ -7386,6 +7388,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [`ibmcloud ks zone rm`](/docs/containers?topic=containers-kubernetes-service-cli#zone-rm-cli)
 
 [CLI change log](/docs/containers?topic=containers-cs_cli_changelog#cs_cli_changelog)
+
+* [Version v1.0.907](/docs/containers?topic=containers-cs_cli_changelog#cli-01907)
 
 * [Version v1.0.905](/docs/containers?topic=containers-cs_cli_changelog#cli-01905)
 
