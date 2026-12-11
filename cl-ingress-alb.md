@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-11"
 
 
 keywords: change log, version history, Ingress ALB
@@ -25,8 +25,44 @@ Review the version history for Ingress ALB.
 {: shortdesc}
 
 
+## Version 3.8.0
+{: #cl-ingress-alb-3.8.0}
+
+
+### 07 December 2026, Version 3.8.0 - 3.8.0_388410590_iks
+{: #cl-ingress-alb-380_388410590_iks}
+
+- No feature changes. Updates dependencies and base images to the latest versions.
+
+
+## Version 3.7.20
+{: #cl-ingress-alb-3.7.20}
+
+
+### 07 December 2026, Version 3.7.20 - 3.7.20_388407872_iks
+{: #cl-ingress-alb-3720_388407872_iks}
+
+- No feature changes. Updates dependencies and base images to the latest versions.
+
+
+## Version 3.7.19
+{: #cl-ingress-alb-3.7.19}
+
+
+### 07 December 2026, Version 3.7.19 - 3.7.19_388407864_iks
+{: #cl-ingress-alb-3719_388407864_iks}
+
+- No feature changes. Updates dependencies and base images to the latest versions.
+
+
 ## Version 3.7.16
 {: #cl-ingress-alb-3.7.16}
+
+
+### 07 December 2026, Version 3.7.16 - 3.7.16_388386782_iks
+{: #cl-ingress-alb-3716_388386782_iks}
+
+- Resolves the following CVEs: [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, [CVE-2026-111497](https://nvd.nist.gov/vuln/detail/cve-2026-111497){: external}, and [CVE-2026-116587](https://nvd.nist.gov/vuln/detail/cve-2026-116587){: external}.
 
 
 ### 09 November 2026, Version 3.7.16 - 3.7.16_384448678_iks
