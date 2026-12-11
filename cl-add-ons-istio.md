@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-11"
 
 
 keywords: change log, version history, Istio
@@ -55,6 +55,15 @@ Review the version history for Istio.
 {: #cl-add-ons-istio-1.31}
 
 
+### 11 December 2026, Version 1.31 - 1.31.5
+{: #cl-add-ons-istio-1315}
+
+[Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2025-11961](https://nvd.nist.gov/vuln/detail/cve-2025-11961){: external}, [CVE-2025-1352](https://nvd.nist.gov/vuln/detail/cve-2025-1352){: external}, [CVE-2025-1376](https://nvd.nist.gov/vuln/detail/cve-2025-1376){: external}, [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}, [CVE-2026-107708](https://nvd.nist.gov/vuln/detail/cve-2026-107708){: external}, [CVE-2026-107778](https://nvd.nist.gov/vuln/detail/cve-2026-107778){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, [CVE-2026-109518](https://nvd.nist.gov/vuln/detail/cve-2026-109518){: external}, [CVE-2026-112314](https://nvd.nist.gov/vuln/detail/cve-2026-112314){: external}, [CVE-2026-112315](https://nvd.nist.gov/vuln/detail/cve-2026-112315){: external}, [CVE-2026-112316](https://nvd.nist.gov/vuln/detail/cve-2026-112316){: external}, [CVE-2026-112317](https://nvd.nist.gov/vuln/detail/cve-2026-112317){: external}, [CVE-2026-112318](https://nvd.nist.gov/vuln/detail/cve-2026-112318){: external}, [CVE-2026-112319](https://nvd.nist.gov/vuln/detail/cve-2026-112319){: external}, [CVE-2026-112320](https://nvd.nist.gov/vuln/detail/cve-2026-112320){: external}, [CVE-2026-112321](https://nvd.nist.gov/vuln/detail/cve-2026-112321){: external}, [CVE-2026-112322](https://nvd.nist.gov/vuln/detail/cve-2026-112322){: external}, [CVE-2026-112323](https://nvd.nist.gov/vuln/detail/cve-2026-112323){: external}, [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/cve-2026-118380){: external}, [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/cve-2026-119079){: external}, [CVE-2026-18238](https://nvd.nist.gov/vuln/detail/cve-2026-18238){: external}, [CVE-2026-18313](https://nvd.nist.gov/vuln/detail/cve-2026-18313){: external}, [CVE-2026-18374](https://nvd.nist.gov/vuln/detail/cve-2026-18374){: external}, [CVE-2026-31911](https://nvd.nist.gov/vuln/detail/cve-2026-31911){: external}, [CVE-2026-31912](https://nvd.nist.gov/vuln/detail/cve-2026-31912){: external}, [CVE-2026-6244](https://nvd.nist.gov/vuln/detail/cve-2026-6244){: external}, [CVE-2026-6554](https://nvd.nist.gov/vuln/detail/cve-2026-6554){: external}, [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/cve-2026-71199){: external}, [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/cve-2026-71200){: external}, [CVE-2026-82560](https://nvd.nist.gov/vuln/detail/cve-2026-82560){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, and [CVE-2026-97399](https://nvd.nist.gov/vuln/detail/cve-2026-97399){: external}.
+- Updates in this version: See the Istio release notes for [Istio 1.31.5](https://istio.io/latest/news/releases/1.31.x/announcing-1.31.5/){: external}.
+
+
 ### 13 November 2026, Version 1.31 - 1.31.4
 {: #cl-add-ons-istio-1314}
 
@@ -84,6 +93,15 @@ Review the version history for Istio.
 
 ## Version 1.30
 {: #cl-add-ons-istio-1.30}
+
+
+### 11 December 2026, Version 1.30 - 1.30.9
+{: #cl-add-ons-istio-1309}
+
+[Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2025-11961](https://nvd.nist.gov/vuln/detail/cve-2025-11961){: external}, [CVE-2025-1352](https://nvd.nist.gov/vuln/detail/cve-2025-1352){: external}, [CVE-2025-1376](https://nvd.nist.gov/vuln/detail/cve-2025-1376){: external}, [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/cve-2026-107364){: external}, [CVE-2026-107708](https://nvd.nist.gov/vuln/detail/cve-2026-107708){: external}, [CVE-2026-107778](https://nvd.nist.gov/vuln/detail/cve-2026-107778){: external}, [CVE-2026-107884](https://nvd.nist.gov/vuln/detail/cve-2026-107884){: external}, [CVE-2026-109518](https://nvd.nist.gov/vuln/detail/cve-2026-109518){: external}, [CVE-2026-112314](https://nvd.nist.gov/vuln/detail/cve-2026-112314){: external}, [CVE-2026-112315](https://nvd.nist.gov/vuln/detail/cve-2026-112315){: external}, [CVE-2026-112316](https://nvd.nist.gov/vuln/detail/cve-2026-112316){: external}, [CVE-2026-112317](https://nvd.nist.gov/vuln/detail/cve-2026-112317){: external}, [CVE-2026-112318](https://nvd.nist.gov/vuln/detail/cve-2026-112318){: external}, [CVE-2026-112319](https://nvd.nist.gov/vuln/detail/cve-2026-112319){: external}, [CVE-2026-112320](https://nvd.nist.gov/vuln/detail/cve-2026-112320){: external}, [CVE-2026-112321](https://nvd.nist.gov/vuln/detail/cve-2026-112321){: external}, [CVE-2026-112322](https://nvd.nist.gov/vuln/detail/cve-2026-112322){: external}, [CVE-2026-112323](https://nvd.nist.gov/vuln/detail/cve-2026-112323){: external}, [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/cve-2026-118380){: external}, [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/cve-2026-119079){: external}, [CVE-2026-18238](https://nvd.nist.gov/vuln/detail/cve-2026-18238){: external}, [CVE-2026-18313](https://nvd.nist.gov/vuln/detail/cve-2026-18313){: external}, [CVE-2026-18374](https://nvd.nist.gov/vuln/detail/cve-2026-18374){: external}, [CVE-2026-31911](https://nvd.nist.gov/vuln/detail/cve-2026-31911){: external}, [CVE-2026-31912](https://nvd.nist.gov/vuln/detail/cve-2026-31912){: external}, [CVE-2026-6244](https://nvd.nist.gov/vuln/detail/cve-2026-6244){: external}, [CVE-2026-6554](https://nvd.nist.gov/vuln/detail/cve-2026-6554){: external}, [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/cve-2026-71199){: external}, [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/cve-2026-71200){: external}, [CVE-2026-82560](https://nvd.nist.gov/vuln/detail/cve-2026-82560){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, and [CVE-2026-97399](https://nvd.nist.gov/vuln/detail/cve-2026-97399){: external}.
+- Updates in this version: See the Istio release notes for [Istio 1.30.9](https://istio.io/latest/news/releases/1.30.x/announcing-1.30.9/){: external}.
 
 
 ### 13 November 2026, Version 1.30 - 1.30.8

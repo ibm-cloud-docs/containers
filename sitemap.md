@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-11"
 
 
 keywords: containers
@@ -517,6 +517,12 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [11 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1126)
+
+        * Istio cluster add-on patch updates.
+
+        * IBM Object CSI Driver cluster add-on patch updates.
 
     * [10 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1026)
 
@@ -7739,6 +7745,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.31](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.31)
 
+    * [11 December 2026, Version 1.31 - 1.31.5](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1315)
+
     * [13 November 2026, Version 1.31 - 1.31.4](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1314)
 
     * [05 November 2026, Version 1.31 - 1.31.3](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1313)
@@ -7748,6 +7756,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [23 September 2026, Version 1.31 - 1.31.0](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1310)
 
 * [Version 1.30](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.30)
+
+    * [11 December 2026, Version 1.30 - 1.30.9](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1309)
 
     * [13 November 2026, Version 1.30 - 1.30.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1308)
 
@@ -8357,6 +8367,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.0](/docs/containers?topic=containers-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-1.0)
 
+    * [11 December 2026, Version 1.0 - v1.0.33_386626851](/docs/containers?topic=containers-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1033_386626851)
+
     * [09 November 2026, Version 1.0 - v1.0.32_384363918](/docs/containers?topic=containers-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1032_384363918)
 
     * [29 October 2026, Version 1.0 - v1.0.31_379588168](/docs/containers?topic=containers-cl-add-ons-ibm-object-csi-driver#cl-add-ons-ibm-object-csi-driver-v1031_379588168)
@@ -8544,7 +8556,21 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 [Ingress ALB](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb)
 
+* [Version 3.8.0](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3.8.0)
+
+    * [07 December 2026, Version 3.8.0 - 3.8.0_388410590_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-380_388410590_iks)
+
+* [Version 3.7.20](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3.7.20)
+
+    * [07 December 2026, Version 3.7.20 - 3.7.20_388407872_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3720_388407872_iks)
+
+* [Version 3.7.19](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3.7.19)
+
+    * [07 December 2026, Version 3.7.19 - 3.7.19_388407864_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3719_388407864_iks)
+
 * [Version 3.7.16](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3.7.16)
+
+    * [07 December 2026, Version 3.7.16 - 3.7.16_388386782_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3716_388386782_iks)
 
     * [09 November 2026, Version 3.7.16 - 3.7.16_384448678_iks](/docs/containers?topic=containers-cl-ingress-alb#cl-ingress-alb-3716_384448678_iks)
 
