@@ -6667,6 +6667,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 [{{site.data.keyword.containerlong_notm}} CLI plug-in reference](/docs/containers?topic=containers-kubernetes-service-cli#kubernetes-service-cli)
 
+* [Global options](/docs/containers?topic=containers-kubernetes-service-cli#ks-cli-global-options)
+
+* [`ibmcloud ks help`](/docs/containers?topic=containers-kubernetes-service-cli#help-cli)
+
 * [Api commands](/docs/containers?topic=containers-kubernetes-service-cli#api-cli)
 
     * [`ibmcloud ks api`](/docs/containers?topic=containers-kubernetes-service-cli#api-cli)
