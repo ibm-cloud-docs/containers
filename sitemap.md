@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-14"
 
 
 keywords: containers
@@ -517,6 +517,16 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [14 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1426)
+
+        * Cluster autoscaler cluster add-on patch updates.
+
+    * [12 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1226)
+
+        * IBM Storage Operator cluster add-on patch updates.
+
+        * VPC File CSI Driver cluster add-on patch updates.
 
     * [11 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1126)
 
@@ -7899,6 +7909,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 2.0.0](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-2.0.0)
 
+    * [14 December 2026, Version 2.0.0 - v200-24-0_388364591](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-24-0_388364591)
+
     * [09 November 2026, Version 2.0.0 - v200-23-0_383663343](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-23-0_383663343)
 
     * [05 November 2026, Version 2.0.0 - v200-22-0_380357599](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-22-0_380357599)
@@ -7934,6 +7946,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [02 December 2025, Version 2.0.0 - v200-2_302959219](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v200-2_302959219)
 
 * [Version 1.2.4](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-1.2.4)
+
+    * [14 December 2026, Version 1.2.4 - v124-20-0_388383121](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v124-20-0_388383121)
 
     * [09 November 2026, Version 1.2.4 - v124-19-0_383663199](/docs/containers?topic=containers-cl-add-ons-cluster-autoscaler#cl-add-ons-cluster-autoscaler-v124-19-0_383663199)
 
@@ -8050,6 +8064,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-supported-versions)
 
 * [Version 1.0](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-1.0)
+
+    * [12 December 2026, Version 1.0 - v1.0.72_388064304](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1072_388064304)
 
     * [01 December 2026, Version 1.0 - v1.0.71_386093802](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1071_386093802)
 
@@ -8278,6 +8294,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
 
 * [Version 2.0](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-2.0)
+
+    * [12 December 2026, Version 2.0 - v2.0.65_388064980](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2065_388064980)
 
     * [01 December 2026, Version 2.0 - v2.0.64_386093580](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2064_386093580)
 

@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-14"
 
 
 keywords: change log, version history, Istio
@@ -40,6 +40,7 @@ ibmcloud ks cluster addon versions
 
 | Add-on version | Supported Kubernetes versions |
 |---|---|
+| `1.32` | `>=1.33.0 <1.38.0` |
 | `1.31` | `>=1.32.0 <1.38.0` |
 | `1.30` | `>=1.32.0 <1.37.0` |
 | `1.29` | `>=1.31.0 <1.36.0` |
