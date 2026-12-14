@@ -522,6 +522,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * Cluster autoscaler cluster add-on patch updates.
 
+        * Istio cluster add-on patch updates.
+
     * [12 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1226)
 
         * IBM Storage Operator cluster add-on patch updates.
@@ -7761,6 +7763,10 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-supported-versions)
 
+* [Version 1.32](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.32)
+
+    * [14 December 2026, Version 1.32 - 1.32.1](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1321)
+
 * [Version 1.31](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1.31)
 
     * [11 December 2026, Version 1.31 - 1.31.5](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1315)
@@ -9337,11 +9343,11 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Washington DC (`wdc`)](/docs/containers?topic=containers-classic-flavors#washington-dc-wdc)
 
 
-## Monitoring status best practices
-{: #sitemap_monitoring_status_best_practices}
+## Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows
+{: #sitemap_monitoring_status_and_maintenance_windows}
 
 
-[Monitoring status best practices](/docs/containers?topic=containers-best-practices#best-practices)
+[Monitoring {{site.data.keyword.cloud_notm}} status and maintenance windows](/docs/containers?topic=containers-best-practices#best-practices)
 
 * [Check for upcoming maintenance windows](/docs/containers?topic=containers-best-practices#monbp-checmaintwin)
 
