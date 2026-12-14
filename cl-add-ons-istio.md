@@ -52,6 +52,18 @@ Review the version history for Istio.
 {: shortdesc}
 
 
+## Version 1.32
+{: #cl-add-ons-istio-1.32}
+
+
+### 14 December 2026, Version 1.32 - 1.32.1
+{: #cl-add-ons-istio-1321}
+
+[Default version]{: tag-green}
+
+- Updates in this version: See the Istio release notes for [Istio 1.32.0](https://istio.io/latest/news/releases/1.32.x/announcing-1.32/){: external} and [Istio 1.32.1](https://istio.io/latest/news/releases/1.32.x/announcing-1.32.1/){: external}.
+
+
 ## Version 1.31
 {: #cl-add-ons-istio-1.31}
 
