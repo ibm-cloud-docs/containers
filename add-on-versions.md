@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2022, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-14"
 
 keywords: containers, add-ons, cluster addon
 
@@ -39,3 +39,6 @@ Istio `1.30`
 
 Istio `1.31`
 :   Supported Kubernetes versions: `>=1.32.0 <1.38.0`
+
+Istio `1.32`
+:   Supported Kubernetes versions: `>=1.33.0 <1.38.0`
