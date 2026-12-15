@@ -846,10 +846,6 @@ VPC File CSI Driver cluster add-on patch updates.
 
 
 
-### 4 August 2026
-{: #containers-aug0426}
-{: release-note}
-
 
 
 ### 3 August 2026
