@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-15"
 
 keywords: containers, classic, vpc, migrate, global resources, IAM policies, add-ons, clusterMigrationStatus
 
@@ -42,6 +42,10 @@ The migration service runs the following sub-operations automatically after clus
 
 
 **Ingress ALBs (IKS clusters only)**: All ALBs are migrated to the VPC cluster as Traefik ALBs, whether the Classic cluster runs NGINX or Traefik ALBs. Update the Ingress class to Traefik in all Ingress resources where it is currently set to NGINX. For more information, see [Traefik managed Ingress class](/docs/containers?topic=containers-managed-traefik-ingress-about#traefik-managed-ingress-class).
+
+
+
+
 
 
 ## Monitor migration status
