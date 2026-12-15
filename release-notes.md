@@ -5,7 +5,7 @@ copyright:
 lastupdated: "2026-12-15"
 
 
-keywords: kubernetes, release notes, containers, {{site.data.keyword.containerlong_notm}}
+keywords: kubernetes, release notes, containers, {{site.data.keyword.containerlong_notm}}, documentation changes, monthly release notes, changelog, what's new
 
 subcollection: containers
 
@@ -20,7 +20,7 @@ content-type: release-note
 # Release notes
 {: #containers-relnotes}
 
-Use the release notes to learn about the latest changes to the documentation that are grouped by month.
+Review monthly release notes and change logs to learn about the latest feature updates, improvements, and documentation changes for {{site.data.keyword.containerlong}}.
 {: shortdesc}
 
 Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, security bulletins, or maintenance notifications? See [{{site.data.keyword.cloud_notm}} status](https://cloud.ibm.com/status?selected=status).

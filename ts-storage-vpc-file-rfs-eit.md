@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-15"
 
 
 keywords: kubernetes, containers, rfs, regional file storage, eit, encryption in transit, stunnel, troubleshooting
@@ -131,6 +131,6 @@ To resolve the issue, choose one of the following options:
 ## Related topics
 {: #ts-rfs-eit-related}
 
-- [Regional File Storage encryption in transit (Beta)](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit)
+- [Regional File Storage encryption in transit](/docs/containers?topic=containers-storage-file-vpc-eit#vpc-file-rfs-eit)
 - [Why do I see an `UnresponsiveMountHelperContainerUtility` error?](/docs/containers?topic=containers-ts-storage-vpc-file-eit-unresponsive)
 - [Why do I see a `MetadataServiceNotEnabled` error?](/docs/containers?topic=containers-ts-storage-vpc-file-eit-metadata)

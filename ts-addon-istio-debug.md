@@ -1,11 +1,11 @@
 ---
 
 copyright:
-  years: 2014, 2025
-lastupdated: "2025-09-02"
+  years: 2014, 2026
+lastupdated: "2026-12-15"
 
 
-keywords: kubernetes, help, debug istio, troubleshoot istio, istio add-on debug
+keywords: kubernetes, help, debug istio, troubleshoot istio, istio add-on debug, istioctl analyze, istio sidecar, service mesh, envoy proxy
 
 subcollection: containers
 content-type: troubleshoot
@@ -24,7 +24,7 @@ content-type: troubleshoot
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf}
 
-To further troubleshoot the [managed Istio add-on](/docs/containers?topic=containers-istio), consider the following debugging tools.
+Use debugging tools such as istioctl analyze, sidecar version checks, and Envoy proxy logs to troubleshoot the managed Istio add-on in your cluster.
 {: shortdesc}
 
 1. Ensure that your Istio components all run the same version of managed Istio. Whenever the Istio add-on is updated to a new patch or minor version, the Istio control plane is automatically updated, but you must [manually update your data plane components](/docs/containers?topic=containers-istio-update#update_client_sidecar), including the `istioctl` client and the Istio sidecars for your app.
