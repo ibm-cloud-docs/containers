@@ -6,7 +6,7 @@ copyright:
 lastupdated: "2026-12-15"
 
 
-keywords: change log, version history, 1.37
+keywords: change log, version history, 1.37, kubernetes 1.37, worker node updates, patch updates, release notes
 
 subcollection: containers
 

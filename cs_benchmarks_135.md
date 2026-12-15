@@ -1,10 +1,10 @@
 ---
 
-copyright: 
+copyright:
   years: 2026, 2026
-lastupdated: "2026-05-18"
+lastupdated: "2026-12-15"
 
-keywords: containers, benchmarks, 1.35, containers benchmarks, containers 1.35
+keywords: kubernetes, cis benchmark, security benchmark, 1.35 benchmark, compliance, worker node security, kubernetes compliance
 
 subcollection: containers
 
@@ -15,8 +15,10 @@ subcollection: containers
 # 1.35 CIS Kubernetes benchmark
 {: #cis-benchmark-135}
 
-The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes/){: external} as a framework of specific steps to configure Kubernetes more securely and with standards that are commensurate to various industry regulations. This document contains the results of the version 1.5 CIS Kubernetes benchmark for clusters that run Kubernetes version 1.35. For more information or help understanding the benchmark, see [Using the benchmark](/docs/containers?topic=containers-cis-benchmark).
+Review the Center for Internet Security (CIS) Kubernetes benchmark results for clusters that run {{site.data.keyword.containerlong_notm}} version 1.35.
 {: shortdesc}
+
+The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes/){: external} as a framework of specific steps to configure Kubernetes more securely and with standards that are commensurate to various industry regulations. For more information, see [Using the benchmark](/docs/containers?topic=containers-cis-benchmark).
 
 
 ## 1 Master node security configuration

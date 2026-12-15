@@ -2,10 +2,10 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-06-01"
+lastupdated: "2026-12-15"
 
 
-keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, red hat, encrypt, security, kms, root key, crk
+keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, red hat, encrypt, security, kms, root key, crk, byok, key protect, hyper protect crypto services, data encryption
 
 subcollection: containers
 
@@ -19,7 +19,7 @@ subcollection: containers
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} 
 
-Protect sensitive information in your {{site.data.keyword.containerlong}} cluster to ensure data integrity and to prevent your data from being exposed to unauthorized users by setting up a key management service (KMS) provider.
+Protect sensitive data in your {{site.data.keyword.containerlong}} cluster, ensure data integrity, and manage encryption keys by setting up a KMS provider.
 {: shortdesc}
 
 {{site.data.keyword.containerlong_notm}} offers encryption at several layers in your cluster. Encryption for some components is managed by IBM while, for other components, you have the option to bring your own KMS provider credentials to manage encryption yourself.
