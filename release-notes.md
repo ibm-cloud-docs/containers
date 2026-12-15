@@ -29,6 +29,8 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 ## December 2026
 {: #containers-dec26}
 
+
+
 ### 14 December 2026
 {: #containers-dec1426}
 {: release-note}
