@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-24"
+lastupdated: "2026-12-16"
 
 
 keywords: portworx, kubernetes, containers
@@ -31,7 +31,7 @@ Before you begin:
 
 - [Create or use an existing cluster](/docs/containers?topic=containers-clusters).
 
-- If you want to use non-SDS worker nodes in a classic cluster [add a block storage device to your worker node](/docs/containers?topic=containers-utilities#manual_block).
+- If you want to use non-SDS worker nodes, [prepare your cluster for Portworx](/docs/containers?topic=containers-storage_portworx_preparing).
 
 - Choose if you want to [use the internal Portworx key-value database (KVDB)](/docs/containers?topic=containers-storage_portworx_kv_store) or [create a Databases for etcd service instance](/docs/containers?topic=containers-storage_portworx_kv_store) to store the Portworx configuration and metadata.
 

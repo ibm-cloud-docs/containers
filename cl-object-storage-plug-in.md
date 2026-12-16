@@ -37,6 +37,7 @@ Review the version history for Object Storage plug in.
 - Enforce the secret's allowed_ns validation check when ibm.io/validate-bucket is `no` 
 - 
 - 
+- Support Ubuntu 24.04 matrix: s3fs fuse 1.97 for Ubuntu 24.04
 
 
 ### 02 November 2026, Version 2.2 - 2.2.61

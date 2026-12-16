@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-16"
 
 
 keywords: containers
@@ -5788,16 +5788,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Migrating Portworx encrypted volumes](/docs/containers?topic=containers-migrate_hpcs_kp_px#hpcs-kp-migration-px-steps)
 
 [IBM Cloud storage utilities](/docs/containers?topic=containers-utilities#utilities)
-
-* [Classic: Installing the IBM Cloud Block Storage Attacher plug-in (beta)](/docs/containers?topic=containers-utilities#block_storage_attacher)
-
-    * [Updating the IBM Cloud Block Storage Attacher plug-in](/docs/containers?topic=containers-utilities#update_block_attacher)
-
-    * [Removing the IBM Cloud Block Volume Attacher plug-in](/docs/containers?topic=containers-utilities#remove_block_attacher)
-
-* [Classic: Manually adding block storage to specific worker nodes](/docs/containers?topic=containers-utilities#manual_block)
-
-* [Classic: Attaching raw block storage to non-SDS worker nodes](/docs/containers?topic=containers-utilities#attach_block)
 
 * [VPC: Adding raw {{site.data.keyword.block_storage_is_short}} to VPC worker nodes by using the API](/docs/containers?topic=containers-utilities#vpc_api_attach)
 

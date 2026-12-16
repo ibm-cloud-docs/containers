@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-16"
 
 
 keywords: kubernetes, logmet, logs, metrics, recovery, autorecovery
@@ -106,7 +106,6 @@ What are the sources that I can configure log forwarding for?
 
     Pods
     :   `portworx-***`
-    :   `ibmcloud-block-storage-attacher-***`
     :   `ibmcloud-block-storage-driver-***`
     :   `ibmcloud-block-storage-plugin-***`
     :   `ibmcloud-object-storage-plugin-***`
