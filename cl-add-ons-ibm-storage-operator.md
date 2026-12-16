@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-16"
 
 
 keywords: change log, version history, IBM Storage Operator
@@ -184,7 +184,7 @@ Review the version history for IBM Storage Operator.
 
 - Resolves the following CVEs: [CVE-2025-5278](https://nvd.nist.gov/vuln/detail/cve-2025-5278){: external}, [CVE-2026-5450](https://nvd.nist.gov/vuln/detail/cve-2026-5450){: external}, and [CVE-2026-42505](https://nvd.nist.gov/vuln/detail/cve-2026-42505){: external}.
 - Updates Go to version `1.25.12`.
-- Encryption in Transit (EIT) is now supported for DP2 profile-based storage classes on ROKS clusters (RHCOS-based worker nodes).
+- 
 - Automatic log collection for failed EIT mount jobs to aid in troubleshooting.
 - `ibm-vpc-package-deployer v1.0.8`
 
@@ -337,7 +337,7 @@ Review the version history for IBM Storage Operator.
 
 - Resolves the following CVEs: [CVE-2025-8058](https://nvd.nist.gov/vuln/detail/cve-2025-8058){: external}.
 - Updates Go to version `1.23.12`.
-- Adds EIT support for OpenShift clusters with RHEL worker nodes.
+- 
 - Adds 3 new storage classes: ibmc-vpc-file-regional, ibmc-vpc-file-regional-max-bandwidth, and ibmc-vpc-file-regional-max-bandwidth-sds. These classes are based on VPC regional file share profiles and are available in Beta for allowlisted accounts.
 - `ibm-vpc-package-deployer v1.0.5`
 
@@ -349,7 +349,7 @@ Review the version history for IBM Storage Operator.
 
 - Updates Go to version `1.23.11`.
 - Fixes an issue with setting the default storage class from the add-on configMap. 
-- Added EIT support for RHEL 9.6 OS.
+- 
 - `ibm-vpc-package-deployer v1.0.4`
 
 
