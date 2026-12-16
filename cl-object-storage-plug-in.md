@@ -35,8 +35,8 @@ Review the version history for Object Storage plug in.
 - Resolves the following CVEs: [CVE-2026-8680](https://nvd.nist.gov/vuln/detail/cve-2026-8680){: external}, [CVE-2026-9581](https://nvd.nist.gov/vuln/detail/cve-2026-9581){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, and [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}.
 - Updates Go to version `1.27.4`.
 - Enforce the secret's allowed_ns validation check when ibm.io/validate-bucket is `no` 
-- Support for RHCOS 10 worker nodes
-- Support RHEL matrix: s3fs fuse 1.95 for RHEL 8, s3fs fuse 1.97 for Ubuntu 24.04, RHEL 9 and RHEL 10
+- 
+- 
 
 
 ### 02 November 2026, Version 2.2 - 2.2.61
@@ -62,7 +62,7 @@ Review the version history for Object Storage plug in.
 
 - Resolves the following CVEs: [CVE-2026-33818](https://nvd.nist.gov/vuln/detail/cve-2026-33818){: external}, [CVE-2026-39821](https://nvd.nist.gov/vuln/detail/cve-2026-39821){: external}, [CVE-2026-46600](https://nvd.nist.gov/vuln/detail/cve-2026-46600){: external}, [CVE-2026-56853](https://nvd.nist.gov/vuln/detail/cve-2026-56853){: external}, [CVE-2026-56858](https://nvd.nist.gov/vuln/detail/cve-2026-56858){: external}, [CVE-2026-56859](https://nvd.nist.gov/vuln/detail/cve-2026-56859){: external}, [CVE-2026-56860](https://nvd.nist.gov/vuln/detail/cve-2026-56860){: external}, and [CVE-2026-56862](https://nvd.nist.gov/vuln/detail/cve-2026-56862){: external}.
 - Updates Go to version `1.26.6`.
-- WORKER_OS detection issue on RHEL 9 due to unquoted tr syntax in ibmc.sh 
+-  
 
 
 ### 15 August 2026, Version 2.2 - 2.2.58
