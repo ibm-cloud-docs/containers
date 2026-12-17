@@ -143,7 +143,7 @@ Before you begin, make sure that you have the [**Operator** or **Administrator**
     :   Specify this  option if the worker pool is the first in the cluster.
 
     `--operating-system UBUNTU_20_64|UBUNTU_24_64`
-:   Optional. The operating system of the worker nodes in your cluster. For a list of available operating systems by cluster version, see the [Kubernetes version information](/docs/containers?topic=containers-cs_versions). If no option is specified, the default operating system that corresponds to the cluster version is used.
+    :   Optional. The operating system of the worker nodes in your cluster. For a list of available operating systems by cluster version, see the [Kubernetes version information](/docs/containers?topic=containers-cs_versions). If no option is specified, the default operating system that corresponds to the cluster version is used.
 
     `--kms-account-id ACCOUNT`
     :   **Optional**: Specify the account where your KMS instance resides. Include the `--kms-instance-id` and `--crk` options as well.

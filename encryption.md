@@ -65,8 +65,6 @@ Classic worker nodes
 :   The primary disk has the kernel images to boot your worker node. This disk is unencrypted. The secondary disk has the container file system and locally pulled images. This disk is AES 256-bit encrypted with an IBM-managed LUKS encryption key that is unique to the worker node and stored as a Kubernetes secret in your cluster. When you reload or update your worker nodes, the LUKS keys are rotated.
 
 
-
-
 ## Cluster secrets
 {: #cluster-secret-encryption}
 

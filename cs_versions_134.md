@@ -23,7 +23,6 @@ subcollection: containers
 Review information about version 1.34 of {{site.data.keyword.containerlong}}. For more information about Kubernetes project version 1.34, see the [Kubernetes change log](https://kubernetes.io/releases/notes/.){: external}.
 {: shortdesc}
 
-
 This version is deprecated. Update your cluster to a [supported version](/docs/containers?topic=containers-cs_versions) as soon as possible.
 {: deprecated}
 

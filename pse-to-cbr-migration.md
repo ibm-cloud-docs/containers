@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-08-11"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, private service endpoint, containers, context based restrictions
@@ -249,7 +249,7 @@ ibmcloud ks cluster master private-service-endpoint allowlist disable -c CLUSTER
 
 Now that the CBR rule is protecting your cluster's private service endpoint, verify it is working as expected. Run the same tests that you [completed earlier](#pse-cbr-before).
 
-1. {[target_ both]}. 
+1. [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster). 
 
 1. Run the following command against this cluster using a `kubeconfig` that targets the private service endpoint.
 
