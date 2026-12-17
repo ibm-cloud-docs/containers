@@ -120,13 +120,11 @@ Classic clusters
 The operating systems available to you depend on the cluster type you chose.
 
 
-
 Ubuntu 24
 :   For more information, see the [Ubuntu 24.04 release notes](https://discourse.ubuntu.com/t/ubuntu-24-04-lts-noble-numbat-release-notes/39890){: external}. Note that with Ubuntu 24, NTP uses `timesyncd` and related commands might be updated.
 
 Migrating to a new OS? See [Migrating to a new Ubuntu version](/docs/containers?topic=containers-ubuntu-migrate).
 {: tip}
-
 
 
 

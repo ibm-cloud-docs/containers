@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-02-20"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -216,8 +216,6 @@ What do I need to be aware of before I delete persistent storage?
 
 I deleted my storage instance. Why can I still see my instance?
 :   After you remove persistent storage, it can take up to 72 hours for the removal to be fully processed and for the storage to disappear from your {{site.data.keyword.cloud_notm}} console or CLI.
-
-
 
 ## Cleaning up persistent storage
 {: #vpc-storage-remove-file}

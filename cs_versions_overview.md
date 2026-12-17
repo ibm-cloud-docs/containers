@@ -39,7 +39,6 @@ Dates that are marked with a dagger (`†`) are tentative and subject to change.
 
 
 
-
 |Version|Release date|End of support|Operating systems|Related links|
 |---|---|---|---|---|
 |1.37|03 November 2026|26 October 2027†|UBUNTU 24 64| - [1.37 details and update actions](/docs/containers?topic=containers-cs_versions_137)  \n - [Change log](/docs/containers?topic=containers-changelog_137)|
@@ -112,10 +111,6 @@ Estimated days and versions are provided for general understanding. Actual avail
     {: important}
 
 5. **Archived**: The version is unsupported with no upgrade path available. IBM provides no support and reserves the right to shut down the control planes for archived clusters.
-
-
-
-
 
 {{site.data.keyword.containerlong_notm}} has **not** expanded its supported skew between core node and control plane components by one minor version.  The supported skew remains `n-2`. For more information, see [Changes to supported skew between control plane and node versions](https://kubernetes.io/blog/2023/08/15/kubernetes-v1-28-release/#changes-to-supported-skew-between-control-plane-and-node-versions) for the Kubernetes community information.
 {: note}

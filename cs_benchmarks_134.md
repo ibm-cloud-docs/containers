@@ -20,7 +20,6 @@ Review the Center for Internet Security (CIS) Kubernetes benchmark results for c
 
 The Center for Internet Security (CIS) publishes the [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes/){: external} as a framework of specific steps to configure Kubernetes more securely and with standards that are commensurate to various industry regulations. For more information, see [Using the benchmark](/docs/containers?topic=containers-cis-benchmark).
 
-
 This version is deprecated. Update your cluster to a [supported version](/docs/containers?topic=containers-cs_versions) as soon as possible.
 {: deprecated}
 
