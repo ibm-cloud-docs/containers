@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-31"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, kubernetes, logmet, logs, metrics, audit, events
@@ -37,15 +37,10 @@ To monitor user-initiated, Kubernetes administrative activity made within your c
 Before you set up a Kubernetes API audit configuration, review the following information.
 
 
-
-
-
-Audit logs use the following policies in the `IBM-Cloud/kube-samples` [GitHub repo](https://github.com/IBM-Cloud/kube-samples){: external}. Starting with version 1.30, the policies were updated to closely follow those used by Red Hat for OpenShift. Both sets of policies are listed here:
+Audit logs use the following policies in the `IBM-Cloud/kube-samples` [GitHub repo](https://github.com/IBM-Cloud/kube-samples){: external}. Starting with version 1.30, the policies were updated. Both sets of policies are listed here:
 
 - [`default` policy](https://github.com/IBM-Cloud/kube-samples/blob/master/kube-audit/kube-audit-policy.yaml){: external}.
 - [`verbose` policy](https://github.com/IBM-Cloud/kube-samples/blob/master/kube-audit/kube-audit-policy-verbose.yaml){: external}.
-
-
 
 
 You can't modify the default policy or apply your own custom policy.
@@ -93,8 +88,6 @@ The Kubernetes audit system in your cluster consists of an audit webhook, a log 
     {: pre}
 
 4. Create a configuration file named `ibmcloud-kube-audit.yaml`. This configuration file creates a log collection service and a deployment that pulls the `icr.io/ibm/ibmcloud-kube-audit-to-ibm-cloud-logs` image to create a log collection container. {: #apply-deployment}
-
-    
     
     ```yaml
     apiVersion: v1
@@ -200,8 +193,6 @@ The Kubernetes audit system in your cluster consists of an audit webhook, a log 
                   k8s-app: konnectivity-agent
     ```
     {: codeblock} 
-
-    
 
 5. Create the deployment in the `ibm-kube-audit` namespace of your cluster.
     ```sh
@@ -693,8 +684,6 @@ Before you begin, ensure that you reviewed the [considerations and prerequisites
 
 After the master refresh completes, your logs are sent to the private IP address of your logging resource.
 
-
-
 ### Forwarding Kubernetes API audit logs to an external server on the public Internet
 {: #audit-api-server-external}
 
@@ -765,10 +754,6 @@ See [Verifying, updating, and deleting log forwarding](/docs/containers?topic=co
 
 If you are noticing errors when retrieving audit logs when they've been previously working, this might be due to the certificate authority used for audit logs expiring or rotated. Repeat the previous steps to setup a webhook and renew the certificate. Also, you can look for the Kubernetes metric called `apiserver_audit_error_total{plugin="webhook"}` which indicates whether your webhook certificate has expired.
 {: tip}
-
-
-
-
 
 
 ## Service audit logs

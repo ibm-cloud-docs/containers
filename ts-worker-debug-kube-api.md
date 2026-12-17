@@ -1,8 +1,8 @@
 ---
 
 copyright: 
-  years: 2014, 2025
-lastupdated: "2025-09-27"
+  years: 2014, 2026
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity
@@ -65,7 +65,6 @@ Before you begin, make sure that you have the **Manager** service access role in
     /var/log/kube-proxy.log
     /var/log/kubelet.log
     /var/log/syslog
-    
     ```
     {: screen}
 

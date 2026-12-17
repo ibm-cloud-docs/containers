@@ -2,7 +2,7 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-10-01"
+lastupdated: "2026-12-17"
 
 
 keywords: key protect, hpcs, kp, migrate, encryption
@@ -21,9 +21,8 @@ If your storage components use HPCS and you need to migrate them to use Key Prot
 {: #before}
 
 
-Before you begin, make sure to backup all of your apps and data using a backup tool such as Velero or OpenShift API for Data Protection.
+Before you begin, make sure to backup all of your apps and data using a backup tool such as Velero.
     - [Velero](/docs/containers?topic=containers-data-portability#export-velero)
-    - [OpenShift API for Data Protection](https://www.redhat.com/en/blog/how-to-backup-and-restore-stateful-applications-on-openshift-using-oadp-and-odf){: external}
 
 
 ## Step 1. Get access to migration tools
@@ -126,7 +125,6 @@ Generated   : 2026-03-13T09:08:09Z
 {: #migrate-script}
 
 Different components require different steps for migration. Follow the links for the components that are listed in the output of your detection script. Note that some of these components have migration steps that use other scripts included in the `hpcs-2-kp-k8s.zip` file you downloaded earlier.
-
 
 - [Cloud Object Storage (COS)](/docs/containers?topic=containers-migrate_hpcs_kp_cos)
 - [VPC Block Storage](/docs/containers?topic=containers-migrate_hpcs_kms_block)

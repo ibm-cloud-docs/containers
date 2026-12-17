@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-04-15"
+lastupdated: "2026-12-17"
 
 
 keywords: cbr, containers, context based restrictions, security, cbr scenario, cbr
@@ -158,12 +158,12 @@ Similar to the previous scenario, in this scenario you allow different IP addres
 1. Create four network zones, one for each of the IP addresses you want to allow to access either the public or private `cluster` APIs or the public or private `management` APIs. Note that you can include multiple IP addresses or CIDRs, separated by a comma, that you want to allow to access your clusters. 
 
     ```sh
-    ibmcloud cbr zone-create --addresses 1.2.3.4,12.12.12.0/24 --description "Allowed Public IP Addresses for IKS and ROKS APIs" --name "public-mgmt-zone"
+    ibmcloud cbr zone-create --addresses 1.2.3.4,12.12.12.0/24 --description "Allowed Public IP Addresses for IKS APIs" --name "public-mgmt-zone"
     ```
     {: pre}
     
     ```sh
-    ibmcloud cbr zone-create --addresses 10.20.20.20,10.10.10.0/24 --description "Allowed Private IP Addresses IKS and ROKS APIs" --name "private-mgmt-zone"
+    ibmcloud cbr zone-create --addresses 10.20.20.20,10.10.10.0/24 --description "Allowed Private IP Addresses IKS APIs" --name "private-mgmt-zone"
     ```
     {: pre}
     

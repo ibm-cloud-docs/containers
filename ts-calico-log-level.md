@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2021, 2026
-lastupdated: "2026-06-25"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -32,12 +32,8 @@ You experience issues with Calico components such as pods that don't deploy or i
 You experience issues with Calico components such as pods that don't deploy or intermittent networking issues.
 {: tsSymptoms}
 
-
-
 The Calico Operator determines the number of `calico-typha` pods based on the number of cluster workers and does not consider tainted nodes. If you have fewer than 3 untainted nodes in your cluster, or have a very large cluster with a small number of untainted nodes, you might have one or more `calico-typha` pods stuck in `Pending` state because the pod can't find an untainted node to run on. Usually, this doesn't cause an issue as long as there is at least one `calico-typha` pod in Running state. However, for high availability it is recommended to have at least two `calico-typha` pods always running. As a best practice, make sure that there are enough untainted nodes to run all the `calico-typha` pods that are created by the Calico operator.
 {: note}
-
-
 
 Calico networking issues can be difficult to diagnose without detailed logging. The default log level for Calico components is set to `info`, which provides basic operational information but might not include enough detail to troubleshoot complex networking problems.
 {: tsCauses}
@@ -51,7 +47,6 @@ Increase the logging level of Calico components to `debug` to gather more detail
 Complete the following steps to increase the log level for the `calico-typha` component.
 
 1. Run the following command to edit the `calico-typha` deployment. 
-    
     For 1.29 and later:
     ```sh
     kubectl edit deploy calico-typha -n calico-system
@@ -124,7 +119,6 @@ Complete the following steps to increase the log level for the `calico-cni` comp
 Complete the following steps to increase the log level for the `calico-node` component.
 
 1. Run the following command: 
-    
     For 1.29 and later:
     ```sh
     kubectl edit ds calico-node -n calico-system
@@ -154,7 +148,6 @@ Complete the following steps to increase the log level for the `calico-node` com
 Complete the following steps to increase the log level for the `calico-kube-controllers` component.
 
 1. Edit the deployment by running the following command.
-    
     For 1.29 and later:
     ```sh
     kubectl edit deploy calico-kube-controllers -n calico-system
@@ -189,7 +182,6 @@ Complete the following steps to increase the log level for the `calico-kube-cont
     {: pre}
 
 2. Get the logs for the `calico-node` pod on the worker node where the problem occurred.
-    
     For 1.29 and later:
     ```sh
     kubectl logs calico-typha-aaa11111a-aaaaa -n calico-system
@@ -203,7 +195,6 @@ Complete the following steps to increase the log level for the `calico-kube-cont
     {: pre}
 
 3. Get logs for the `calico-kube-controllers` pod.
-    
     For 1.29 and later:
     ```sh
     kubectl logs calico-kube-controllers-11aaa11aa1-a1a1a -n calico-system

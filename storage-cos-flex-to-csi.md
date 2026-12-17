@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-10-30"
+lastupdated: "2026-12-17"
 
 keywords: object storage, containers, cos, FlexVolume, CSI, migrate, migration, cos-flex-to-csi, flex-to-csi, csi driver, object storage migration
 
@@ -63,8 +63,8 @@ The `cos-flex-to-csi` tool provides a safe, non-destructive migration path:
 
 Before you install and run the migration tool, confirm that your environment meets the following requirements.
 
-- Your cluster is a VPC Gen 2 cluster running {{site.data.keyword.containerlong_notm}} or {{site.data.keyword.openshiftlong_notm}}. Classic infrastructure clusters are not supported because the {{site.data.keyword.cos_full_notm}} CSI driver add-on is available only on VPC clusters.
-- At least one worker node in your cluster runs Ubuntu or Red Hat CoreOS (RHCOS).
+- Your cluster is a VPC Gen 2 cluster running {{site.data.keyword.containerlong_notm}}. Classic infrastructure clusters are not supported because the {{site.data.keyword.cos_full_notm}} CSI driver add-on is available only on VPC clusters.
+- At least one worker node in your cluster runs Ubuntu.
 - The {{site.data.keyword.cos_full_notm}} CSI driver add-on is installed in your cluster. To install it, see [Installing the {{site.data.keyword.cos_full_notm}} cluster add-on](/docs/containers?topic=containers-storage-cos-install-addon).
 - Your `KUBECONFIG` environment variable is set and you have `kubectl` (or `oc`) access to your cluster.
 - The `cos-flex-to-csi` tool is run from a Linux (amd64 or arm64) or macOS (amd64 or arm64) machine with outbound internet access to GitHub. If your environment does not have internet access, use the `--no-upgrade` flag on the `migrate` command to skip the automatic self-upgrade check during migration.
@@ -462,7 +462,7 @@ The following scenarios are not supported in the current version of the migratio
 
 - **Classic infrastructure clusters** are not supported. The {{site.data.keyword.cos_full_notm}} CSI driver add-on is available only on VPC Gen 2 clusters, so migration is not possible on Classic clusters. The FlexVolume driver continues to be supported on Classic clusters.
 - **Cleanup of original FlexVolume resources** is not automated. You must manually remove the original PVCs and secrets after verifying the migration and updating your workloads. Because an original secret can be in a different namespace than the PVC and can be used by other PVCs, check that no other PVC still uses a secret before you delete it.
-- **Unsupported node operating systems:** At least one worker node in the cluster must run Ubuntu or Red Hat CoreOS (RHCOS). Clusters with only RHEL nodes are not supported.
+- **Unsupported node operating systems:** At least one worker node in the cluster must run Ubuntu. Clusters with only RHEL nodes are not supported.
 - **Air-gapped environments:** The automatic self-upgrade feature requires outbound internet access to GitHub. Use the `--no-upgrade` flag on the `migrate` command to skip the upgrade check in air-gapped environments. Do not run `./cos-flex-to-csi --upgrade` in air-gapped environments. Instead, manually download a specific verified release.
 - **Backing PVs with `ibm.io/auto-delete-bucket: true`:** Migration is blocked for any FlexVolume PVC whose backing PV has the `ibm.io/auto-delete-bucket: true` annotation. You must manually patch the annotation to `false` on the PV before you can migrate. For more information, see [Resolving blocked PVCs](#cos-flex-to-csi-auto-delete-bucket).
 

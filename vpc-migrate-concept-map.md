@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-17"
 
 keywords: containers, classic, vpc, migrate, concept map, mapping, equivalent, comparison
 
@@ -56,7 +56,6 @@ Use this reference to find the VPC equivalent for Classic infrastructure concept
 | Classic Block Storage (Endurance/Performance) | VPC Block Storage | Provisioned as `ibmc-vpc-block-*` storage classes. PVC data is migrated via BRS. |
 | Classic File Storage (NFS) | VPC File Storage | Provisioned as `ibmc-vpc-file-*` storage classes. PVC data is migrated via BRS. Classic File Storage for Classic is not supported on VPC. |
 | Classic Object Storage (COS) | IBM Cloud Object Storage (same) | COS buckets are not cluster-specific; no migration required. Update any cluster-side credentials. |
-| ODF on Classic | ODF on VPC | **Not migrated automatically.** Install ODF on the VPC cluster before you start workload migration. See [VPC: Installing ODF](/docs/openshift?topic=openshift-deploy-odf-vpc). |
 | Portworx on Classic | Portworx on VPC | **Not migrated automatically.** Install Portworx on the VPC cluster before you start workload migration. See [Installing Portworx in your cluster](/docs/containers?topic=containers-storage_portworx_deploy). |
 {: caption="Classic-to-VPC storage concepts" caption-side="bottom"}
 

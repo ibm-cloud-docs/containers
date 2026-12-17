@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, vlan
@@ -26,8 +26,6 @@ After you initially set up your network when you [create a cluster](/docs/contai
 
 The content on this page is specific to **classic clusters only**. For information about VPC clusters, see [VPC cluster networking](/docs/containers?topic=containers-vpc-subnets).
 {: note}
-
-
 
 ## Setting up the private cloud service endpoint
 {: #set-up-private-se}
@@ -80,8 +78,6 @@ Did you create a cluster with only a private cloud service endpoint before you e
 
 Enable or disable the public cloud service endpoint for your cluster.
 {: shortdesc}
-
-
 
 The public cloud service endpoint makes your Kubernetes master publicly accessible. Your worker nodes and your authorized cluster users can securely communicate with the Kubernetes master over the public network. For more information, see [Worker-to-master and user-to-master communication](/docs/containers?topic=containers-plan_basics#internet-facing).
 
@@ -214,7 +210,6 @@ Removing all workers from a VLAN removes the IP address of the Ingress ALB in th
 
 
 
-
 [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
 
 
@@ -309,8 +304,6 @@ To change the VLANs that a worker pool uses to provision worker nodes:
         ibmcloud ks worker-pool rebalance --cluster CLUSTER_NAME_OR_ID --worker-pool POOL_NAME
         ```
         {: pre}
-
-        
 
 8. Optional: Repeat steps 2–7 for each worker pool in your cluster. After you complete these steps, all worker nodes in your cluster are set up with the new VLANs.
 

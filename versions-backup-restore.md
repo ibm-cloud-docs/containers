@@ -1,8 +1,8 @@
 ---
 
 copyright: 
-  years: 2014, 2025
-lastupdated: "2025-07-21"
+  years: 2014, 2026
+lastupdated: "2026-12-17"
 
 
 keywords: back up, restore, changelog, kubernetes
@@ -48,7 +48,7 @@ The following table shows the changes that are in version `1.0.5` of the `ibmclo
 
 
 - Image tags: `v100`  
-- Supported cluster versions: 1.10 - 1.20  
+- Supported cluster versions: 1.10 - 1.20
 - Images are now signed.  
 - The `ibmcloud-backup-restore` Helm chart now pulls the universal base image (UBI) from the proxy image registry.  
 - Resources that are deployed by the `ibmcloud-backup-restore` Helm chart are now linked with the corresponding source code and build URLs.  

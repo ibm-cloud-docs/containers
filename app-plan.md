@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, deploy, app, containers
@@ -62,7 +62,7 @@ Check out the [Twelve-Factor App](https://12factor.net/){: external}, a language
 ### What about serverless apps?
 {: #apps_serverless}
 
-You can run serverless apps and jobs through the [{{site.data.keyword.codeenginefull_notm}}](/docs/codeengine?topic=codeengine-getting-started) service. {{site.data.keyword.codeengineshort}} can also build your images for you. {{site.data.keyword.codeengineshort}} is designed so that you don't need to interact with the underlying technology it is built upon. However, if you have existing tooling that is based upon Kubernetes or Knative, you can still use it with {{site.data.keyword.codeengineshort}}. For more information, see [Using Kubernetes to interact with your application](/docs/codeengine?topic=codeengine-kubernetes). 
+You can run serverless apps and jobs through the [{{site.data.keyword.codeenginefull_notm}}](/docs/codeengine?topic=codeengine-getting-started) service. {{site.data.keyword.codeengineshort}} can also build your images for you. {{site.data.keyword.codeengineshort}} is designed so that you don't need to interact with the underlying technology it is built upon. However, if you have existing tooling that is based upon Kubernetes or Knative, you can still use it with {{site.data.keyword.codeengineshort}}. For more information, see [Using Kubernetes to interact with your application](/docs/codeengine?topic=codeengine-kubernetes).
 {: shortdesc}
 
 ### I already have an app. How can I migrate it to {{site.data.keyword.containerlong_notm}}?
@@ -78,8 +78,6 @@ You can take some general steps to containerize your app as follows.
 1. Add to your Docker image only what is necessary to run the app.
 1. Instead of relying on local storage, plan to use persistent storage or cloud database-as-a-service solutions to back up your app's data.
 1. Over time, refactor your app processes into microservices.
-
-
 
 
 

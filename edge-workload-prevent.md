@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-09-03"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, kubernetes, affinity, taint, edge node, edge
@@ -13,8 +13,6 @@ subcollection: containers
 ---
 
 {{site.data.keyword.attribute-definition-list}}
-
-
 
 # Preventing app workloads from running on edge worker nodes
 {: #edge-workload-prevent}
@@ -99,7 +97,3 @@ You can prevent workloads from running on edge worker nodes and consuming worker
     Hostname:    10.184.58.7
     ```
     {: screen}
-
-
-
-

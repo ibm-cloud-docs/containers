@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network
@@ -41,7 +41,6 @@ The state of the Network components are reported in a **Cluster Status** where y
 
 Example output
 
-
 ```sh
 Retrieving health issues for cluster <CLUSTER_ID>
 OK
@@ -51,8 +50,6 @@ ERRADRUH   Ingress     Warning    One or more ALB pod is not in running state (E
 ERRAHCF    Ingress     Warning    The ALB is unable to respond to health requests (ERRAHCF).
 ```
 {: screen}
-
-
 
 ## Network statuses
 {: #network_status}

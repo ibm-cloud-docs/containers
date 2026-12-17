@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers, 134, version 134, 134 update actions
@@ -24,11 +24,8 @@ Review information about version 1.34 of {{site.data.keyword.containerlong}}. Fo
 {: shortdesc}
 
 
-
 This version is deprecated. Update your cluster to a [supported version](/docs/containers?topic=containers-cs_versions) as soon as possible.
 {: deprecated}
-
-
 
 ![This badge indicates Kubernetes version 1.34 certification for {{site.data.keyword.containerlong_notm}}](images/certified-kubernetes-color.svg){: caption="Kubernetes version 1.34 certification badge" caption-side="bottom"}
 

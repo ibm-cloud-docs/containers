@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-02"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers, help, network, connectivity
@@ -47,7 +47,7 @@ Use the `kubectl debug node` command to deploy a pod with a privileged `security
 
 The debug pod is deployed with an interactive shell so that you can access the worker node immediately after the pod is created. For more information about how the `kubectl debug node` command works, see [**`debug`** command in Kubernetes reference](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#debug){: external}{: external}.
 
-1. Get the name of the worker node that you want to access. For CoreOS worker nodes, the name is the hostname of the worker. For all other worker nodes, the worker node name is the private IP address.
+1. Get the name of the worker node that you want to access. The worker node name is the private IP address.
     ```sh
     kubectl get nodes -o wide
     ```
@@ -69,7 +69,7 @@ The debug pod is deployed with an interactive shell so that you can access the w
 If you are unable to use the `kubectl debug node` command, you can create an Alpine pod with a privileged `securityContext` and use the `kubectl exec` command to run debug commands from the pod's interactive shell.
 {: shortdesc}
 
-1. Get the name of the worker node that you want to access. For CoreOS worker nodes, the name is the hostname of the worker. For all other worker nodes, the worker node name is the private IP address.
+1. Get the name of the worker node that you want to access. The worker node name is the private IP address.
 
     ```sh
     kubectl get nodes -o wide
@@ -140,8 +140,6 @@ If you are unable to use the `kubectl debug node` command, you can create an Alp
     /var/log/kern.log
     ```
     {: screen}
-    
-    
 
 5. Run debug commands to help you gather information and troubleshoot issues. Commands that you might use to debug, such as `dig`, `tcpdump`, `mtr`, `curl`, `ip`, `ifconfig`, `nc`, `ping`, and `ps`, are already available in the shell. You can also install other tools, such as `conntrack`, by running `apk add <tool>`. For example, to add `conntrack`, run `apk add conntrack-tools`.
 
@@ -180,7 +178,7 @@ Allowing root SSH access is a security risk. Only allow SSH access when it is re
     ```
     {: pre}
     
-2. Get the name of the worker node that you want to access. For CoreOS worker nodes, the name is the hostname of the worker. For all other worker nodes, the worker node name is the private IP address.
+2. Get the name of the worker node that you want to access. The worker node name is the private IP address.
 
     ```sh
     kubectl get nodes -o wide

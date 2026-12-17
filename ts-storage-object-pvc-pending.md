@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity, containers
@@ -25,8 +25,6 @@ content-type: troubleshoot
 
 Troubleshoot persistent volume claims that remain in pending state for Cloud Object Storage.
 {: shortdesc}
-
-
 
 
 

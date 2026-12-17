@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-08-11"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, connectivity, debugging, containers, apps, support, network
@@ -45,10 +45,10 @@ Troubleshooting apps in {{site.data.keyword.containerlong_notm}} clusters can be
 The following example architecture diagrams are taken from real-world scenarios. You can use these examples as a guide when creating your own architecture diagrams.
 
 
-### Example 1: A basic app running in a single OpenShift cluster
+### Example 1: A basic app running in a single cluster
 {: #example-arch-1}
 
-In this example, the entire app is running inside a single OpenShift cluster. It is a simple app where a single client pod makes a request to an in-cluster service, which then connects to an etcd instance handled by three pods.
+In this example, the entire app is running inside a single cluster. It is a simple app where a single client pod makes a request to an in-cluster service, which then connects to an etcd instance handled by three pods.
 
 ```txt
 Client                Application Service             Etcd Instance
@@ -68,7 +68,7 @@ Client                Application Service             Etcd Instance
 
 In the following diagram, the connection is initiated by one of three client pods in an cluster in the `eu-de` region. The client pods connect to a global load balancer (GLB) which then load balances the connection to one of two public VPC application load balancers (ALBs) in `eu-de` and `eu-gb`.
 
-Each of these VPC ALBs is a part of a separate cluster in their regions. These ALBs route traffic to the OpenShift router pods, which then forward that traffic to the backend pods in the cluster. Those backend pods connect to a Cloudant database to handle the request.
+Each of these VPC ALBs is a part of a separate cluster in their regions. These ALBs route traffic to the backend pods in the cluster. Those backend pods connect to a Cloudant database to handle the request.
 
 Note that some of these connections are over the public network. Some are over a private network in the same VPC, and some use the private network in {{site.data.keyword.cloud_notm}} between components in a VPC and a service in {{site.data.keyword.cloud_notm}}.
 

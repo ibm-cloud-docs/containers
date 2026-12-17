@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, file, encryption, transit, EIT, stunnel, regional, RFS
@@ -31,8 +31,6 @@ Encryption in transit for zonal file shares (`dp2` profile) is a Beta feature wi
 {: important}
 
 If you choose to use encryption in transit, balance your security requirements with performance needs. Encrypting data in transit can affect performance because data must be encrypted and decrypted at the endpoints. For more information, see [VPC Encryption in Transit](/docs/vpc?topic=vpc-file-storage-vpc-about&interface=ui#fs-eit).
-
-
 
 Zonal file share encryption in transit (`dp2` profile) is not supported on worker nodes running Red Hat Enterprise Linux 9.8 (RHEL 9.8) or later.
 {: important}
@@ -129,8 +127,6 @@ This step can take up to 5 minutes to complete as the operator installs EIT pack
           timestamp: "2024-06-13 09:17:48"
     ```
     {: codeblock}
-
-1. 
 
 1. Select a pre-installed storage class that supports EIT or create your own storage class.
 

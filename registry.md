@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, registry, pull secret, secrets
@@ -17,15 +17,8 @@ subcollection: containers
 # Setting up an image registry
 {: #registry}
 
-
 Plan and set up an image registry so that developers can create app containers in {{site.data.keyword.containerlong}} by using Docker images.
 {: shortdesc}
-
-
-
-
-
-
 
 
 
@@ -50,8 +43,6 @@ You can use multiple registries with {{site.data.keyword.containerlong_notm}} to
 After you set up an image registry, cluster users can use the images to deploy apps to the cluster.
 
 Learn more about [securing your personal information](/docs/containers?topic=containers-security#pi) when you work with container images.
-
-
 
 
 
@@ -593,8 +584,6 @@ Before you begin: [Log in to your account. If applicable, target the appropriate
 
 Wondering what to do next? You can [set up the **entitled** Helm chart repository](/docs/containers?topic=containers-helm), where Helm charts that incorporate entitled software are stored. If you already have Helm installed in your cluster, run `helm repo add entitled https://raw.githubusercontent.com/IBM/charts/master/repo/entitled`.
 {: tip}
-
-
 
 ## Updating an {{site.data.keyword.containerlong_notm}} containerd custom registry configuration
 {: #update_containerd_registry_config}

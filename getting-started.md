@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-09-09"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes cluster,  vpc cluster, classic cluster, clusters
@@ -83,9 +83,6 @@ Review your deployment options in the following table.
 Already have a cluster? **[Learn how to access it](/docs/containers?topic=containers-access_cluster)** and continue to the next step to deploy a sample app.
 
 
-
-
-
 ## Deploy a sample app
 {: #getting-started-deploy-app}
 {: step}
@@ -108,8 +105,6 @@ After you create a cluster, deploy a sample app by using the Kubernetes dashboar
 11. From the **Services** menu, open the **External Endpoint** of your `liberty` service. For example, `169.xx.xxx.xxx:80` for classic clusters or `http://<hash>-<region>.lb.appdomain.cloud/` for VPC clusters.
 
 Your app is exposed by a Layer 4, version 1.0 network load balancer. To learn about other exposure options, see [Planning in-cluster and external networking for apps](/docs/containers?topic=containers-cs_network_planning).
-
-
 
 
 ## Quick actions

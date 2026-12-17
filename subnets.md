@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, subnets, ips, vlans, networking
@@ -101,10 +101,7 @@ Range requirements
 :   The pod and service subnets can't overlap each other, and the pod subnet can't overlap the subnets for your worker nodes. The subnet that you choose must be within one of the following ranges.
       - `172.17.0.0 - 172.17.255.255`
       - `172.21.0.0 - 172.31.255.255`
-
       - `192.168.0.0 - 192.168.255.255`
-
-
       - `198.18.0.0 - 198.19.255.255`
 
 :   The `172.16.0.0/16`, `172.18.0.0/16`, `172.19.0.0/16`, and `172.20.0.0/16` ranges are prohibited.
@@ -122,10 +119,7 @@ Range requirements
 :   The pod and service subnets can't overlap each other. The subnet that you choose must be within one of the following ranges:
       - `172.17.0.0 - 172.17.255.255`
       - `172.21.0.0 - 172.31.255.255`
-
       - `192.168.0.0 - 192.168.255.255`
-
-
       - `198.18.0.0 - 198.19.255.255`
 
 :   The `172.16.0.0/16`, `172.18.0.0/16`, `172.19.0.0/16`, and `172.20.0.0/16` ranges are prohibited.

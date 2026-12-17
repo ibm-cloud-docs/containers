@@ -1164,7 +1164,7 @@ Network attachment for virtual server instances.
 ### KubernetesCluster
 {: #kubernetescluster}
 
-An IBM Cloud Kubernetes Service or IBM Cloud OpenShift Service cluster.
+An IBM Cloud Kubernetes Service cluster.
 {: shortdesc}
 
 | Type | Name | Description |
@@ -1249,7 +1249,6 @@ A worker pool in a classic cluster.
 | Type | Name | Description |
 | --- | --- | --- |
 | Field | `classicStorageSizeGigabytes` (`Int`) | Size in GB of the classic secondary storage. |
-| Field | `entitlement` (`String`) | OpenShift license source for this worker pool (e.g. "cloud_pak", "worker_plan_ocp"). Empty for IKS clusters. |
 | Field | `flavorName` (`String!`) | The machine type. |
 | Field | `id` (`ID!`) | The worker pool ID. |
 | Field | `name` (`String!`) | The worker pool name. |

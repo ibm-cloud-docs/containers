@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, clusters, worker nodes, worker pools, vpc-gen2, containers, {{site.data.keyword.containerlong_notm}}
@@ -25,8 +25,6 @@ Use the {{site.data.keyword.cloud_notm}} CLI or the {{site.data.keyword.cloud_no
 
 
 
-
-
 ## Prerequisites and notes
 {: #cluster-create-vpc-prereq}
 
@@ -39,8 +37,6 @@ Use the {{site.data.keyword.cloud_notm}} CLI or the {{site.data.keyword.cloud_no
 * Before you can use KMS encryption, you must create a KMS instance and set up the required service authorization in IAM. For more information, see [Managing encryption for the worker nodes in your cluster](/docs/containers?topic=containers-encryption).
 
 * Do not delete the subnets that you attach to your cluster during cluster creation or when you add worker nodes in a zone. If you delete a VPC subnet that your cluster used, any load balancers that use IP addresses from the subnet might experience issues, and you might be unable to create new load balancers.
-
-
 
 * If your VPC Clusters require access to Classic Infrastructure resources, you must [enable VRF](/docs/account?topic=account-vrf-service-endpoint&interface=ui#vrf) and [service endpoints](/docs/account?topic=account-vrf-service-endpoint&interface=ui#service-endpoint) in your account.
 
@@ -66,8 +62,6 @@ Version
 :    Select your cluster version. By default, clusters are created with the default Kubernetes version, but you can specify a different [supported version](/docs/containers?topic=containers-cs_versions#cs_versions_available). 
 
 
-
-
 Worker Pool
 :    The cluster worker pool defines the number and type of worker nodes that run your workload. You can change your worker pool details at anytime.
 :    - **Worker nodes per zone**: For high availability, at least 3 worker nodes per zone are recommended.
@@ -85,16 +79,12 @@ Additional flavor types, including flavors with NVIDIA V100, A100, H100, and H20
 Worker pool encryption
 :    Manage encryption of your worker nodes by enabling a key management service (KMS) provider at the worker pool level. Select your KMS instance and CRN.
 
-
-
 Network settings
 :    Service endpoints provide communication to the master. You can choose to configure your cluster with a private service endpoint or both a public and a private cloud service endpoint. For more information about what setup is required to run internet-facing apps, or to keep your cluster private, see [Planning your cluster network setup](/docs/containers?topic=containers-plan_vpc_basics).
 
 
-
-
 Outbound traffic protection 
-:   The default behavior for clusters at version 1.30 and later is to allow only the necessary networking traffic for the cluster to function and disable all other outbound connections. If you have apps or services that require connection to the public Internet, such as GitHub repositories, Docker Hub, , note that you must either disable outbound traffic protection completely (so that all outbound traffic is allowed), or add security group rules to allow only the outbound traffic that you require.
+:   The default behavior for clusters at version 1.30 and later is to allow only the necessary networking traffic for the cluster to function and disable all other outbound connections. If you have apps or services that require connection to the public Internet, such as GitHub repositories, Docker Hub, note that you must either disable outbound traffic protection completely (so that all outbound traffic is allowed), or add security group rules to allow only the outbound traffic that you require.
 
 Cluster encryption
 :    Enable data encryption with a key management service (KMS) to encrypt secrets and other sensitive information in your cluster. You can also [enable KMS](/docs/containers?topic=containers-encryption-setup) later.
@@ -179,10 +169,10 @@ Observability integrations
 :   Optional. The operating system of the worker nodes in your cluster. For a list of available operating systems by cluster version, see the [Kubernetes version information](/docs/containers?topic=containers-cs_versions). If no option is specified, the default operating system that corresponds to the cluster version is used.
 
     `--offering <offering>`
-    :   Optional. Specify the cluster offering type. Accepted values are `kubernetes`, `openshift`, and `openshift-vs`. Use `openshift-vs` to create a Red Hat OpenShift Virtualization Service cluster with pre-configured virtualization capabilities. For more information, see [Red Hat OpenShift Virtualization Service overview](/docs/openshift?topic=openshift-rovs-overview).
+    :   Optional. Specify the cluster offering type. The accepted value is `kubernetes`.
 
    `--cluster-security-group <group_ID>`
-    :   Optional. Specify one or more security group IDs to apply to all workers on the cluster. For OpenShift version 4.15 and Kubernetes version 1.30 and later, these security groups are applied in addition to the IBM-managed `kube-clusterID` security group. For earlier cluster versions, specify the `--cluster-security-group cluster` option to apply the `kube-clusterID` security group. If no value is specified, a default set of security groups including `kube-clusterID` are applied. For more information, see [Adding VPC security groups to clusters and worker pools during create time](/docs/containers?topic=containers-vpc-security-group-manage).
+    :   Optional. Specify one or more security group IDs to apply to all workers on the cluster. For Kubernetes version 1.30 and later, these security groups are applied in addition to the IBM-managed `kube-clusterID` security group. For earlier cluster versions, specify the `--cluster-security-group cluster` option to apply the `kube-clusterID` security group. If no value is specified, a default set of security groups including `kube-clusterID` are applied. For more information, see [Adding VPC security groups to clusters and worker pools during create time](/docs/containers?topic=containers-vpc-security-group-manage).
     
     The security groups applied to a cluster cannot be changed once the cluster is created. You can [change the rules of the security groups](/docs/containers?topic=containers-vpc-security-group-manage) that are applied to the cluster, but you cannot add or remove security groups at the cluster level. If you apply the incorrect security groups at cluster create time, you must delete the cluster and create a new one. See [Adding VPC security groups to clusters and worker pools during create time](/docs/containers?topic=containers-vpc-security-group-manage) for more details before adding security groups to your cluster. 
     {: important}
@@ -229,10 +219,6 @@ Observability integrations
 
 
     
-
-    
-
-    
 5. Verify that the creation of the cluster was requested. It can take a few minutes for the worker node machines to be ordered, and for the cluster to be set up and provisioned in your account.
     ```sh
     ibmcloud ks cluster ls
@@ -270,25 +256,19 @@ Observability integrations
 Flavors with instance storage are available for allowlisted accounts. To get added to the allowlist, [open a case](https://cloud.ibm.com/unifiedsupport/cases/form){: external} with support.
 {: note}
 
-
-
 Example command to create a VPC cluster with 3 worker nodes in `us-east-1`.
 
 ```sh
-ibmcloud ks cluster create vpc-gen2 --name my_cluster --version 1.36_openshift --zone us-east-1 --vpc-id VPC-ID --subnet-id VPC-SUBNET-ID --flavor bx2.4x16 --workers 3
+ibmcloud ks cluster create vpc-gen2 --name my_cluster --version 1.36 --zone us-east-1 --vpc-id VPC-ID --subnet-id VPC-SUBNET-ID --flavor bx2.4x16 --workers 3
 ```
 {: pre}
 
 Example command to create a VPC cluster with 3 worker nodes in `us-east-1` with a customer pod subnet and size.
 
 ```sh
-ibmcloud ks cluster create vpc-gen2 --name my_cluster --version 1.36_openshift --zone us-east-1 --vpc-id VPC-ID --subnet-id VPC-SUBNET-ID --flavor bx2.4x16 --workers 3  -pod-subnet 0.0.0.0/15
+ibmcloud ks cluster create vpc-gen2 --name my_cluster --version 1.36 --zone us-east-1 --vpc-id VPC-ID --subnet-id VPC-SUBNET-ID --flavor bx2.4x16 --workers 3  -pod-subnet 0.0.0.0/15
 ```
 {: pre}
-
-
-
-
 
 Example command to add worker nodes by [adding a zone](/docs/containers?topic=containers-add-workers-vpc#vpc_add_zone) to a multizone VPC cluster.
 
@@ -307,7 +287,6 @@ ibmcloud ks zone add vpc-gen2 --zone ZONE --cluster <cluster_name_or_ID> --worke
 * Terraform on {{site.data.keyword.cloud_notm}} enables predictable and consistent provisioning of {{site.data.keyword.cloud_notm}} platform infrastructure and resources, including VPC clusters.
 * To create a VPC cluster with Terraform, you first create a Terraform configuration file that declares the type of cluster resource you want to create. Then, you apply the Terraform configuration file.
 * For more information on Terraform, see [About Terraform on {{site.data.keyword.cloud_notm}}](/docs/ibm-cloud-provider-for-terraform?topic=ibm-cloud-provider-for-terraform-about).
-
 
 **Before you begin:**
 
@@ -335,7 +314,7 @@ ibmcloud ks zone add vpc-gen2 --zone ZONE --cluster <cluster_name_or_ID> --worke
     ```
     {: pre}
 
-2. a) Create a Terraform configuration file for a VPC cluster. Save the file in your Terraform directory. For more information and cluster configuration options, see the [Terraform `ibm_container_cluster`](https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs){: external} documentation.
+2. Create a Terraform configuration file for a VPC cluster. Save the file in your Terraform directory. For more information and cluster configuration options, see the [Terraform `ibm_container_cluster`](https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs){: external} documentation.
 
     Example Terraform configuration file:
 
@@ -382,44 +361,6 @@ ibmcloud ks zone add vpc-gen2 --zone ZONE --cluster <cluster_name_or_ID> --worke
     :   - `subnet_id`: Required. The ID of the VPC subnet that you want to use for your worker nodes. To find existing subnets, run `ibmcloud ks subnets --provider classic --zone <zone>`.
     :   - `name`: Required. The zone name for the default worker pool. To see available zones, run `ibmcloud ks zones --provider vpc-gen2`.
 
-    b) Alternatively, if you prefer to use [Terraform IBM Modules](/docs/ibm-cloud-provider-for-terraform?topic=ibm-cloud-provider-for-terraform-about-tim), you can refer the below example to provision [Red Hat OpenShift Cluster on VPC Gen2](https://registry.terraform.io/modules/terraform-ibm-modules/base-ocp-vpc/ibm/latest){: external}
-
-    ```sh
-        locals {
-            worker_pools = [
-                {
-                    subnet_prefix    = "default"
-                    pool_name        = "default"
-                    machine_type     = "bx2.4x16"
-                    workers_per_zone = 2
-                    operating_system = "RHCOS"
-                }
-            ]
-            cluster_vpc_subnets = {
-                default    = [
-                    {
-                        id         = "0717-afc29fbb-0dbe-493a-a5b9-f3c5899cb8b9"
-                        cidr_block = "192.168.32.0/22"                        
-                        zone       = "us-south-1"
-                    }
-                ]
-            }
-        }
-
-        module "ocp_base" {
-            source               = "terraform-ibm-modules/base-ocp-vpc/ibm"
-            version              = "3.81.3"
-            region               = "us-south"
-            resource_group_id    = "resource-group-id"
-            cluster_name         = "test-ocp-cluster"
-            force_delete_storage = true
-            vpc_id               = "vpc-id"
-            vpc_subnets          = local.cluster_vpc_subnets
-            worker_pools         = local.worker_pools
-        }
-    ```
-    {: pre}
-
 3. In the CLI, navigate to your Terraform directory.
 
     ```sh
@@ -451,7 +392,6 @@ ibmcloud ks zone add vpc-gen2 --zone ZONE --cluster <cluster_name_or_ID> --worke
 {: #cluster-create-vpc-next-steps}
 
 * [Add worker nodes](/docs/containers?topic=containers-add-workers-vpc&interface=cli).{: cli}
-
 * Expose your apps with [public networking services](/docs/containers?topic=containers-cs_network_planning#public_access) or [private networking services](/docs/containers?topic=containers-cs_network_planning#private_access). If you have multiple public clusters with exposed apps, consider connecting them with a [global load balancer](/docs/containers?topic=containers-strategy) for high availability. 
 * Connect your cluster with services in private networks outside of your {{site.data.keyword.cloud_notm}} account or with resources in other VPCs by [setting up the {{site.data.keyword.vpc_short}} VPN](/docs/containers?topic=containers-vpc-vpnaas).
 * [Add rules to the security group for your worker nodes](/docs/containers?topic=containers-vpc-security-group-manage) to control ingress and egress traffic to your VPC subnets.

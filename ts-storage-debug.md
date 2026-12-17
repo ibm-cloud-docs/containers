@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes,help, network, connectivity
@@ -221,53 +221,3 @@ Review the options to debug persistent storage and find the root causes for fail
     {: pre}
 
 3. If a more recent version is available, install this version. For instructions, see [Updating Portworx in your cluster](/docs/containers?topic=containers-storage_portworx_update).
-
-
-## OpenShift Data Foundation 
-{: #ts-ocs-debug}
-
-Describe your ODF resources and review the command outputs for any error messages.
-{: shortdesc}
-
-1. List the name of your ODF cluster. 
-    ```sh
-    kubectl get ocscluster
-    ```
-    {: pre}
-
-    Example output:
-    ```sh
-    NAME             AGE
-    ocscluster-vpc   71d
-    ```
-    {: screen}
-
-1. Describe the storage cluster and review the `Events` section of the output for any error messages. 
-    ```sh
-    kubectl describe ocscluster <ocscluster-name>
-    ```
-    {: pre}
-
-1. List the pods in the `kube-system` namespace and verify that they are `Running`.
-    ```sh
-    kubectl get pods -n kube-system
-    ```
-    {: pre}
-
-1. Describe the `ibm-ocs-operator-controller-manager` pod and review the `Events` section in the output for any error messages.
-    ```sh
-    kubectl describe pod <ibm-ocs-operator-controller-manager-a1a1a1a> -n kube-system
-    ```
-    {: pre}
-
-1. Review the logs of the `ibm-ocs-operator-controller-manager`.
-    ```sh
-    kubectl logs <ibm-ocs-operator-controller-manager-a1a1a1a> -n kube-system
-    ```
-    {: pre}
-
-1. Describe NooBaa and review the `Events` section of the output for any error messages.
-    ```sh
-    kubectl describe noobaa -n openshift-storage
-    ```
-    {: pre}

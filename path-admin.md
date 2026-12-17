@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -52,8 +52,6 @@ Looking for serverless? Try [{{site.data.keyword.codeengineshort}}](/docs/codeen
 
 Create a cluster with infrastructure, network, and availability setups that are customized to your use case and cloud environment.
 {: shortdesc}
-
-
 
 1. **Firewall**: If you have corporate firewalls, make sure that you [open the required ports and IP addresses](/docs/containers?topic=containers-firewall#corporate) to work with {{site.data.keyword.containerlong_notm}}.
 2. **CLI and API**:
@@ -115,8 +113,6 @@ Use built-in security features to protect your cluster infrastructure and networ
 Set up logging and monitoring to help you troubleshoot issues and improve the health and performance of your Kubernetes clusters and apps.
 {: shortdesc}
 
-
-
 1. **Cluster and app logging**: [Choose a logging solution](/docs/containers?topic=containers-health#logging_overview), such as {{site.data.keyword.logs_full_notm}}, to monitor container logs as well as user-initiated administrative activities.
 
 2. **Audit logging**: [Forwarding Kubernetes API audit logs to {{site.data.keyword.logs_full_notm}}](/docs/containers?topic=containers-health-audit)
@@ -125,8 +121,6 @@ Set up logging and monitoring to help you troubleshoot issues and improve the he
 
 Need help? Check out [Troubleshooting logging and monitoring](/docs/containers?topic=containers-cs_dashboard_graphs).
 {: tip}
-
-
 
 
 

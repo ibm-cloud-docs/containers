@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-03"
+lastupdated: "2026-12-17"
 
 keywords: kubernetes, containers, use cases, financial services, healthcare, retail, transportation, government
 
@@ -33,7 +33,7 @@ subcollection: containers
 ### Trim IT costs and accelerate regulatory compliance
 {: #uc-finance-mortgage}
 
-A residential mortgage company processes 70 million records a day. Their on-premises system was slow, inaccurate, and expensive to maintain. By migrating risk analysis apps to {{site.data.keyword.openshiftlong_notm}}, they containerized workloads across global regions, eliminated hardware refresh cycles, and automated regulatory reporting.
+A residential mortgage company processes 70 million records a day. Their on-premises system was slow, inaccurate, and expensive to maintain. By migrating risk analysis apps to {{site.data.keyword.containerlong_notm}}, they containerized workloads across global regions, eliminated hardware refresh cycles, and automated regulatory reporting.
 
 Key results:
 - Complex financial simulations complete in 25% of the previous time
@@ -43,7 +43,7 @@ Key results:
 ### Deploy AI-enabled tools 4x faster
 {: #uc-finance-payments}
 
-A payment technology company needed to deliver fraud detection and country-specific payment features to partners faster. By moving to {{site.data.keyword.openshiftlong_notm}} with {{site.data.keyword.watson}} AI for Financial Services and {{site.data.keyword.contdelivery_full}}, they replaced slow hardware-bound build processes with automated CI/CD pipelines.
+A payment technology company needed to deliver fraud detection and country-specific payment features to partners faster. By moving to {{site.data.keyword.containerlong_notm}} with {{site.data.keyword.watson}} AI for Financial Services and {{site.data.keyword.contdelivery_full}}, they replaced slow hardware-bound build processes with automated CI/CD pipelines.
 
 Key results:
 - Development teams deliver updates 10 times daily
@@ -56,7 +56,7 @@ Key results:
 ### Migrate patient systems from VMs to containers
 {: #uc-health-migrate}
 
-A healthcare organization migrated inefficient virtual machine-based patient systems to containers on {{site.data.keyword.openshiftlong_notm}}, improving operational agility while maintaining strict compliance and availability requirements.
+A healthcare organization migrated inefficient virtual machine-based patient systems to containers on {{site.data.keyword.containerlong_notm}}, improving operational agility while maintaining strict compliance and availability requirements.
 
 Key results:
 - Reduced infrastructure overhead and VM sprawl
@@ -66,7 +66,7 @@ Key results:
 ### Securely host sensitive research data
 {: #uc-health-research}
 
-A research institution needed to share sensitive patient data securely with external partners. {{site.data.keyword.openshiftlong_notm}} provided isolated, compliant environments with fine-grained access control, enabling collaborative research without compromising data security.
+A research institution needed to share sensitive patient data securely with external partners. {{site.data.keyword.containerlong_notm}} provided isolated, compliant environments with fine-grained access control, enabling collaborative research without compromising data security.
 
 Key results:
 - Secure partner access without exposing raw data
@@ -79,7 +79,7 @@ Key results:
 ### Share data via APIs to drive omnichannel sales
 {: #uc-retail-data}
 
-A global retailer built API-driven data sharing across business partners to synchronize inventory, pricing, and promotions across online and physical channels. {{site.data.keyword.openshiftlong_notm}} provided the elastic, always-on platform for high-volume API traffic.
+A global retailer built API-driven data sharing across business partners to synchronize inventory, pricing, and promotions across online and physical channels. {{site.data.keyword.containerlong_notm}} provided the elastic, always-on platform for high-volume API traffic.
 
 Key results:
 - Real-time inventory visibility across channels
@@ -89,7 +89,7 @@ Key results:
 ### Optimize inventory with digital insights
 {: #uc-retail-grocer}
 
-A grocery chain used {{site.data.keyword.openshiftlong_notm}} with analytics services to correlate sales patterns with inventory data, reducing waste and improving stock availability.
+A grocery chain used {{site.data.keyword.containerlong_notm}} with analytics services to correlate sales patterns with inventory data, reducing waste and improving stock availability.
 
 Key results:
 - Reduced inventory waste through demand forecasting
@@ -102,7 +102,7 @@ Key results:
 ### Build and deploy HR sites with AI in under 3 weeks
 {: #uc-transport-airline}
 
-An airline built and deployed an AI-powered HR self-service site in under three weeks using {{site.data.keyword.openshiftlong_notm}} and {{site.data.keyword.watson}}. Containerized microservices replaced a legacy monolith, enabling rapid iteration.
+An airline built and deployed an AI-powered HR self-service site in under three weeks using {{site.data.keyword.containerlong_notm}} and {{site.data.keyword.watson}}. Containerized microservices replaced a legacy monolith, enabling rapid iteration.
 
 Key results:
 - Full deployment in under 3 weeks
@@ -112,7 +112,7 @@ Key results:
 ### Increase availability of worldwide partner systems
 {: #uc-transport-shipping}
 
-A global shipping company needed near-zero downtime for partner integration systems across multiple regions. {{site.data.keyword.openshiftlong_notm}}'s built-in high availability, multi-zone worker pools, and automated recovery maintained SLA commitments worldwide.
+A global shipping company needed near-zero downtime for partner integration systems across multiple regions. {{site.data.keyword.containerlong_notm}}'s built-in high availability, multi-zone worker pools, and automated recovery maintained SLA commitments worldwide.
 
 Key results:
 - Multi-region deployment with automated failover
@@ -125,7 +125,7 @@ Key results:
 ### Secure data exchange between public and private organizations
 {: #uc-gov-port}
 
-A government agency needed to exchange sensitive data with private sector partners securely. {{site.data.keyword.openshiftlong_notm}} provided isolated namespaces, network policies, and audit logging to meet public sector compliance requirements.
+A government agency needed to exchange sensitive data with private sector partners securely. {{site.data.keyword.containerlong_notm}} provided isolated namespaces, network policies, and audit logging to meet public sector compliance requirements.
 
 Key results:
 - Compliant, auditable data exchange
@@ -135,7 +135,7 @@ Key results:
 ### Improve collaboration velocity with open data
 {: #uc-gov-data}
 
-A government agency combined public and private datasets to accelerate policy analysis. {{site.data.keyword.openshiftlong_notm}} enabled rapid prototyping and deployment of data processing workloads without long infrastructure procurement cycles.
+A government agency combined public and private datasets to accelerate policy analysis. {{site.data.keyword.containerlong_notm}} enabled rapid prototyping and deployment of data processing workloads without long infrastructure procurement cycles.
 
 Key results:
 - Faster delivery of citizen-facing data services

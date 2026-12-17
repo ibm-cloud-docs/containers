@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-08-04"
+lastupdated: "2026-12-17"
 
 
 keywords: critical, not ready, notready, troubleshooting, worker node status, status
@@ -67,7 +67,7 @@ If only some, but not all, of the worker nodes in your cluster are in a `Critica
 
 3. If you are able to determine the cause of the issue from the information in the **Conditions** section, follow the steps in [Debugging worker nodes](/docs/containers?topic=containers-debug-kube-nodes) to isolate the problem workload.
 
-4. If the previous steps do not solve the issue, [reload](/docs/containers?topic=containers-kubernetes-service-cli#worker-reload-cli) or [replace](/docs/containers?topic=containers-kubernetes-service-cli#worker-replace-cli) the affected workers one at a time. 
+4. If the previous steps do not solve the issue, [reload](/docs/containers?topic=containers-kubernetes-service-cli#worker-reload-cli) or [replace](/docs/containers?topic=containers-kubernetes-service-cli#worker-replace-cli) the affected workers one at a time.
 
  If some, but not all, of your worker nodes frequently enter a `Critical` or `NotReady` state, consider enabling [worker autorecovery](/docs/containers?topic=containers-health-monitor#autorecovery) to automate these recovery steps.
  {: tip}
@@ -103,7 +103,6 @@ Some steps are specific to a specialized area, such as networking or automation.
     {: pre}
 
 1. Review the output for webhooks that have `rejected="true"` status.
-
 
 1. Check the status of your worker nodes. If they are in a `Normal` state, add back any deleted components and re-create any reverted changes, one by one, until you can determine which configuration or component caused the worker node disruption. 
 1. If the issue is still not resolved, follow the steps to [gather your worker node data](#ts-critical-notready-gather) and open a support ticket. 
@@ -185,7 +184,7 @@ Follow the steps to gather the relevant worker node data.
     ```
     {: pre}
 
-1. Show that there are no added mutating or validating webhooks remaining in your cluster by getting the webhook details. Save the command output to include in your support ticket. Note that the following mutating webhooks might remain and do not need to be deleted: `alertmanagerconfigs.openshift`, `managed-storage-validation-webhooks`, `multus.openshift.io`, `performance-addon-operator`, `prometheusrules.openshift.io`,`snapshot.storage.k8s.io`.
+1. Show that there are no added mutating or validating webhooks remaining in your cluster by getting the webhook details. Save the command output to include in your support ticket. Note that the following mutating webhooks might remain and do not need to be deleted: `managed-storage-validation-webhooks` and `snapshot.storage.k8s.io`.
 
     ```sh
     kubectl get mutatingwebhookconfigurations
@@ -205,7 +204,6 @@ Follow the steps to gather the relevant worker node data.
         - /var/log/kube-proxy.log 
         - /var/log/syslog
         - /var/log/kubelet.log
-        
     3.  Run the following commands and save the output to attach to the support ticket.
         - `ps -aux`                     # Dump running process
         - `df -H`                       # Dump disk usage information

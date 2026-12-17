@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, registry, pull secret, secrets, containers
@@ -85,8 +85,6 @@ Before you begin:
     kubectl apply -f <deployment>.yaml
     ```
     {: pre}
-
-
 
 ## Referring to the image pull secret in your pod deployment
 {: #pod_imagePullSecret}

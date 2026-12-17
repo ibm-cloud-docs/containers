@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, rclone, migrate, cloud object storage, cos migration, cross account migration, object storage transfer, backup cos
@@ -50,7 +50,7 @@ In Account 1, you must have the following.
 
 In Account 2, the destination account to migrate to, you must have the following.
 
-* A {{site.data.keyword.openshiftlong_notm}} cluster.
+* A {{site.data.keyword.containerlong_notm}} cluster.
 
 * The [COS plug-in installed in your cluster](/docs/containers?topic=containers-storage_cos_install).
 
@@ -92,7 +92,7 @@ If you don't already have an app that you want to migrate, you can deploy the fo
 1. Create the PVC in your cluster.
 
     ```txt
-    oc apply -f pvc-cos.yaml
+    kubectl apply -f pvc-cos.yaml
     ```
     {: pre}
 
@@ -126,14 +126,14 @@ If you don't already have an app that you want to migrate, you can deploy the fo
 1. Create the pod in your cluster.
 
     ```txt
-    oc apply -f demo-pod.yaml
+    kubectl apply -f demo-pod.yaml
     ```
     {: pre}
 
 1. Verify that the pod is deployed. Note that it might take a few minutes for your app to get into a `Running` state.
 
     ```txt
-    oc get pods
+    kubectl get pods
     ```
     {: pre}
 
@@ -146,7 +146,7 @@ If you don't already have an app that you want to migrate, you can deploy the fo
 1. Verify that the app can write to your block storage volume by logging in to your pod.
 
    ```txt
-   oc exec demo-pod -- bash -c "ls /mnt/cosvol"
+   kubectl exec demo-pod -- bash -c "ls /mnt/cosvol"
    ```
    {: pre}
 
@@ -744,14 +744,14 @@ After configuring `rclone`, review the contents of each bucket and then sync the
 1. Create the pod in your cluster.
 
     ```txt
-    oc apply -f demo-pod.yaml
+    kubectl apply -f demo-pod.yaml
     ```
     {: pre}
 
 1. Verify that the pod is deployed. Note that it might take a few minutes for your app to get into a `Running` state.
 
     ```txt
-    oc get pods
+    kubectl get pods
     ```
     {: pre}
 
@@ -764,7 +764,7 @@ After configuring `rclone`, review the contents of each bucket and then sync the
 1. Verify that the app can write to your block storage volume by logging in to your pod.
 
    ```txt
-   oc exec demo-pod -- bash -c "ls /mnt/cosvol"
+   kubectl exec demo-pod -- bash -c "ls /mnt/cosvol"
    ```
    {: pre}
 

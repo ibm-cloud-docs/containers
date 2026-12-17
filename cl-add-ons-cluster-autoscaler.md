@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, Cluster autoscaler
@@ -35,8 +35,6 @@ ibmcloud ks cluster addon versions
 {: pre}
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-cluster-autoscaler-supported-versions}
 
@@ -46,10 +44,6 @@ ibmcloud ks cluster addon versions
 | `1.2.4` | `>=1.28.0 <1.35.0` |
 | `1.1.0` | `>=1.20.0 <1.24.0` |
 {: caption="Supported Cluster autoscaler add-on versions" caption-side="bottom"}
-
-
-
-
 
 
 

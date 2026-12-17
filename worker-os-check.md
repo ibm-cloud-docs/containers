@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, allowlist, operating system, rhel, ubuntu
@@ -49,7 +49,6 @@ Log in to your cluster to check your cluster version.
     ```sh
     cluster-us-south              cn6thtsd0ghdc110k9jg   normal        2 months ago   3         Dallas               1.32.5    Default               vpc-gen2
     ```
-    
 
 ## Checking your worker node version in the CLI
 {: #worker-version-cli}
@@ -77,7 +76,6 @@ Log in to your cluster to check your cluster version.
     kube-cn5gdcio0lv9l8m831ig-bharoksvpc-default-000002a3   10.248.64.5    bx2.4x16   normal   Ready    jp-osa-2   1.32.5*
     kube-cn5gdcio0lv9l8m831ig-bharoksvpc-default-00000371   10.248.0.5     bx2.4x16   normal   Ready    jp-osa-1   1.32.5*
     ```
-    
 
 ## Checking a cluster's Kubernetes server version in the CLI
 {: #kube-version-check}
@@ -85,8 +83,6 @@ Log in to your cluster to check your cluster version.
 
 
 To check the Kubernetes server version of a cluster, log in to the cluster and run the following command.
-
-
 
 ```sh
 kubectl version | grep -i server
@@ -98,9 +94,6 @@ Example output
 Server Version: v1.36+IKS
 ```
 {: screen}
-
-
-
 
 ## Checking your worker node operating system in the CLI
 {: #worker-os-check}

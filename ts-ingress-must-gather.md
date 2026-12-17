@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-04-30"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, kubernetes, help, network, connectivity, ingress, must gather
@@ -45,8 +45,6 @@ Run the following commands to gather the required logs and details for debugging
     {: pre}
     
 
-
-
 1. List ALBs.
 
     ```sh
@@ -81,8 +79,6 @@ Run the following commands to gather the required logs and details for debugging
     kubectl get pods -n kube-system | grep alb
     ```
     {: pre}
-
-
 
 1. List your cluster subdomains.
     ```sh

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-06"
+lastupdated: "2026-12-17"
 
 keywords: containers, clusters, access, vpe, virtual private endpoint, vpc, cross-account
 
@@ -18,8 +18,6 @@ subcollection: containers
 A [Virtual Private Endpoint (VPE) gateway](/docs/vpc?topic=vpc-about-vpe) is created automatically for each VPC cluster. The cluster master is accessible through this endpoint if authorized users are connected to the same VPC network, such as through a [VPC VPN](/docs/vpc?topic=vpc-vpn-overview).
 {: shortdesc}
 
-
-
 ## Before you begin
 {: #cluster-access-vpe-prereqs}
 
@@ -28,7 +26,6 @@ A [Virtual Private Endpoint (VPE) gateway](/docs/vpc?topic=vpc-about-vpe) is cre
 
 ## Accessing a VPC cluster through the VPE gateway
 {: #cluster-access-vpe-steps}
-
 
 1. Set up your {{site.data.keyword.vpc_short}} VPN and connect to your VPC.
 
@@ -54,9 +51,6 @@ A [Virtual Private Endpoint (VPE) gateway](/docs/vpc?topic=vpc-about-vpe) is cre
     kubectl config current-context
     ```
     {: pre}
-
-
-
 
 ### Protecting clusters using context based restrictions
 {: #protect-service-endpoints-with-cbr}
@@ -205,7 +199,7 @@ The following example shows commands run in the target account to gather informa
     ```sh
     OK
     Name                     ID                     State    Created     Workers   Location        Version                  Resource Group Name   Provider
-    vpe-cross-account-test   c8m5n3p2q4x6z1w7y077   normal   1 day ago   2         Washington DC   4.19.25_1572_openshift   default               vpc-gen2
+    vpe-cross-account-test   c8m5n3p2q4x6z1w7y077   normal   1 day ago   2         Washington DC   1.34.1_1572   default               vpc-gen2
     ```
     {: screen}
 
@@ -292,7 +286,7 @@ The following example shows commands run in the target account to gather informa
     Status:     Ready (1 day ago)
     State:      deployed
     Health:     normal
-    Version:    4.19.25_1572_openshift
+    Version:    1.34.1_1572
     Location:   Washington DC
     URL:        https://c111-e.us-east.containers.cloud.ibm.com:31100
     ```

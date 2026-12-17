@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}} kubernetes, ips, vlans, networking, public gateway
@@ -99,10 +99,7 @@ Range requirements
 :   The pod and service subnets can't overlap each other, and the pod subnet can't overlap the VPC subnets for your worker nodes. The subnet that you choose must be within one of the following ranges.
     - `172.17.0.0 - 172.17.255.255`
     - `172.21.0.0 - 172.31.255.255`
-
     - `192.168.0.0 - 192.168.255.255`
-
-
     - `198.18.0.0 - 198.19.255.255`
 
 #### Services
@@ -118,10 +115,7 @@ Range requirements
 :   The pod and service subnets can't overlap each other. The subnet that you choose must be within one of the following ranges.
     - `172.17.0.0 - 172.17.255.255`
     - `172.21.0.0 - 172.31.255.255`
-
     - `192.168.0.0 - 192.168.255.255`
-
-
     - `198.18.0.0 - 198.19.255.255`
 
 ### Public gateways
@@ -398,8 +392,6 @@ If you enable classic access when you create your VPC, [classic access default a
 6. Use the subnets to [create a cluster](/docs/containers?topic=containers-cluster-create-vpc-gen2&interface=ui).
     Do not delete the subnets that you attach to your cluster during cluster creation or when you add worker nodes in a zone. If you delete a VPC subnet that your cluster used, any load balancers that use IP addresses from the subnet might experience issues, and you might be unable to create new load balancers.
     {: important}
-    
- 
 
 ## Restricting public network traffic to a subnet with a public gateway
 {: #vpc-restrict-gateway}

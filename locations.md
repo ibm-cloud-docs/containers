@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, kubernetes, mzr, szr, multizone, multi az
@@ -36,7 +36,6 @@ Chennai (`in-che`) VPC MZR limitations
 
 Montreal (`ca-mon`) VPC MZR limitations
 :   **Webhooks**: Only webhooks that access an in-cluster service work. Webhooks that directly access an external, out of cluster, URL are blocked.
-
 :   **Portworx Enterprise** and **Portworx Backup**: The default installation method for Portworx Enterprise and Portworx Backup is not yet supported for private-only clusters in the Montreal region. Contact Portworx Support if you need to install Portworx Enterprise or Portworx Backup in a private-only cluster in Montreal. For more information, see [Portworx Support](/docs/containers?topic=containers-storage_portworx_about#portworx-billing-support).
 
 ![{{site.data.keyword.containerlong_notm}} VPC multizone regions](images/locations-vpc.svg){: caption="{{site.data.keyword.containerlong_notm}} locations" caption-side="bottom"}
@@ -136,8 +135,6 @@ This image is an artistic representation and does not reflect actual political o
 | South America | Brazil | Sao Paulo | br-sao | sao01 | US South (`us-south`) |
 {: caption="Available single zone data centers for classic clusters in {{site.data.keyword.containerlong_notm}}." caption-side="bottom"}
 {: #classic-single-zone-locations-table}
-
-
 
 
 

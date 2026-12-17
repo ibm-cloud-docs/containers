@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-17"
 
 
 keywords: portworx, kubernetes, containers
@@ -37,10 +37,8 @@ Portworx Backup is not supported for {{site.data.keyword.satelliteshort}} cluste
 
 Before you begin:
 - Make sure that your cluster meets the [minimum Portworx requirements](https://docs.portworx.com/portworx-enterprise/platform/prerequisites){: external} for compute, memory, and supported storage.
-- [Log in to your cluster](/docs/openshift?topic=openshift-access_cluster).
+- [Access your cluster](/docs/containers?topic=containers-access_cluster).
 - Provision and attach 320Gi of block storage to your cluster. See [Setting {{site.data.keyword.cloud_notm}} Block Storage](/docs/containers?topic=containers-block_storage) or [Setting up Block Storage for VPC](/docs/containers?topic=containers-vpc-block).
-
-
 
 
 1. Open the Portworx Backup service from the [{{site.data.keyword.cloud_notm}} catalog](https://cloud.ibm.com/catalog/services/px-backup-for-kubernetes){: external}.
@@ -48,8 +46,8 @@ Before you begin:
 3. Enter the name for your Portworx Backup service in the **Service name** field.
 4. Select the resource group where you want to create the Portworx Backup service.
 5. In the **Tag** field, enter the name of the cluster where you want to install PX-Backup. After you complete the installation, you can't see the name of the cluster where you installed PX-Backup. To find the cluster more easily later, make sure that you enter the cluster name and any additional information as tags.
-6. Enter your {{site.data.keyword.cloud_notm}} API key. After you enter the API key, the **Kubernetes or OpenShift cluster name** field appears. If you don't have an {{site.data.keyword.cloud_notm}} API key, see [Creating an API key](/docs/iam?topic=iam-userapikey&interface=ui#create_user_key) to create one.
-7. In the **Kubernetes or OpenShift cluster name** field, select the cluster where you want to install PX-Backup.
+6. Enter your {{site.data.keyword.cloud_notm}} API key. After you enter the API key, the **Kubernetes cluster name** field appears. If you don't have an {{site.data.keyword.cloud_notm}} API key, see [Creating an API key](/docs/iam?topic=iam-userapikey&interface=ui#create_user_key) to create one.
+7. In the **Kubernetes cluster name** field, select the cluster where you want to install PX-Backup.
 8. Enter the name of the Kubernetes namespace where you want to install your Portworx Backup service components. Do not use the `kube-system` or `default` namespace. If the Kubernetes namespace that you enter does not already exist in your cluster, it is automatically created during the installation.
 9. Select an existing storage class in your cluster to provision persistent volumes for the Portworx Backup service. The service uses this storage to store service metadata and is not used to back up your apps and data. [Your apps and data are backed up to an {{site.data.keyword.cos_full_notm}} service instance](#px-backup-storage).
 10. Click **Create** to begin the Portworx Backup installation. The installation might take a few minutes to complete.

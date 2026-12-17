@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -128,13 +128,11 @@ Perform rolling updates and rollbacks of apps without downtime for your users.
 Use Kubernetes secrets to store confidential information, such as credentials or keys, and encrypt data in Kubernetes secrets to prevent unauthorized users from accessing sensitive app information.
 {: shortdesc}
 
-
 1. **Secrets**:
     1. Store personal or sensitive information in [Kubernetes secrets](/docs/containers?topic=containers-security#pi) that your app can access.
     2. [Encrypt secrets by using a KMS provider](/docs/containers?topic=containers-encryption-secrets).
     3. [Verify that secrets are encrypted](/docs/containers?topic=containers-encryption-secrets#encryption-secrets-verify).
 2. **Pod-to-pod traffic**: [Enable mTLS encryption for traffic between microservices within an Istio service mesh](/docs/containers?topic=containers-istio-mesh#mtls).
-
 
 
 ## Expose your app

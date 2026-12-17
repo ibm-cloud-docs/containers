@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-02"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, calico, egress, rules
@@ -75,8 +75,6 @@ Review the following default Calico host policies that are automatically applied
 |`allow-vrrp`|Allows VRRP packets, which monitor and move virtual IP addresses between worker nodes.|
 {: caption="Default Calico host policies for each cluster" caption-side="bottom"}
 
-
-
 Default Kubernetes policies that limit access to the Kubernetes Dashboard are also created. Kubernetes policies don't apply to the host endpoint, but at the pod-level instead, and to all classic and VPC clusters.
 
 |Kubernetes policy|Description|
@@ -84,8 +82,6 @@ Default Kubernetes policies that limit access to the Kubernetes Dashboard are al
 | `dashboard-metrics-scraper` | Provided in the `kube-system` namespace: Blocks all pods from accessing the Kubernetes Dashboard metrics scraper. This policy doesn't prevent the Kubernetes Dashboard from accessing the dashboard metrics. Further, this policy doesn't impact accessing the dashboard metrics from the {{site.data.keyword.cloud_notm}} console or from using `kubectl proxy`. If a pod requires access to the dashboard metrics scraper, deploy the pod in a namespace that has the `dashboard-metrics-scraper-policy: allow` label. |
 |`kubernetes-dashboard`|Provided in the `kube-system` namespace: Blocks all pods from accessing the Kubernetes Dashboard. This policy doesn't impact accessing the dashboard from the {{site.data.keyword.cloud_notm}} console or by using `kubectl proxy`. If a pod requires access to the dashboard, deploy the pod in a namespace that has the `kubernetes-dashboard-policy: allow` label.|
 {: caption="Default Kubernetes policies for each cluster" caption-side="bottom"}
-
-
 
 
 ## Viewing network policies

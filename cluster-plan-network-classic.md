@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-08-20"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers network, classic
@@ -32,9 +32,6 @@ When you create a classic cluster, you must choose a networking setup so that ce
 
 When you create a classic cluster, the cluster's worker nodes are connected automatically to a private VLAN and optionally connected to a public VLAN. A VLAN configures a group of worker nodes and pods as if they were attached to the same physical wire and provides a channel for connectivity among the workers.
 {: shortdesc}
-
-You can't create classic {{site.data.keyword.openshiftlong_notm}} clusters that are connected to a private VLAN only. Your worker nodes must be connected to both public and private VLANs.
-{: important}
 
 ### VLAN connections for worker nodes
 {: #worker-worker-nodes}
@@ -218,8 +215,6 @@ Ready to get started with a cluster for this scenario? After you plan your [high
 
 
 
-
-
 ## Scenario: Extend your on-premises data center to a classic cluster
 {: #private_clusters}
 
@@ -251,8 +246,6 @@ Your worker nodes can automatically, securely communicate with other {{site.data
 To provide private access to an app in your cluster, you can create a private network load balancer (NLB) or Ingress application load balancer (ALB). These Kubernetes network services expose your app to the private network only so that any on-premises system with a connection to the subnet that the NLB IP is on can access the app.
 
 Ready to get started with a cluster for this scenario? After you plan your [high availability](/docs/containers?topic=containers-strategy) setup, see [Creating clusters](/docs/containers?topic=containers-clusters).
-
-
 
 ## Next steps
 {: #plan-encryption-next-cl}

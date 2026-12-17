@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, IBM Storage Operator
@@ -35,8 +35,6 @@ ibmcloud ks cluster addon versions
 {: pre}
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-ibm-storage-operator-supported-versions}
 
@@ -44,10 +42,6 @@ ibmcloud ks cluster addon versions
 |---|---|
 | `1.0` | `>=1.29.0 <1.38.0` |
 {: caption="Supported IBM Storage Operator add-on versions" caption-side="bottom"}
-
-
-
-
 
 
 
@@ -73,7 +67,7 @@ Review the version history for IBM Storage Operator.
 [Default version]{: tag-green}
 
 - Resolves the following CVEs: [CVE-2026-8932](https://nvd.nist.gov/vuln/detail/cve-2026-8932){: external}.
-- Added VolumeAttributesClass support with default throughput (ibmc-vpc-file-1024-throughput-vac) and IOPS (ibmc-vpc-file-2000-iops-vac) classes for Kubernetes ≥ 1.34 and OpenShift ≥ 4.21.
+- Added VolumeAttributesClass support with default throughput (ibmc-vpc-file-1024-throughput-vac) and IOPS (ibmc-vpc-file-2000-iops-vac) classes for Kubernetes ≥ 1.34.
 
 
 ### 09 November 2026, Version 1.0 - v1.0.69_383028708
@@ -184,7 +178,6 @@ Review the version history for IBM Storage Operator.
 
 - Resolves the following CVEs: [CVE-2025-5278](https://nvd.nist.gov/vuln/detail/cve-2025-5278){: external}, [CVE-2026-5450](https://nvd.nist.gov/vuln/detail/cve-2026-5450){: external}, and [CVE-2026-42505](https://nvd.nist.gov/vuln/detail/cve-2026-42505){: external}.
 - Updates Go to version `1.25.12`.
-- 
 - Automatic log collection for failed EIT mount jobs to aid in troubleshooting.
 - `ibm-vpc-package-deployer v1.0.8`
 
@@ -337,7 +330,6 @@ Review the version history for IBM Storage Operator.
 
 - Resolves the following CVEs: [CVE-2025-8058](https://nvd.nist.gov/vuln/detail/cve-2025-8058){: external}.
 - Updates Go to version `1.23.12`.
-- 
 - Adds 3 new storage classes: ibmc-vpc-file-regional, ibmc-vpc-file-regional-max-bandwidth, and ibmc-vpc-file-regional-max-bandwidth-sds. These classes are based on VPC regional file share profiles and are available in Beta for allowlisted accounts.
 - `ibm-vpc-package-deployer v1.0.5`
 
@@ -349,7 +341,6 @@ Review the version history for IBM Storage Operator.
 
 - Updates Go to version `1.23.11`.
 - Fixes an issue with setting the default storage class from the add-on configMap. 
-- 
 - `ibm-vpc-package-deployer v1.0.4`
 
 

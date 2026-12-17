@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-08-06"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, kubernetes, affinity, taint, edge node, edge
@@ -13,8 +13,6 @@ subcollection: containers
 ---
 
 {{site.data.keyword.attribute-definition-list}}
-
-
 
 # Isolating Ingress resources to edge worker nodes
 {: #edge}
@@ -27,10 +25,6 @@ During the update of an ALB pod, a new ALB pod rolls out to replace an existing 
 For high availability of the ALB, the edge node label is ignored when there aren't enough edge nodes in each region, and the ALB pods are scheduled to non-edge nodes as well.
 
 The steps to isolate ALB workloads to edge nodes is the same for both classic and VPC infrastructure. However, the naming convention for the ALB External IP is different for each type. For ALBs on classic infrastructure, the External IP is a standard IP address such as `169.46.17.2`. For ALBs on VPC infrastructure, the External IP is a hostname such as `f3bee8b5-us-south.lb.appdomain.cloud`.
-
-
-
-
 
 
 ## Before you begin
@@ -77,8 +71,6 @@ To isolate your workload to edge worker nodes:
         kubectl describe node <worker_node_private_IP>
         ```
         {: pre}
-
-
 
 1. Retrieve all existing ALBs in the cluster. Review the command output. For each ALB that has a **Status** of **enabled**, note the **ALB ID** and **Build**.
 
@@ -139,8 +131,5 @@ To isolate your workload to edge worker nodes:
     {: pre}
 
     If the ALB pods are correctly deployed to edge nodes, no ALB pods are returned. This means your ALBs are successfully rescheduled onto only edge worker nodes.
-
-
-
 
 You labeled worker nodes in a worker pool with `dedicated=edge` and redeployed all the existing ALBs to the edge nodes. All subsequent ALBs that are added to the cluster are also deployed to an edge node in your edge worker pool. Next, you can prevent other [workloads from running on edge worker nodes](/docs/containers?topic=containers-edge-workload-prevent).

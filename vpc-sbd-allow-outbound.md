@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-09-24"
+lastupdated: "2026-12-17"
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, secure by default, outbound traffic protection, 1.30
 
@@ -117,8 +117,6 @@ To access images from registries like DockerHub or `quay.io` or `registry.redhat
     {: pre}
 
 * Mirror the images your app needs to `icr.io`. Pull, tag, and push those images to {{site.data.keyword.registrylong_notm}}. For more information, see [Pushing images to {{site.data.keyword.registrylong_notm}}](/docs/containers?topic=containers-images&interface=ui#push-images).
-
-
 
 
 ### Accessing 1.30 clusters and the web console over the VPE

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-17"
 
 keywords: containers, classic, vpc, migrate, migration, overview, replatform, limitations, add-ons, version support, eligible clusters
 
@@ -35,7 +35,7 @@ The migration tool automates the infrastructure and workload migration steps lis
 | Namespace-scoped workloads | Deployments, StatefulSets, ConfigMaps, Secrets, Services, and other namespace-scoped resources in your selected namespaces. |
 | Namespace-scoped network policies | Kubernetes and Calico network policies scoped to a migrated namespace are migrated as-is. |
 | Classic Block and File Storage (PVCs) | PVC data is copied to new VPC Block and File Storage volumes by using BRS. |
-| Global cluster resources | NodeLocal DNS Cache, CoreDNS, Metrics Server, Ingress controller configuration, and MTU settings. For {{site.data.keyword.openshiftlong_notm}} clusters, also cluster monitoring, OLM operator subscriptions, and the global pull secret. |
+| Global cluster resources | NodeLocal DNS Cache, CoreDNS, Metrics Server, Ingress controller configuration, and MTU settings. |
 | IAM policies | Access policies scoped to the Classic cluster are recreated for the VPC cluster. |
 | Image pull secrets | Migrated automatically during the workload migration step. |
 {: caption="What the migration tool handles automatically" caption-side="bottom"}
@@ -44,8 +44,8 @@ The migration tool automates the infrastructure and workload migration steps lis
 |---|---|
 | Global Network Policies (GNPs) | Manually re-create equivalent rules as VPC security groups. See [What network policies are migrated?](#vpc-migrate-overview-limitations-networking). |
 | Cluster-scoped customer resources | Export and apply custom `ClusterRole`, `ClusterRoleBinding`, `PriorityClass`, `CustomResourceDefinition`, and admission webhooks to the VPC cluster before migrating workloads. See [Migrate workloads](/docs/containers?topic=containers-vpc-migrate-workloads#vpc-migrate-workloads-cluster-scoped). |
-| `alb-oauth-proxy`, `istio`, `openshift-ai`, `hpcs-router`, `openshift-data-foundation` add-ons | Re-enable each add-on after migration. See [Which add-ons are migrated?](#vpc-migrate-overview-limitations-addons). |
-| Portworx and ODF storage | Install Portworx or ODF on the VPC cluster **before** you start workload migration. See [What happens to my storage?](#vpc-migrate-overview-limitations-storage). |
+| `alb-oauth-proxy` and `istio` add-ons | Re-enable each add-on after migration. See [Which add-ons are migrated?](#vpc-migrate-overview-limitations-addons). |
+| Portworx storage | Install Portworx on the VPC cluster **before** you start workload migration. See [What happens to my storage?](#vpc-migrate-overview-limitations-storage). |
 | Classic VPN and Direct Link 1.0 connectivity | Set up VPC VPN or Direct Link 2.0 **before** you start workload migration. See [What do I need before I start?](#vpc-migrate-overview-prereqs). |
 | Ingress subdomain | Update Ingress resources, CI/CD pipelines, and app configuration to use the new VPC Ingress subdomain after cutover. |
 | Classic cluster decommission | Deleting the Classic cluster is a separate manual step after the wizard. See [Delete Classic clusters](/docs/containers?topic=containers-vpc-migrate-decommission). |
@@ -79,7 +79,7 @@ Complete the following prerequisites before you open the migration wizard. Some 
 
 - Ensure that you have at least the **Operator** (`containers-kubernetes.cluster.operate`) {{site.data.keyword.iamlong}} platform access role for the {{site.data.keyword.containerlong_notm}} service on both the Classic cluster and the VPC cluster. To assign access, see [Assigning access in the console](/docs/iam?topic=iam-account-services#console-acct-mgmt). For more information about required permissions, see [IAM roles and actions](/docs/containers?topic=containers-iam-platform-access-roles).
 - Ensure that the owner of the {{site.data.keyword.cloud_notm}} IAM API key for your cluster's region and resource group has the access that the migration operations require. The migration runs with the access of the API key owner, not your own access. See [Checking API key permissions for migration](/docs/containers?topic=containers-vpc-migrate-api-key-permissions).
-- Ensure that your Classic cluster runs a supported version of Kubernetes or {{site.data.keyword.openshiftshort}}. If the version is at end of support, [update it first](/docs/containers?topic=containers-update).
+- Ensure that your Classic cluster runs a supported version of Kubernetes. If the version is at end of support, [update it first](/docs/containers?topic=containers-update).
 - Install and update the {{site.data.keyword.cloud_notm}} CLI and the {{site.data.keyword.containerlong_notm}} plug-in. See [Installing the CLI](/docs/containers?topic=containers-cli-install).
 - Provision an {{site.data.keyword.cos_full_notm}} (COS) instance in the same account. The migration service uses COS to store generated metadata and migration plans.
 - Provision an {{site.data.keyword.cloud_notm}} Backup and Recovery Service (BRS) instance in the same account as your Classic cluster. The BRS instance can be in any resource group in that account. BRS is the only supported method for migrating workload and storage data. You select the BRS instance during the workload migration step. See [Migrate workloads](/docs/containers?topic=containers-vpc-migrate-workloads#vpc-migrate-workloads-brs).
@@ -94,7 +94,7 @@ Complete the following prerequisites before you open the migration wizard. Some 
 The migration wizard supports only some Classic clusters. Your cluster must meet all of the following requirements.
 
 - It is a standard cluster. Free clusters and {{site.data.keyword.satelliteshort}} location clusters cannot be migrated.
-- It runs a supported version of Kubernetes or {{site.data.keyword.openshiftshort}}.
+- It runs a supported version of Kubernetes.
 - It is in a multizone region (MZR). If your cluster is in a single-zone region (SZR), you cannot use the migration wizard.
 
 ## What is migrated automatically and what is not?
@@ -118,20 +118,6 @@ The migration service migrates a subset of managed add-ons. You must re-enable t
 {: tab-title="Kubernetes"}
 {: tab-group="vpc-migrate-addons"}
 {: #vpc-migrate-addons-k8s}
-
-| Add-on | Migrated automatically? | What you need to do |
-|--------|-------------------------|---------------------|
-| `cluster-autoscaler` | Yes | No action required. |
-| `image-key-synchronizer` | Yes | No action required. |
-| `static-route` | Yes | No action required. |
-| `openshift-data-foundation` | No | Install ODF on the VPC cluster before you start the workload migration step. See [VPC: Installing ODF](/docs/openshift?topic=openshift-deploy-odf-vpc). |
-| `openshift-ai` | No | Reinstall the add-on after migration. OpenShift AI workloads that use cluster-local services are unavailable until you reinstall it. See [Setting up OpenShift AI](/docs/openshift?topic=openshift-cl-add-ons-openshift-ai). |
-| `hpcs-router` | No | Re-enable the add-on by running the [`ibmcloud ks cluster addon enable hpcs-router`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-hpcs-router-cli) command, and update the instance bindings after migration. Workloads that rely on HPCS-managed secrets cannot retrieve keys until you do. |
-{: caption="Add-on migration behavior for OpenShift clusters" caption-side="bottom"}
-{: class="simple-tab-table"}
-{: tab-title="OpenShift"}
-{: tab-group="vpc-migrate-addons"}
-{: #vpc-migrate-addons-openshift}
 
 The `vpc-file-csi-driver` add-on is not present on Classic clusters. The migration tool enables it by default on the VPC cluster.
 {: note}
@@ -159,7 +145,6 @@ The migration service provides the Classic-to-VPC storage class mappings. You ca
 | Classic File Storage (NFS) | Yes | No action required. PVC data is copied to new VPC File Storage volumes by using BRS. Classic File Storage for Classic is not supported on VPC — the migrated data is served from VPC File Storage. The Classic PVs and PVCs are not deleted until you delete the Classic cluster. |
 | Object Storage (COS) | Not needed | Update any cluster-side credentials after migration. COS buckets are not cluster-specific. |
 | Portworx and third-party storage | No | Install Portworx on the VPC cluster before you start the workload migration step. See [Installing Portworx in your cluster](/docs/containers?topic=containers-storage_portworx_deploy). |
-| OpenShift Data Foundation (ODF) storage classes and PVCs (OpenShift clusters only) | No | Install ODF on the VPC cluster before you start the workload migration step. See [VPC: Installing ODF](/docs/openshift?topic=openshift-deploy-odf-vpc). |
 {: caption="Storage migration behavior" caption-side="bottom"}
 
 ### What workload considerations should I know about?
@@ -181,7 +166,7 @@ COS CSI add-on
 :   If your cluster uses the legacy s3fs Flex driver, use BRS to migrate those namespaces before you migrate other workloads.
 
 Global resources
-:   The migration service automatically migrates the NodeLocal DNS Cache ConfigMap, the CoreDNS and DNS Operator configuration, the Kubernetes Metrics Server ConfigMap, the Ingress controller configuration, and MTU settings. For {{site.data.keyword.openshiftlong_notm}} clusters, it also migrates the cluster monitoring configuration, custom OLM operator subscriptions, and the global pull secret if you modified it. You do not need to re-create these resources.
+:   The migration service automatically migrates the NodeLocal DNS Cache ConfigMap, the CoreDNS and DNS Operator configuration, the Kubernetes Metrics Server ConfigMap, the Ingress controller configuration, and MTU settings. You do not need to re-create these resources.
 
 Customer cluster-scoped resources
 :   Custom cluster-scoped objects such as custom `ClusterRole`, `ClusterRoleBinding`, custom `SecurityContextConstraints`, `PriorityClass`, `CustomResourceDefinition`, and admission webhooks are not automatically migrated. You can export and apply them to your VPC cluster before migrating workloads. See [Migrating cluster-scoped resources](/docs/containers?topic=containers-vpc-migrate-workloads#vpc-migrate-workloads-cluster-scoped).
@@ -250,8 +235,6 @@ You cannot stop a workload migration after it starts. If you encounter issues, d
 You continue to pay for your Classic cluster and its worker nodes, load balancers, and storage until you delete it. After you create the VPC cluster, you also pay for its worker nodes and associated VPC resources. Both clusters run simultaneously during the migration period. Delete the Classic cluster as soon as you complete cutover and validation to avoid paying for both environments.
 
 If you use {{site.data.keyword.cloud_notm}} Backup and Recovery Service (BRS) to migrate your storage data, BRS usage charges apply while the service is active. For pricing details, see [IBM Cloud Backup and Recovery pricing](https://cloud.ibm.com/backup-recovery/pricing){: external}. For general billing information, see the [BRS billing FAQ](/docs/backup-recovery?topic=backup-recovery-faq#baas-billing){: external}.
-
-Migration does not affect your Red Hat OpenShift licenses. OpenShift license charges are tied to your worker node hours, not to the cluster itself, so the license transitions automatically when you move workloads to the VPC cluster.
 
 ## Next steps
 {: #vpc-migrate-overview-next}

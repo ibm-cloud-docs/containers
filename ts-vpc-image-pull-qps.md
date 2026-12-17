@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 keywords: vpc, image pull, qps exceeded, bandwidth, worker nodes, secondary storage
 
@@ -53,10 +53,6 @@ To determine if you are hitting the VPC worker node bandwidth limit, use the IBM
 {: tsResolve}
 
 
-
-
-
-
 ## Check disk I/O bandwidth
 {: #check-bandwidth}
 
@@ -72,7 +68,6 @@ You need to use one of the following monitoring solutions:
 3. Use your own monitoring solution. If you have a third-party monitoring tool, configure it to track the `node_disk_read_bytes_total` and `node_disk_written_bytes_total` metrics.
 
 The key metric to watch is the combined disk read and write rate. If it consistently reaches **49 MB/sec**, you are hitting the bandwidth limit.
-
 
 ### Check image pull times
 {: #check-pull-times}

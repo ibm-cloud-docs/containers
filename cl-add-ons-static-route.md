@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, Static Route
@@ -35,8 +35,6 @@ ibmcloud ks cluster addon versions
 {: pre}
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-static-route-supported-versions}
 
@@ -44,10 +42,6 @@ ibmcloud ks cluster addon versions
 |---|---|
 | `1.0.0` | `>=1.26.0 <1.38.0` |
 {: caption="Supported Static Route add-on versions" caption-side="bottom"}
-
-
-
-
 
 
 

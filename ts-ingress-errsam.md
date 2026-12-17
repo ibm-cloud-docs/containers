@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity, errsam, load balancer service missing
@@ -51,24 +51,18 @@ Complete the following steps to troubleshoot the issue.
     - [Review master health](/docs/containers?topic=containers-debug_master#review-master-health)
     - [Review worker node states](/docs/containers?topic=containers-worker-node-state-reference).
 1. List your load balancer services.
-    
     ```sh
     kubectl get services -n kube-system | grep LoadBalancer
     ```
     {: pre}
 
-    
-
 1. Identify services that do not have an address in the `EXTERNAL-IP` column.
 
 1. Look for an event that references the following services.
-    
     ```sh
     kubectl get events -n kube-system | grep SERVICE
     ```
     {: pre}
-
-    
 
 1. Review contents of the `MESSAGE` column and complete the following steps based on your cluster type and error message.
     - If you see errors regarding your API key, you can try resetting the API key with the **`ibmcloud ks api-key reset`** [command](/docs/containers?topic=containers-kubernetes-service-cli#api-key-reset-cli).

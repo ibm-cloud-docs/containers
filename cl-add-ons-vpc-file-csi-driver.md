@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, VPC File CSI Driver
@@ -35,8 +35,6 @@ ibmcloud ks cluster addon versions
 {: pre}
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-vpc-file-csi-driver-supported-versions}
 
@@ -44,10 +42,6 @@ ibmcloud ks cluster addon versions
 |---|---|
 | `2.0` | `>=1.29.0 <1.38.0` |
 {: caption="Supported VPC File CSI Driver add-on versions" caption-side="bottom"}
-
-
-
-
 
 
 
@@ -212,7 +206,6 @@ Review the version history for VPC File CSI Driver.
 - Fixed incorrect UID/GID assignment for PVCs restored from a snapshot; ownership is now inherited from the source snapshot. 
 - Fixed silent PVC mount failures (e.g., NFS exit status 32) that caused Kubelet to mount the local disk instead of failing the mount. 
 - [Beta] Encryption in Transit (EIT) support for RFS profile-based storage classes. For experimental use only.
-- 
 - `armada-storage-secret v1.3.59`
 - `csi-provisioner v6.2.0`
 - `csi-resizer v2.1.0`

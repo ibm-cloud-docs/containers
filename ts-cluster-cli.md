@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-02-18"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -76,7 +76,7 @@ error: No Auth Provider found for name "oidc"
 You have a different version of `kubectl` than your cluster version.
 {: tsCauses}
 
-[Kubernetes does not support](https://kubernetes.io/releases/version-skew-policy/){: external} `kubectl` client versions that are 2 or more versions apart from the server version (n +/- 2). If you use a community Kubernetes cluster, you might also have the {{site.data.keyword.redhat_openshift_notm}} version of `kubectl`, which does not work with community Kubernetes clusters.
+[Kubernetes does not support](https://kubernetes.io/releases/version-skew-policy/){: external} `kubectl` client versions that are 2 or more versions apart from the server version (n +/- 2). If you use a community Kubernetes cluster.
 
 To check your client `kubectl` version against the cluster server version, run `kubectl version --short`.
 
@@ -84,9 +84,7 @@ To check your client `kubectl` version against the cluster server version, run `
 [Install the version of the CLI](/docs/containers?topic=containers-cli-install) that matches the version of your cluster.
 {: tsResolve}
 
-If you have multiple clusters at different versions or different container platforms such as {{site.data.keyword.redhat_openshift_notm}}, download each `kubectl` version binary file to a separate directory. Then, you can set up an alias in your local command-line interface (CLI) profile to point to the `kubectl` binary file directory that matches the `kubectl` version of the cluster that you want to work with, or you might be able to use a tool such as `brew switch kubernetes-cli <major.minor>`.
-
-
+If you have multiple clusters at different versions, download each `kubectl` version binary file to a separate directory. Then, you can set up an alias in your local command-line interface (CLI) profile to point to the `kubectl` binary file directory that matches the `kubectl` version of the cluster that you want to work with, or you might be able to use a tool such as `brew switch kubernetes-cli <major.minor>`.
 
 
 

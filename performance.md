@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, kernel, performance
@@ -26,8 +26,6 @@ If you have specific performance optimization requirements, you can change the d
 
 If you choose to change the default settings, you are doing so at your own risk. You are responsible for running tests against any changed settings and for any potential disruptions caused by the changed settings in your environment.
 {: important}
-
-
 
 ## Default worker node settings
 {: #worker-default}
@@ -58,7 +56,6 @@ To change the compute hardware, such as the CPU and memory per worker node, choo
 
 
 
-
 ## Modifying worker node kernel settings to optimize performance
 {: #worker-kernel-ds}
 
@@ -78,8 +75,6 @@ You must have the [**Manager** {{site.data.keyword.cloud_notm}} IAM service acce
 Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
 
 1. Save the following daemon set in a file named `worker-node-kernel-settings.yaml`. In the `spec.template.spec.initContainers` section, add the fields and values for the `sysctl` parameters that you want to tune. This example daemon set changes the default maximum number of connections that are allowed in the environment via the `net.core.somaxconn` setting and the ephemeral port range via the `net.ipv4.ip_local_port_range` setting.
-
-    
 
     ```yaml
     apiVersion: apps/v1
@@ -155,8 +150,6 @@ To revert your worker nodes `sysctl` parameters to the default values, follow th
 1. [Reboot all worker nodes in the cluster](/docs/containers?topic=containers-kubernetes-service-cli#worker-reboot-cli). The worker nodes come back online with the default values applied.
 
 
-
-
 ## Optimizing pod performance
 {: #pod}
 
@@ -196,8 +189,6 @@ Before you begin, ensure you have the [**Manager** {{site.data.keyword.cloud_not
 3. If you changed the `net.core.somaxconn` value in the kernel settings, most apps can automatically use the updated value. However, some apps might require you to manually change the corresponding value in your app code to match the kernel value. For example, if you're tuning the performance of a pod where an NGINX app runs, you must change the value of the `backlog` field in the NGINX app code to match. For more information, see this [NGINX blog post](https://www.f5.com/company/blog/nginx/tuning-nginx){: external}.
 
 
-
-
 ## Optimizing network keepalive `sysctl` settings
 {: #keepalive-iks}
 
@@ -206,8 +197,6 @@ If a pod has long running TCP connections that are occasionally disconnected whe
 
 
 There currently isn't a way to set these `sysctl` keepalive settings on all pods by default in a cluster. The best way to modify the settings on all pods is to use a privileged `initContainer`. Review the following example of how to set up an `initContainer` for a deployment in a `test-ns` namespace.
-
-
 
 Deploy the following example `initContainer`. Remember to change the `containers:` section to your own application containers. The `initContainer` then sets the `sysctl` settings for all the regular containers in the pod because they all share the same network namespace.
 
@@ -248,8 +237,6 @@ spec:
 	EOF
 ```
 {: pre}
-      
-
 
 ## Adjusting cluster metrics provider resources
 {: #metrics}
@@ -638,8 +625,6 @@ To troubleshoot worker nodes with huge pages, you can only reboot the worker nod
 
 
 
-
-
 ## Changing the maximum transmission unit (MTU) for clusters using Calico
 {: #calico-mtu}
 
@@ -674,13 +659,10 @@ Before you begin
 
     1. Log in to one of the nodes. Specify the name of the node.
 
-        
-        
         ```sh
         kubectl debug --image=us.icr.io/armada-master/network-alpine -it node/<NODE_NAME> -- sh
         ```
         {: pre}
-        
 
 
     1. Run the command to ping from one node to the other. Specify the IP address of the node that you did not reference in the previous step.
@@ -764,13 +746,10 @@ Before you begin
     {: pre}
 
 4. Re-run the commands to log in to a node and ping from one host to another, using a large packet size. Now that you have increased the node MTU value, the `ping` command is expected to succeed. 
-    
-    
     ```sh
     kubectl debug --image=us.icr.io/armada-master/network-alpine -it node/<NODE_NAME> -- sh
     ```
     {: pre}
-    
 
     ```sh
     ping -c1 -Mdo -s 8972 <OTHER_HOST_IP>
@@ -796,8 +775,6 @@ If you are completing these steps on a production cluster, you should use the sa
 
 During the reboot process, some pods use the new larger MTU and some pods still have the original, smaller MTU. Typically, this scenario does not cause issues because both sides negotiate the correct max packet size. However, if you block ICMP packets, the negotiation might not work and your cluster might experience pod connection issues until all reboots have completed. It is critical that this process is first tested on a development cluster. 
 {: important}
-
-
 
 
 ## Disabling the port map plug-in in Calico
@@ -832,7 +809,6 @@ If you must use `hostPorts`, don't disable the port map plug-in.
         mtu: 1480
         nodeAddressAutodetectionV4:
           interface: (^bond0$|^eth0$|^ens6$|^ens3$)
-      kubernetesProvider: OpenShift
       registry: us.icr.io/armada-master/
       variant: Calico
     status:

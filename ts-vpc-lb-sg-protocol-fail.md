@@ -2,10 +2,10 @@
 
 copyright:
   years: 2025, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
-keywords: loadbalancer, load, balancer, protocol, unmarshalling, discriminator, kubernetes, openshift
+keywords: loadbalancer, load, balancer, protocol, unmarshalling, discriminator, kubernetes
 
 subcollection: containers
 

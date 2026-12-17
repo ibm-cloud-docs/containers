@@ -2,10 +2,10 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-17"
 
 
-keywords: kubernetes, openshift, red hat, red hat openshift, update, upgrade, containers
+keywords: kubernetes, update, upgrade, containers
 
 subcollection: containers
 
