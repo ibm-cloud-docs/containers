@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers, containers
@@ -30,14 +30,10 @@ When a new [Kubernetes version](/docs/containers?topic=containers-cs_versions) i
 {: #cis-benchmark-versions}
 
 Use the list to find CIS Kubernetes Benchmark results for supported versions.
-
 - [Version 1.37](/docs/containers?topic=containers-cis-benchmark-137)
 - [Version 1.36](/docs/containers?topic=containers-cis-benchmark-136)
 - [Version 1.35](/docs/containers?topic=containers-cis-benchmark-135)
 - [Version 1.34](/docs/containers?topic=containers-cis-benchmark-134)
-
-
-
 
 
 
@@ -94,8 +90,6 @@ See [Security for {{site.data.keyword.containerlong_notm}}](/docs/containers?top
 
 To review the results of the CIS Kubernetes benchmark for Section 4: Worker node security configuration, you can run the test yourself. Because you own the worker nodes and are partially [responsible](/docs/containers?topic=containers-responsibilities_iks) for their compliance, you might make configuration changes that you want to validate on your own.
 {: shortdesc}
-
-
 
 Before you begin: [Log in to your account. If applicable, target the appropriate resource group. Set the context for your cluster.](/docs/containers?topic=containers-access_cluster)
 

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-09"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, node scaling, ca, autoscaler
@@ -726,7 +726,7 @@ These conditions might impact cluster flavor availability:
 
 
 | Name | Data centers | Resources | OS | Primary storage | Secondary storage | Secondary storage options (GB / iops-tier)|
-| ---- | ---- |-------------------------------- | ---- | --------------- | ----------------- |  -------------- | 
+| ---- | ---- |-------------------------------- | ---- | --------------- | ----------------- |  -------------- |
 |No flavors available.| N/A | N/A | N/A | N/A | N/A | N/A |
 {: class="simple-tab-table"}
 {: caption="Bare metal flavors in Osaka." caption-side="bottom"}
@@ -948,7 +948,7 @@ These conditions might impact cluster flavor availability:
 
 
 | Name | Data centers | Resources | OS | Primary storage | Secondary storage | Secondary storage options (GB / iops-tier)|
-| ---- | ---- |-------------------------------- | ---- | --------------- | ----------------- |  -------------- | 
+| ---- | ---- |-------------------------------- | ---- | --------------- | ----------------- |  -------------- |
 |No flavors available.| N/A | N/A | N/A | N/A | N/A | N/A |
 {: class="simple-tab-table"}
 {: caption="Bare metal flavors in Sydney." caption-side="bottom"}

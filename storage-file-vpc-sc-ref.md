@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, file storage, storage class reference, eni
@@ -58,18 +58,3 @@ For more information about each of the classes view the details from the web con
 kubectl get sc CLASS
 ```
 {: pre}
-
-
-## Storage classes for OpenShift Virtualization
-{: #storage-file-vpc-sc-ocpvirt}
-
-Use the following storage classes for virtual machine (VM) disks in {{site.data.keyword.openshiftshort}} Virtualization. For an overview of {{site.data.keyword.openshiftshort}} Virtualization, see [OpenShift Virtualization on IBM Cloud](/docs/openshift?topic=openshift-virt-overview).
-
-Review the guidance for using {{site.data.keyword.filestorage_vpc_short}} with virtual machines before you provision VM disks. It covers requirements, configuration, and limitations. See [File Storage for VPC with {{site.data.keyword.openshiftshort}} Virtualization](/docs/virtualization-solutions?topic=virtualization-solutions-file-storage-vpc-virtualization).
-{: important}
-
-| Name | Description | Generation |
-| --- | --- | --- |
-| ibmc-vpc-file-ocpvirt-1000-iops | 1000 IOPS, `Immediate` binding, `Delete` reclaim policy, and round-off capability. | First generation |
-| ibmc-vpc-file-ocpvirt-3000-iops | 3000 IOPS, `Immediate` binding, `Delete` reclaim policy, and round-off capability. | First generation |
-{: caption="Storage classes for OpenShift Virtualization" caption-side="bottom"}

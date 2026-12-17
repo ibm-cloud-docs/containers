@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, audit
@@ -18,7 +18,7 @@ subcollection: containers
 # {{site.data.keyword.logs_full_notm}} events
 {: #at_events_ref}
 
-You can view, manage, and audit user-initiated activities in your {{site.data.keyword.containerlong}} community Kubernetes or {{site.data.keyword.redhat_openshift_notm}} cluster by using the {{site.data.keyword.logs_full_notm}} service.
+You can view, manage, and audit user-initiated activities in your {{site.data.keyword.containerlong}} community Kubernetes cluster by using the {{site.data.keyword.logs_full_notm}} service.
 {: shortdesc}
 
 {{site.data.keyword.containerlong_notm}} automatically generates cluster management events and forwards these event logs to {{site.data.keyword.logs_full_notm}}.

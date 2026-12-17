@@ -236,7 +236,6 @@ toc:
               - vpc-security-group-manage.md
               - vpc-acls.md
               - vpc-kube-policies.md
-              - cni.md
               - vpc-firewall.md
               - vpc-subnets.md
               - vpc-vpn.md
@@ -360,7 +359,6 @@ toc:
               - storage-block-vpc.md
               - storage-block-vpc-snapshot.md
               - storage-block-vpc-configmap.md
-              - storage-block-vpc-unmanaged.md
               - storage-block-vpc-remove.md
               - storage-block-vpc-profile-migration.md
               - storage-block-vpc-sc-ref.md
@@ -534,7 +532,6 @@ toc:
               - states-cluster.md
               - ts-webhook-debug.md
               - ts-cluster-master.md
-              - ts-cluster-master-upgrade.md
               - ts-resource-migration.md
               - ts-migrate-lb-quota.md
               - ts-cluster-cli.md

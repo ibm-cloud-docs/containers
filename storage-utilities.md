@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -367,8 +367,6 @@ You can remove storage from your worker node by using the `ibmcloud ks storage a
 
 ## Backing up and restoring PVC data for file and block storage
 {: #ibmcloud-backup-restore}
-
-
 
 
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-08-25"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -32,7 +32,7 @@ You see an error message similar to the following example in your pod events or 
 Code: MetadataServiceNotEnabled,
 Description: Failed to mount target.,
 Action: Metadata service might not be enabled for worker node.
-  Make sure to use IKS>=1.30 or ROKS>=4.16 cluster.
+  Make sure to use IKS>=1.30 cluster.
 ```
 {: screen}
 

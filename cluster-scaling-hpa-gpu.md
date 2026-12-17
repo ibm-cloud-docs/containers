@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, node scaling, ca, autoscaler, gpu, hpa
@@ -30,7 +30,7 @@ To configure HPA, the following components must be installed on your cluster.
 - NVIDIA Data Center GPU Manager (DCGM) exporter to gather GPU metrics in Kubernetes. The DCGM exporter exposes GPU metrics for Prometheus which can be visualized using Grafana.
 - Prometheus and the Prometheus adapter to generate custom metrics.
 
-1. [Install the NVIDIA GPU Operator](https://docs.nvidia.com/datacenter/cloud-native/openshift/latest/steps-overview.html){: external}
+1. [Install the NVIDIA GPU Operator](https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/getting-started.html){: external}
 
 
 1. Install Prometheus.
@@ -140,7 +140,7 @@ Complete the following steps to create a deployment that uses HPA.
 
 1. Run the following commands to review the results.
     ```sh
-    oc get pods | grep cuda
+    kubectl get pods | grep cuda
     ```
     {: pre}
 

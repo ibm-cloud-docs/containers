@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, allowlist, firewall, vyatta, ips
@@ -354,8 +354,6 @@ For more information see the [IBM NS1 Connect Documentation about monitoring](ht
 {: #firewall_next_steps}
 
 If you use load balancer services, ensure that all traffic that uses the VRRP protocol is allowed between worker nodes on the public and private interfaces. {{site.data.keyword.containerlong_notm}} uses the VRRP protocol to manage IP addresses for public and private load balancers.
-
-
 
 
 

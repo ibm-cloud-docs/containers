@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
-keywords: openshift, storage, snapshot, volumesnapshot
+keywords: storage, snapshot, volumesnapshot
 
 subcollection: containers
 

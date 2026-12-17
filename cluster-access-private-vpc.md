@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-21"
+lastupdated: "2026-12-17"
 
 keywords: containers, clusters, access, private, endpoint, vpc, vpn, direct link
 
@@ -43,15 +43,11 @@ The private service endpoint URL for a cluster looks like `c<XXX>.private.<REGIO
    ```
    {: pre}
 
-   
    **Log in as user**:
    ```sh
    ibmcloud ks cluster config -c CLUSTER_NAME_OR_ID --endpoint private
    ```
    {: pre}
-   
-
-   
 
 1. Verify the connection.
    ```sh

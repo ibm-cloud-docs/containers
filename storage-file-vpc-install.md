@@ -73,8 +73,8 @@ Need to update the add-on to a newer version? See [Updating the {{site.data.keyw
 
     Example output
     ```sh
-    Name                  Version         Supported Kubernetes Range   Supported OpenShift Range   Kubernetes Default   OpenShift Default
-    vpc-file-csi-driver   2.0 (default)   >=1.30.0                     >=4.15.0                    -                    -
+    Name                  Version         Supported Kubernetes Range   Kubernetes Default
+    vpc-file-csi-driver   2.0 (default)   >=1.30.0                     -
     ```
     {: pre}
 

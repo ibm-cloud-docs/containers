@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, clusters, worker nodes, worker pools, add
@@ -261,4 +261,3 @@ If you have multiple worker pools in your cluster, add the zone to all them so t
     Worker Zones:  us-south-1, us-south-2, us-south-3
     ```
     {: screen}
-    

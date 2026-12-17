@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -1230,8 +1230,6 @@ To apply the latest security updates and for a better performance, use the defau
 
 
 
-
-
 ## Scaling down the default {{site.data.keyword.filestorage_short}} plug-in
 {: #file_scaledown_plugin}
 
@@ -1283,8 +1281,6 @@ To scale down the {{site.data.keyword.filestorage_short}} plug-in:
         {: pre}
 
     3. Wait a few minutes for the refresh to complete, then repeat sub step `2.a` to check that the pods are removed. If the pods are rescheduled, the changes that you made to the {{site.data.keyword.filestorage_short}} plug-in configuration file were not properly saved. Make sure that your cluster runs the correct Kubernetes version, and try again.
-
-
 
 
 ## Backing up and restoring data

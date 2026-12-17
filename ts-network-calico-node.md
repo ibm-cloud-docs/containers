@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity, calico, node
@@ -56,7 +56,7 @@ When you set up {{site.data.keyword.monitoringlong_notm}} alerts, take the follo
 - A `Node network unavailable` alert might become a problem when a `calico-node` pod fails to achieve a `Running` state, and its container restart count continues to increase.
 - A worker node remains in `Node network unavailable` state for a long amount of time.
 
-After a worker update or replace, sometimes the `calico-node` pod still does not start on {{site.data.keyword.redhat_openshift_notm}} VPC Cluster. The `calico_node` pod might get stuck in a state where it is unable to start on a {{site.data.keyword.redhat_openshift_notm}} VPC cluster. This is not an issue on IKS or Classic clusters. This can occur when you have the `sysdig-admission-controller-webhook` installed and try to do a worker update or replace. This happens because:
+After a worker update or replace, sometimes the `calico-node` pod still does not start on a VPC cluster. The `calico_node` pod might get stuck in a state where it is unable to start on a VPC cluster. This is not an issue on Classic clusters. This can occur when you have the `sysdig-admission-controller-webhook` installed and try to do a worker update or replace. This happens because:
 
 1. The VPN client pod gets moved to the new worker as it is starting.
 2. `calico-node` on the new worker starts up, but gets stuck because it makes an `apiserver` call and times out after 2 seconds.

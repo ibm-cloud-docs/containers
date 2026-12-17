@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, VPC Block CSI Driver
@@ -35,8 +35,6 @@ ibmcloud ks cluster addon versions
 {: pre}
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-vpc-block-csi-driver-supported-versions}
 
@@ -45,10 +43,6 @@ ibmcloud ks cluster addon versions
 | `5.2` | `>=1.25.0 <1.38.0` |
 | `5.1` | `>=1.22.0 <1.38.0` |
 {: caption="Supported VPC Block CSI Driver add-on versions" caption-side="bottom"}
-
-
-
-
 
 
 

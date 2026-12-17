@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, kubernetes, affinity, taint, edge node, edge
@@ -26,7 +26,7 @@ Add the `dedicated=edge` label to worker nodes in your cluster. The labels ensur
 - Ensure that you have the following IBM Cloud IAM roles:
     - Any platform access role for the cluster
     - **Writer** or **Manager** service access role for all namespaces
-- Access to your Red Hat OpenShift cluster from the CLI.
+- Access to your cluster from the CLI.
 
 ## Isolating workloads to edge nodes
 {: #edge-vpc-workloads-steps}
@@ -66,7 +66,5 @@ Add the `dedicated=edge` label to worker nodes in your cluster. The labels ensur
 
 ## Next steps
 {: #edge-workloads-vpc-next}
-
-
 
 [Isolate Ingress resources to edge worker nodes](/docs/containers?topic=containers-edge#edge).

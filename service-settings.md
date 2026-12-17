@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}
@@ -23,8 +23,6 @@ subcollection: containers
 
 Review the default settings for Kubernetes components, such as the `kube-apiserver`, `kubelet`, `kube-scheduler`, or `kube-proxy` that {{site.data.keyword.containerlong}} sets when you create your cluster. 
 {: shortdesc}
-
-
 
 ## `kube-apiserver`
 {: #kube-apiserver}
@@ -274,19 +272,11 @@ Feature gates
 :   See [Feature gates](#feature-gates)
 
 
-
-
 ## Feature gates
 {: #feature-gates}
 
-
-
 Review the feature gates that are applied to all master and worker node components by default in {{site.data.keyword.containerlong_notm}} clusters. These feature gates differ from the ones that are set up in community distributions. In Kubernetes, most new beta features are disabled by default. Alpha features, which are subject to change, are disabled in all versions.
 {: shortdesc}
-
-
-
-
 
 
 You can use the **`kubectl get --raw /metrics | grep kubernetes_feature_enabled`** command to determine if a feature gate is enabled or disabled.

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-12-17"
 
 
 keywords: containers
@@ -141,7 +141,7 @@ If you manually installed admission controllers and you don't want to use them a
 
 You can restriction network connectivity to your cluster master in several ways
 
-- **Enable only the private cloud service endpoint**: The public service endpoint is only required for classic OpenShift clusters. It can be disabled for all VPC clusters. It can also be disabled for classic Kubernetes clusters as long as your account has [VRF and Service Endpoint enabled](/docs/containers?topic=containers-plan_basics#workeruser-master-pub-priv).  This protects your cluster master from attacks on the public network.
+- **Enable only the private cloud service endpoint**: The public service endpoint can be disabled for all VPC clusters. It can also be disabled for classic clusters as long as your account has [VRF and Service Endpoint enabled](/docs/containers?topic=containers-plan_basics#workeruser-master-pub-priv).  This protects your cluster master from attacks on the public network.
 - **Enable context based restrictions**: You can secure network access to your cluster's private and public service endpoints using context based restrictions (CBR). Only authorized requests to your cluster master that originate from subnets in the CBR rules are permitted. For more information, see [Using context based restrictions](/docs/containers?topic=containers-cbr).
 
 
@@ -324,8 +324,6 @@ VPC clusters: VPC security groups are applied to the network interface of a sing
 Because the worker nodes of your VPC cluster exist in a service account and are not listed in the VPC infrastructure dashboard, you can't create a security group and apply it to your worker node instances. You can only modify existing security groups that are created for you.
 {: note}
 
-
-
 ### How can I secure the source IP within the cluster?
 {: #secure-source-ip-cluster}
 
@@ -380,7 +378,7 @@ What information is logged?
     - **Containers**: Logs that are written to `STDOUT` or `STDERR`.
     - **Apps**: Logs that are written to a specific path inside your app.
     - **Workers**: Logs from the Ubuntu operating system that are sent to `/var/log/syslog` and `/var/log/auth.log`.
-    - **Kubernetes API server**: Every cluster-related action that is sent to the Kubernetes API server is logged for auditing reasons, including the time, the user, and the affected resource. For more information, see [Kubernetes audit logs](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/){: external}. You can access these logs by using {{site.data.keyword.logs_full_notm}}. 
+    - **Kubernetes API server**: Every cluster-related action that is sent to the Kubernetes API server is logged for auditing reasons, including the time, the user, and the affected resource. For more information, see [Kubernetes audit logs](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/){: external}. You can access these logs by using {{site.data.keyword.logs_full_notm}}.
     - **Ingress**: Logs for an Ingress application load balancer (ALB) that manages inbound network traffic.
     - **Kubernetes system components**: Logs from the `kubelet`, the `kube-proxy`, and other components that run in the `kube-system` namespace.
 
@@ -408,8 +406,6 @@ What are my options to enable trust in my cluster?
 4. **{{site.data.keyword.compliance_long}}**: When you enable {{site.data.keyword.compliance_long}}, you can view reports about suspicious incoming and outgoing network traffic. For more information, see the {{site.data.keyword.compliance_long}} documentation.
 
 5. **{{site.data.keyword.secrets-manager_full}}**: You can store your Ingress and Kubernetes secrets in {{site.data.keyword.secrets-manager_full}}. When you integrate {{site.data.keyword.secrets-manager_short}} into your cluster, you set a default {{site.data.keyword.secrets-manager_short}} instance where all Ingress subdomain secrets are uploaded. For more information, see [Setting up {{site.data.keyword.secrets-manager_short}} in your Kubernetes Service cluster](/docs/containers?topic=containers-secrets-mgr).
-
-
 
 
 ## Image and registry
@@ -444,7 +440,7 @@ To protect your apps, consider to address the following areas:
 
 
 What options do I have to scan running containers for vulnerabilities?
-:   You can install third-party solutions in your cluster, such as [Twistlock](https://www.paloaltonetworks.com/prisma/cloud){: external} or [StackRox](https://www.redhat.com/en/technologies/cloud-computing/openshift/advanced-cluster-security-kubernetes){: external} to scan running containers and block malicious activities when they are detected.
+:   You can install third-party solutions in your cluster, such as [Twistlock](https://www.paloaltonetworks.com/prisma/cloud){: external} to scan running containers and block malicious activities when they are detected.
 
 
 
@@ -500,7 +496,7 @@ If you want to block privileged containers from running in your cluster, conside
 {: important}
 
 Apply OS security settings to pods
-:   You can add the [`securityContext` section](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/){: external} to your pods to control the user ID and group ID that can run inside the container, or the user ID and group ID that owns the volume mount path. Setting a specific user ID helps facilitate a least privilege model. If the security context does not specify a user, Kubernetes automatically uses the user that is specified in the container image. 
+:   You can add the [`securityContext` section](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/){: external} to your pods to control the user ID and group ID that can run inside the container, or the user ID and group ID that owns the volume mount path. Setting a specific user ID helps facilitate a least privilege model. If the security context does not specify a user, Kubernetes automatically uses the user that is specified in the container image.
 :   If you want to use `securityContext` to set the `runAsUser` user ID or `fsGroup` group ID, consider using block storage when you [create persistent storage](/docs/containers?topic=containers-block_storage#add_block). NFS storage does not support `fsGroup`, and `runAsUser`must be set at the container level, not the pod level.
     {: tip}
 

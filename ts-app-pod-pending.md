@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 keywords: kubernetes, containers
 
@@ -46,7 +46,6 @@ kubectl get nodes
 {: pre}
 
 If this cluster is an existing one, check your cluster capacity.
-
 
 1. Set the proxy with the default port number.
 

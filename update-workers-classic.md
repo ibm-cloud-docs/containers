@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, update classic worker nodes, worker update, configmap, rolling update
@@ -56,7 +56,6 @@ During a worker node update, the worker node machine is reimaged and all data th
 Also consider the following storage cases before you update.
 
 * If you have Portworx installed in your cluster, review the [Portworx limitations](/docs/containers?topic=containers-storage_portworx_plan#portworx_limitations) before you update worker nodes. After the update, if you added raw block storage to the updated worker nodes, restart the Portworx pods on those nodes so that your storage volumes are detected.
-
 
 1. Complete the steps in [Preparing to update your cluster](/docs/containers?topic=containers-update-prepare).
 2. [Update the master](/docs/containers?topic=containers-update-master). The worker node version can't be higher than the API server version that runs in the master.

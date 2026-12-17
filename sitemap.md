@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: containers
@@ -96,8 +96,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [What compute host infrastructure does {{site.data.keyword.containerlong_notm}} offer?](/docs/containers?topic=containers-overview#what-compute-infra-is-offered)
 
 * [What are the benefits of using the service?](/docs/containers?topic=containers-overview#benefits)
-
-* [Comparison between {{site.data.keyword.redhat_openshift_notm}} and Kubernetes clusters](/docs/containers?topic=containers-overview#openshift_kubernetes)
 
 * [Related resources](/docs/containers?topic=containers-overview#kubernetes-resources)
 
@@ -354,7 +352,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Step 1: Understanding your app and architecture](/docs/containers?topic=containers-document-environment#understand-arch)
 
-    * [Example 1: A basic app running in a single OpenShift cluster](/docs/containers?topic=containers-document-environment#example-arch-1)
+    * [Example 1: A basic app running in a single cluster](/docs/containers?topic=containers-document-environment#example-arch-1)
 
     * [Example 2: A multi-cluster architecture with a global load balancer and Cloudant service](/docs/containers?topic=containers-document-environment#example-arch-2)
 
@@ -786,7 +784,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [25 August 2026](/docs/containers?topic=containers-containers-relnotes#containers-aug2526)
 
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [24 August 2026](/docs/containers?topic=containers-containers-relnotes#containers-aug2426)
 
@@ -820,7 +818,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
     * [10 August 2026](/docs/containers?topic=containers-containers-relnotes#containers-aug1026)
 
@@ -848,7 +846,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * {{site.data.keyword.containerlong_notm}} master fix packs.
 
-        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}} and OpenShift Virtualization Service.
+        * Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}.
 
         * IBM Object CSI Driver cluster add-on patch updates.
 
@@ -3213,8 +3211,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Minimum access requirements for individual components](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-component)
 
-    * [Advanced Cluster Management (ACM)](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-acm)
-
     * [Classic block storage](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-classic-block)
 
     * [Classic file storage](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-classic-file)
@@ -3222,8 +3218,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [Cluster autoscaler](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-autoscaler)
 
     * [Object Storage](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-cos)
-
-    * [ODF billing agent](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-odf-billing)
 
     * [VPC block storage](/docs/containers?topic=containers-configure-trusted-profile#tp-minreqs-vpc-block)
 
@@ -3604,10 +3598,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Isolate app services within a namespace](/docs/containers?topic=containers-vpc-kube-policies#services_one_ns)
 
 * [Isolate app services between namespaces](/docs/containers?topic=containers-vpc-kube-policies#services_across_ns)
-
-[Selecting a container network interface](/docs/containers?topic=containers-cni#cni)
-
-* [Comparing Calico and OVN](/docs/containers?topic=containers-cni#cni-compare)
 
 [Opening required ports and IP addresses in allowlists](/docs/containers?topic=containers-vpc-firewall#vpc-firewall)
 
@@ -5306,28 +5296,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [{{site.data.keyword.block_storage_is_short}} configmap reference](/docs/containers?topic=containers-storage-block-vpc-configmap#storage-block-vpc-configmap-reference)
 
-[Setting up {{site.data.keyword.block_storage_is_short}} for unmanaged clusters](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-storage-driver-unmanaged)
-
-* [Prerequisites](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-um-prereq)
-
-    * [Labeling your worker nodes](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-label-um)
-
-    * [Retrieving IAM and VPC details](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-driver-get-details)
-
-* [Creating the image pull secret in your cluster](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-create-storage-secret)
-
-* [Creating the {{site.data.keyword.block_storage_is_short}} driver deployment](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-um-deploy-cm)
-
-* [Deploying a stateful set that uses {{site.data.keyword.block_storage_is_short}}](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-stateful-set-deploy)
-
-* [Removing the {{site.data.keyword.block_storage_is_short}} driver](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#removing-the-block-storage-for-vpc-driver)
-
-* [Config map reference](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-um-cm-ref)
-
-    * [RHEL or CentOS ConfigMap](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-rhel-cm)
-
-    * [Ubuntu ConfigMap](/docs/containers?topic=containers-vpc-block-storage-driver-unmanaged#vpc-block-ubuntu-cm)
-
 [Removing {{site.data.keyword.block_storage_is_short}} from your cluster](/docs/containers?topic=containers-storage-block-vpc-remove#storage-block-vpc-remove)
 
 * [Cleaning up {{site.data.keyword.block_storage_is_short}}](/docs/containers?topic=containers-storage-block-vpc-remove#cleaning-up-block-vpc)
@@ -5482,8 +5450,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Turning off snapshots](/docs/containers?topic=containers-vpc-volume-snapshot-file#vpc-turn-off-snapshots)
 
 [Storage class reference](/docs/containers?topic=containers-storage-file-vpc-sc-ref#storage-file-vpc-sc-ref)
-
-* [Storage classes for OpenShift Virtualization](/docs/containers?topic=containers-storage-file-vpc-sc-ref#storage-file-vpc-sc-ocpvirt)
 
 
 ### Object Storage
@@ -6699,8 +6665,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Cluster commands](/docs/containers?topic=containers-kubernetes-service-cli#cluster-cli)
 
-    * [`ibmcloud ks cluster addon disable acm`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-acm-cli)
-
     * [`ibmcloud ks cluster addon disable alb-oauth-proxy`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-alb-oauth-proxy-cli)
 
     * [`ibmcloud ks cluster addon disable cluster-autoscaler`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-cluster-autoscaler-cli)
@@ -6711,11 +6675,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon disable help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-help-cli)
 
-    * [`ibmcloud ks cluster addon disable hpcs-router`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-hpcs-router-cli)
-
     * [`ibmcloud ks cluster addon disable ibm-storage-operator`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-ibm-storage-operator-cli)
-
-    * [`ibmcloud ks cluster addon disable image-key-synchronizer`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-image-key-synchronizer-cli)
 
     * [`ibmcloud ks cluster addon disable istio`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-istio-cli)
 
@@ -6727,13 +6687,9 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon disable kube-terminal`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-kube-terminal-cli)
 
-    * [`ibmcloud ks cluster addon disable openshift-data-foundation`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-openshift-data-foundation-cli)
-
     * [`ibmcloud ks cluster addon disable static-route`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-static-route-cli)
 
     * [`ibmcloud ks cluster addon disable vpc-block-csi-driver`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-vpc-block-csi-driver-cli)
-
-    * [`ibmcloud ks cluster addon enable acm`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-acm-cli)
 
     * [`ibmcloud ks cluster addon enable alb-oauth-proxy`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-alb-oauth-proxy-cli)
 
@@ -6745,19 +6701,13 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon enable help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-help-cli)
 
-    * [`ibmcloud ks cluster addon enable hpcs-router`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-hpcs-router-cli)
-
     * [`ibmcloud ks cluster addon enable ibm-storage-operator`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-ibm-storage-operator-cli)
-
-    * [`ibmcloud ks cluster addon enable image-key-synchronizer`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-image-key-synchronizer-cli)
 
     * [`ibmcloud ks cluster addon enable istio`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-istio-cli)
 
     * [`ibmcloud ks cluster addon enable istio-extras`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-istio-extras-cli)
 
     * [`ibmcloud ks cluster addon enable istio-sample-bookinfo`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-istio-sample-bookinfo-cli)
-
-    * [`ibmcloud ks cluster addon enable openshift-data-foundation`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-openshift-data-foundation-cli)
 
     * [`ibmcloud ks cluster addon enable static-route`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-static-route-cli)
 
@@ -6771,8 +6721,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon options`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-options-cli)
 
-    * [`ibmcloud ks cluster addon update acm`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-acm-cli)
-
     * [`ibmcloud ks cluster addon update alb-oauth-proxy`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-alb-oauth-proxy-cli)
 
     * [`ibmcloud ks cluster addon update cluster-autoscaler`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-cluster-autoscaler-cli)
@@ -6783,11 +6731,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon update help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-help-cli)
 
-    * [`ibmcloud ks cluster addon update hpcs-router`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-hpcs-router-cli)
-
     * [`ibmcloud ks cluster addon update ibm-storage-operator`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-ibm-storage-operator-cli)
-
-    * [`ibmcloud ks cluster addon update image-key-synchronizer`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-image-key-synchronizer-cli)
 
     * [`ibmcloud ks cluster addon update istio`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-istio-cli)
 
@@ -6798,8 +6742,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [`ibmcloud ks cluster addon update knative`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-knative-cli)
 
     * [`ibmcloud ks cluster addon update kube-terminal`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-kube-terminal-cli)
-
-    * [`ibmcloud ks cluster addon update openshift-data-foundation`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-openshift-data-foundation-cli)
 
     * [`ibmcloud ks cluster addon update static-route`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-static-route-cli)
 
@@ -6848,12 +6790,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [`ibmcloud ks cluster master audit-webhook set`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-audit-webhook-set-cli)
 
     * [`ibmcloud ks cluster master audit-webhook unset`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-audit-webhook-unset-cli)
-
-    * [`ibmcloud ks cluster master console-oauth-access get`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-console-oauth-access-get-cli)
-
-    * [`ibmcloud ks cluster master console-oauth-access help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-console-oauth-access-help-cli)
-
-    * [`ibmcloud ks cluster master console-oauth-access set`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-console-oauth-access-set-cli)
 
     * [`ibmcloud ks cluster master help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-help-cli)
 
@@ -9438,16 +9374,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Can I use other IBM Cloud services with my cluster?](/docs/containers?topic=containers-faqs#faq_integrations)
 
-* [How do I install a Cloud Pak in my cluster?](/docs/containers?topic=containers-faqs#cloud_pak_manage)
-
-* [Can I use the {{site.data.keyword.redhat_openshift_notm}} entitlement that comes with my Cloud Pak for my cluster?](/docs/containers?topic=containers-faqs#cloud_pak_byo_entitlement)
-
-* [Can I install multiple Cloud Paks in the same {{site.data.keyword.openshiftlong_notm}} cluster?](/docs/containers?topic=containers-faqs#cloud_pak_multiple)
-
-* [What is included in a Cloud Pak?](/docs/containers?topic=containers-faqs#cloud_pak_included)
-
-* [What else do I need to know to use Cloud Paks?](/docs/containers?topic=containers-faqs#cloud_paks_other)
-
 * [Does IBM support third-party and open source tools that I use with my cluster?](/docs/containers?topic=containers-faqs#faq_thirdparty_oss)
 
 * [What am I charged for? Can I estimate and control costs in my cluster?](/docs/containers?topic=containers-faqs#charges)
@@ -9553,8 +9479,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Reviewing master health, status, and states](/docs/containers?topic=containers-debug_master#review-master-health)
 
 * [Understanding the impact of a master outage](/docs/containers?topic=containers-debug_master#review-master-outage)
-
-[Why do I see a `Cannot complete cluster master upgrade` message?](/docs/containers?topic=containers-ts-cluster-master-upgrade#ts-cluster-master-upgrade)
 
 [Resolving cluster master upgrade issues: Migration in progress error](/docs/containers?topic=containers-ts-resource-migration#ts-resource-migration)
 
@@ -10167,8 +10091,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Portworx](/docs/containers?topic=containers-debug_storage#ts-portworx-helm)
 
-* [OpenShift Data Foundation](/docs/containers?topic=containers-debug_storage#ts-ocs-debug)
-
 [Debugging {{site.data.keyword.filestorage_full_notm}} failures](/docs/containers?topic=containers-debug_storage_file#debug_storage_file)
 
 * [Checking whether the pod that mounts your storage instance is successfully deployed](/docs/containers?topic=containers-debug_storage_file#debug_storage_file_deploy)
@@ -10226,8 +10148,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [OS-specific considerations](/docs/containers?topic=containers-ts-storage-vpc-file-eit-unresponsive#ts-storage-vpc-file-eit-unresponsive-os)
 
     * [Ubuntu and RHEL](/docs/containers?topic=containers-ts-storage-vpc-file-eit-unresponsive#ts-storage-vpc-file-eit-unresponsive-ubuntu-rhel)
-
-    * [RHCOS / CoreOS](/docs/containers?topic=containers-ts-storage-vpc-file-eit-unresponsive#ts-storage-vpc-file-eit-unresponsive-rhcos)
 
 * [New nodes added to an EIT-enabled worker pool](/docs/containers?topic=containers-ts-storage-vpc-file-eit-unresponsive#ts-storage-vpc-file-eit-unresponsive-new-nodes)
 

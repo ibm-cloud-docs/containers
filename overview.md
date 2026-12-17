@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-06"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, infrastructure, rbac, policy, providers, benefits
@@ -85,27 +85,23 @@ Registry
 :   An image registry is a place to store, retrieve, and share container images. Registries can either be publicly available to anyone or privately available to a limited group of users. When it comes to enterprise applications, use a private registry like {{site.data.keyword.cloud_notm}} to protect your images from being used by unauthorized users.
 
 
-
-
 ## What compute host infrastructure does {{site.data.keyword.containerlong_notm}} offer?
 {: #what-compute-infra-is-offered}
 
 
 With {{site.data.keyword.containerlong}}, you can create a cluster by using infrastructure from the following providers. All the worker nodes in a cluster must be from the same provider.
 
-
-
 | Component | Description |
 | --- | --- |
 | Overview | Create clusters on virtual servers in your own Virtual Private Cloud (VPC). |
-| Supported container platforms | [{{site.data.keyword.redhat_openshift_notm}}]{: tag-red} or [Kubernetes]{: tag-blue} |
+| Supported container platforms | [Kubernetes]{: tag-blue} |
 | Compute and worker node resources | Worker nodes are created as virtual machines by using either shared infrastructure or dedicated hosts. Unlike classic clusters, VPC cluster worker nodes on shared hardware don't appear in your infrastructure portal or a separate infrastructure bill. Instead, you manage all maintenance and billing activity for the worker nodes through {{site.data.keyword.containerlong_notm}}. Your worker node instances are connected to certain VPC instances that do reside in your infrastructure account, such as the VPC subnet or storage volumes. For dedicated hosts, the dedicated host price covers the vCPU, memory, and any [instance storage](/docs/vpc?topic=vpc-instance-storage) to be used by any workers placed on the host. Note that all Intel® x86-64 servers have Hyper-Threading enabled by default. For more information, see [Intel Hyper-Threading Technology](/docs/vpc?topic=vpc-profiles#vpc-intel-hyper-threading-technology). |
 | Security | Clusters on shared hardware run in an isolated environment in the public cloud. Clusters on dedicated hosts do not run in a shared environment, instead only your clusters are present on your hosts. Network access control lists protect the subnets that provide the floating IPs for your worker nodes. |
 | High availability | The master includes three replicas for high availability. Further, if you create your cluster in a multizone metro, the master replicas are spread across zones and you can also spread your worker pools across zones. |
 | Reservations | Reservations aren't available for VPC. |
 | Cluster administration | For VPC clusters, update or recovery actions depend on the worker type. For VPC bare metal workers, you can use the [`worker reload` CLI](/docs/containers?topic=containers-kubernetes-service-cli#worker-reload-cli). For VPC virtual server instance workers, use the [`worker replace --update` CLI](/docs/containers?topic=containers-kubernetes-service-cli#worker-replace-cli) or [API operation](/docs/apis/kubernetes/containers-v1-v2) to replace worker nodes that are outdated or in a troubled state. |
 | Cluster networking | Unlike classic infrastructure, the worker nodes of your VPC cluster are attached to VPC subnets and assigned private IP addresses. The worker nodes are not connected to the public network, which instead is accessed through a public gateway, floating IP, or VPN gateway. For more information, see [Overview of VPC networking in {{site.data.keyword.containerlong_notm}}](/docs/containers?topic=containers-vpc-subnets#vpc_basics).|
-| Apps and container platform | You can choose to create community Kubernetes or {{site.data.keyword.redhat_openshift_notm}} clusters to manage your containerized apps. Your app build processes don't differ because of the infrastructure provider, but how you expose the app does. |
+| Apps and container platform | You can create community Kubernetes clusters to manage your containerized apps. Your app build processes don't differ because of the infrastructure provider, but how you expose the app does. |
 | App networking | All pods that are deployed to a worker node are assigned a private IP address in the 172.30.0.0/16 range and are routed between worker nodes on the worker node private IP address of the private VPC subnet. To expose the app on the public network, you can create a Kubernetes `LoadBalancer` service, which provisions a VPC load balancer and public hostname address for your worker nodes. For more information, see [Exposing apps with VPC load balancers](/docs/containers?topic=containers-vpclb-about). |
 | Storage | You can choose from non-persistent and persistent storage solutions such as file, block, object, and software-defined storage. For more information, see [Planning highly available persistent storage](/docs/containers?topic=containers-storage-plan). |
 | User access | You can use [{{site.data.keyword.cloud_notm}} IAM access policies](/docs/vpc?topic=vpc-iam-getting-started) to authorize users to create infrastructure, manage your cluster, and access cluster resources. The cluster can be in a different resource group than the VPC. |
@@ -124,43 +120,15 @@ With {{site.data.keyword.containerlong}}, you can create a cluster by using infr
 
 | Component | Description | 
 | --- | --- |
-| Overview | Create clusters on your own hardware, {{site.data.keyword.cloud_notm}} Classic or VPC, or on virtual servers in another cloud provider like AWS or Azure. |
-| Supported container platforms | [{{site.data.keyword.redhat_openshift_notm}}]{: tag-red} |
-| Compute and worker node resources | Worker nodes can be virtual machines using either shared infrastructure or dedicated hosts, or even bare metal servers. You manage maintenance and billing activity for the worker nodes through your host infrastructure provider whether that is {{site.data.keyword.cloud_notm}}, your own on-premises hardware, or another cloud provider. You also manage billing through {{site.data.keyword.cloud_notm}}. For more information about pricing, see [What am I charged for when I use {{site.data.keyword.satellitelong_notm}}?](/docs/satellite?topic=satellite-faqs#pricing). |
-| Security | See [Security and compliance](/docs/satellite?topic=satellite-compliance). |
-| High availability | See [About high availability and recover](/docs/satellite?topic=satellite-sat-ha-dr). |
-| Reservations | Reservations aren't available for {{site.data.keyword.satelliteshort}}. |
-| Cluster administration | See [Updating hosts that are assigned as worker nodes](/docs/satellite?topic=satellite-host-update-workers). | 
-| Cluster networking | If you attach {{site.data.keyword.cloud_notm}} Classic or VPC hosts to your location, refer to those descriptions. |
-| Apps and container platform | You can create [{{site.data.keyword.redhat_openshift_notm}} clusters](/docs/containers?topic=containers-faqs#container_platforms) to manage your containerized apps. Your app build processes don't differ because of the infrastructure provider, but how you expose the app does. For more information, see [Choosing an app exposure service](/docs/containers?topic=containers-cs_network_planning). |
-| App networking | All pods that are deployed to a worker node are assigned a private IP address in the 172.30.0.0/16 range by default. You can avoid subnet conflicts with the network that you use to connect to your location by specifying a custom subnet CIDR that provides the private IP addresses for your pods. To expose an app, see [Exposing apps in {{site.data.keyword.satelliteshort}} clusters](/docs/openshift?topic=openshift-sat-expose-apps). |
-| Storage | Bring your own storage drivers or deploy one of the supported storage templates. For more information, see [Understanding {{site.data.keyword.satelliteshort}} storage](/docs/satellite?topic=satellite-storage-template-ov). | 
-| User access | You can use {{site.data.keyword.cloud_notm}} IAM access policies to authorize users to create {{site.data.keyword.cloud_notm}} infrastructure, manage your cluster, and access cluster resources. For more information, see [Managing access overview](/docs/satellite?topic=satellite-iam). You can also further control access to your host infrastructure in policies provided by your infrastructure provider.|
-| Integrations | For cluster integrations, see [Supported {{site.data.keyword.cloud_notm}} and third-party integrations](/docs/containers?topic=containers-ibm-3rd-party-integrations). For supported {{site.data.keyword.satelliteshort}} service integrations, see [Supported {{site.data.keyword.satelliteshort}} {{site.data.keyword.cloud_notm}} services](/docs/satellite?topic=satellite-managed-services).
-| Locations and versions | Clusters are managed from one of the [supported {{site.data.keyword.cloud_notm}} locations](/docs/satellite?topic=satellite-sat-regions). However, you can deploy worker nodes to your own location, an {{site.data.keyword.cloud_notm}} data center, or another cloud provider. For more information see [Understanding locations and hosts](/docs/satellite?topic=satellite-location-host). |
-| Service interface | {{site.data.keyword.satelliteshort}} are supported by the global [API](/docs/apis/kubernetes/containers-v1-v2) [{{site.data.keyword.containerlong_notm}}, the {{site.data.keyword.containerlong_notm}} [CLI](/docs/containers?topic=containers-cli-install) and the {{site.data.keyword.satelliteshort}} [CLI](/docs/satellite?topic=satellite-cli-install). You can also manage your clusters from the [console](https://cloud.ibm.com/satellite/clusters). |
-| Service compliance | For clusters, see [What standards does the service comply to?](/docs/containers?topic=containers-faqs#standards). For {{site.data.keyword.satelliteshort}}, see [Security and compliance](/docs/satellite?topic=satellite-compliance). |
-| Service limitations | See [Limitations, default settings, and usage requirements](/docs/satellite?topic=satellite-requirements). |
-{: class="simple-tab-table"}
-{: caption="Infrastructure overview" caption-side="bottom"}
-{: #infra-2}
-{: tab-title="{{site.data.keyword.satelliteshort}}"}
-{: tab-group="infra-table"}
-
-
-
-
-| Component | Description | 
-| --- | --- |
 | Overview | Create clusters in a classic compute, networking, and storage environment in IBM Cloud infrastructure. |
-| Supported container platforms | [{{site.data.keyword.redhat_openshift_notm}}]{: tag-red} or [Kubernetes]{: tag-blue} |
+| Supported container platforms | [Kubernetes]{: tag-blue} |
 | Compute and worker node resources | Virtual, bare metal, and software-defined storage machines are available for your worker nodes. Your worker node instances reside in your IBM Cloud infrastructure account, but you can manage them through {{site.data.keyword.containerlong_notm}}. You own the worker node instances.|
 | Security | Built-in security features that help you protect your cluster infrastructure, isolate resources, and ensure security compliance. For more information, see the [classic Network Infrastructure documentation](/docs/infrastructure-hub?topic=infrastructure-hub-compare-infrastructure). |
 | High availability | For both classic and VPC clusters, the master includes three replicas for high availability. Further, if you create your cluster in a multizone metro, the master replicas are spread across zones and you can also spread your worker pools across zones. For more information, see [High availability for {{site.data.keyword.containerlong_notm}}](/docs/containers?topic=containers-strategy). |
 | Reservations | Reservations are no longer supported, and you can't create new ones. Existing reservations continue to work until their contracts expire. For more information, see [Reservations for classic worker node costs](/docs/containers?topic=containers-reservations). |
 | Cluster administration | Classic clusters support the entire set of `v1` API operations, such as resizing worker pools, reloading worker nodes, and updating masters and worker nodes across major, minor, and patch versions. When you delete a cluster, you can choose to remove any attached subnet or storage instances. | 
 | Cluster networking | Your worker nodes are provisioned on private VLANs that provide private IP addresses to communicate on the private IBM Cloud infrastructure network. For communication on the public network, you can also provision the worker nodes on a public VLAN. Communication to the cluster master can be on the public or private cloud service endpoint. For more information, see [Understanding VPC cluster network basics](/docs/containers?topic=containers-plan_vpc_basics) or [Understanding Classic cluster network basics](/docs/containers?topic=containers-plan_basics). |
-| Apps and container platform | You can choose to create [community Kubernetes or {{site.data.keyword.redhat_openshift_notm}} clusters](/docs/containers?topic=containers-faqs#container_platforms) to manage your containerized apps. Your app build processes don't differ because of the infrastructure provider, but how you expose the app does. For more information, see [Choosing an app exposure service](/docs/containers?topic=containers-cs_network_planning). |
+| Apps and container platform | You can create [community Kubernetes clusters](/docs/containers?topic=containers-faqs#container_platforms) to manage your containerized apps. Your app build processes don't differ because of the infrastructure provider, but how you expose the app does. For more information, see [Choosing an app exposure service](/docs/containers?topic=containers-cs_network_planning). |
 | App networking | All pods that are deployed to a worker node are assigned a private IP address in the 172.30.0.0/16 range and are routed between worker nodes on the worker node private IP address of the private VLAN. To expose the app on the public network, your cluster must have worker nodes on the public VLAN. Then, you can create a NodePort, LoadBalancer (NLB), or Ingress (ALB) service. For more information, see [Planning in-cluster and external networking for apps](/docs/containers?topic=containers-cs_network_planning).
 | Storage | You can choose from non-persistent and persistent storage solutions such as file, block, object, and software-defined storage. For more information, see [Planning highly available persistent storage](/docs/containers?topic=containers-storage-plan). |
 | User access | To create classic infrastructure clusters, you must set up [infrastructure credentials](/docs/containers?topic=containers-access-creds) for each region and resource group. To let users manage the cluster, use [{{site.data.keyword.cloud_notm}} IAM platform access roles](/docs/containers?topic=containers-iam-platform-access-roles). To grant users access to cluster resources, use [{{site.data.keyword.cloud_notm}} IAM service access roles](/docs/containers?topic=containers-iam-platform-access-roles), which correspond with Kubernetes RBAC roles. |
@@ -180,14 +148,6 @@ With {{site.data.keyword.containerlong}}, you can create a cluster by using infr
 ## What are the benefits of using the service?
 {: #benefits}
 
-
-
-
-Choice of container platform provider
-:   - Deploy clusters with **{{site.data.keyword.redhat_openshift_notm}}** or community **Kubernetes** installed as the container platform orchestrator.
-    - Choose the developer experience that fits your company, or run workloads across both {{site.data.keyword.redhat_openshift_notm}} or community Kubernetes clusters.
-    - Built-in integrations from the {{site.data.keyword.cloud_notm}} console to the Kubernetes dashboard or {{site.data.keyword.redhat_openshift_notm}} web console.
-    - Single view and management experience of all your {{site.data.keyword.redhat_openshift_notm}} or community Kubernetes clusters from {{site.data.keyword.cloud_notm}}.
 
 Single-tenant Kubernetes clusters with compute, network, and storage infrastructure isolation
 :   - Create your own customized infrastructure that meets the requirements of your organization.
@@ -225,43 +185,10 @@ Secure exposure of apps to the public
 :   - Add extra capabilities to your app through the integration of {{site.data.keyword.cloud_notm}} services, such as {{site.data.keyword.watson}} APIs, Blockchain, data services, or Internet of Things.
 
 
-## Comparison between {{site.data.keyword.redhat_openshift_notm}} and Kubernetes clusters
-{: #openshift_kubernetes}
-
-Both {{site.data.keyword.openshiftlong_notm}} and {{site.data.keyword.containerlong_notm}} clusters are production-ready container platforms that are tailored for enterprise workloads. The following table compares and contrasts some common characteristics that can help you choose which container platform is best for your use case.
-{: shortdesc}
-
-|Characteristics|Kubernetes clusters|{{site.data.keyword.redhat_openshift_notm}} clusters|
-|---------------|-------------|-----------------|
-|Complete cluster management experience through the {{site.data.keyword.containerlong_notm}} automation tools (API, CLI, console)|Yes|Yes|
-|Worldwide availability in single and multizones|Yes|Yes|
-|Consistent container orchestration across hybrid cloud providers|Yes|Yes|
-|Access to {{site.data.keyword.cloud_notm}} services such as Artificial Intelligence (AI)|Yes|Yes|
-|Software-defined storage Portworx solution available for multizone data use cases|Yes|Yes|
-|Create a cluster in an IBM Virtual Private Cloud (VPC)|Yes|Yes|
-|Latest Kubernetes distribution|Yes| |
-|Scope {{site.data.keyword.cloud_notm}} IAM access policies to access groups for service access roles that sync to cluster RBAC |Yes| |
-|Classic infrastructure cluster on only the private network|Yes| |
-| GPU bare metal worker nodes | Yes | Yes |
-|Integrated IBM Cloud Paks and middleware| |Yes|
-|Built-in container image streams, builds, and tooling ([Learn why managing container images on OpenShift differs from Kubernetes](https://blog.cloudowski.com/articles/why-managing-container-images-on-openshift-is-better-than-on-kubernetes/){: external})| |Yes|
-|Integrated CI/CD with Jenkins| |Yes|
-|Stricter app security context set up by default| |Yes|
-|Simplified Kubernetes developer experience, with an app console that is suited for beginners| |Yes|
-|Supported operating system| [Kubernetes version information](/docs/containers?topic=containers-cs_versions) | [{{site.data.keyword.redhat_openshift_notm}} version information](/docs/openshift?topic=openshift-openshift_versions) |
-|Preferred external traffic networking| Ingress | Router |
-|Secured routes encrypted with {{site.data.keyword.hscrypto}} | | Yes |
-{: caption="Characteristics of Kubernetes and {{site.data.keyword.redhat_openshift_notm}} clusters" caption-side="bottom"}
-{: #iks-os-table}
-
-
-
-
 ## Related resources
 {: #kubernetes-resources}
 
 Review how you can learn about Kubernetes concepts and the terminology.
 {: shortdesc}
-
 
 * Learn how Kubernetes and {{site.data.keyword.containerlong_notm}} work together by completing this [course](https://cognitiveclass.ai/courses/kubernetes-course){: external}.

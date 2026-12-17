@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-17"
 
 keywords: kubernetes, error messages, error codes, troubleshooting reference
 
@@ -77,7 +77,7 @@ The following error codes appear in the output of the `ibmcloud ks cluster healt
 ## Ingress status errors (ERR and ESS codes)
 {: #ts-errors-ingress-codes}
 
-The following error codes appear in the output of the `ibmcloud ks ingress status-report get` command. Shared codes appear in both {{site.data.keyword.containerlong_notm}} and {{site.data.keyword.openshiftlong_notm}}.
+The following error codes appear in the output of the `ibmcloud ks ingress status-report get` command. Shared codes appear in all cluster types.
 
 | Error code | Error message | Troubleshooting topic |
 | --- | --- | --- |
@@ -232,8 +232,6 @@ The following error codes appear in the output of the `ibmcloud ks ingress statu
 | --- | --- |
 | `kp.Error: ... msg='Unauthorized: The user does not have access to the specified resource'` | [Why does encryption fail with an invalid KMS endpoint?](/docs/containers?topic=containers-px-kms-endpoint) |
 {: caption="Portworx Storage error messages" caption-side="bottom"}
-
-
 
 ## Related links
 {: #ts-errors-related}

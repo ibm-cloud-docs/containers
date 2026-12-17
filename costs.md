@@ -2,10 +2,10 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-17"
 
 
-keywords: containers, {{site.data.keyword.containerlong_notm}}, iro, openshift, red hat, red hat openshift
+keywords: containers, {{site.data.keyword.containerlong_notm}}, iro
 
 subcollection: containers
 
@@ -58,8 +58,6 @@ When do worker nodes begin to incur charges?**
 **VPC Generation 2 only**: Prices vary by region where the underlying worker node infrastructure resides, and you can get sustained usage discounts. For more information, see [What are the regional uplift charges and sustained usage discounts for VPC worker nodes?](#charges_vpc_gen2).
 {: note}
 
-
-
 ### Public bandwidth
 {: #bandwidth}
 
@@ -94,8 +92,6 @@ When you create a multizone cluster or add zones to a single zone cluster, you m
 The type of load balancer that is automatically created varies depending on the type of cluster.
 * **Classic clusters**: A MZLB is automatically created for each multizone cluster. You can view the hourly rate in the pricing summary when you create the cluster.
 * **VPC clusters**: A Load Balancer for VPC is automatically created in your VPC for your cluster. For cost information, see [Pricing for Load Balancer for VPC](https://cloud.ibm.com/infrastructure/provision/vs){: external}.
-
-
 
 ### Storage
 {: #persistent_storage}

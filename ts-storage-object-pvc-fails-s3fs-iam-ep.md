@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity
@@ -27,8 +27,6 @@ Troubleshoot persistent volume claims that fail with S3FS and IAM endpoint error
 {: shortdesc}
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf}
-
-
 
 
 When you create the PVC, the PVC remains in a pending state. After you run the `kubectl describe pvc <pvc_name>` command, you see one of the following error messages:

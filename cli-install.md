@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-11"
+lastupdated: "2026-12-17"
 
 
 keywords: containers,kubernetes, ic, ks, kubectl
@@ -59,8 +59,6 @@ ibmcloud plugin install ks
 {: step}
 
 You can use the `kubectl` CLI to deploy and manage resources in your {{site.data.keyword.containerlong_notm}} cluster.
-
-
 
 To install the `kubectl` CLI, see [Install tools](https://kubernetes.io/docs/tasks/tools/){: external}.
 

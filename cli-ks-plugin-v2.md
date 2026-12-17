@@ -2,9 +2,9 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
-keywords: containers, openshift, cli reference, kubernetes cli, {{site.data.keyword.containerlong_notm}}
+keywords: containers, cli reference, kubernetes cli, {{site.data.keyword.containerlong_notm}}
 
 subcollection: containers
 
@@ -17,7 +17,7 @@ content-type: cli-docs
 # {{site.data.keyword.containerlong_notm}} CLI plug-in reference
 {: #kubernetes-service-cli}
 
-Use these commands to create and manage clusters for {{site.data.keyword.containerlong_notm}}, {{site.data.keyword.openshiftlong_notm}}, and {{site.data.keyword.satellitelong_notm}}.
+Use these commands to create and manage clusters for {{site.data.keyword.containerlong_notm}} and {{site.data.keyword.satellitelong_notm}}.
 {: shortdesc}
 
 In the command line, you are notified when updates to the `ibmcloud` CLI and plug-ins are available. Be sure to keep your CLI up-to-date so that you can use all available commands and options.
@@ -215,40 +215,6 @@ ibmcloud ks api-key reset --region REGION
 View and modify cluster and cluster service settings.
 
 
-### `ibmcloud ks cluster addon disable acm`
-{: #cluster-addon-disable-acm-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Disable the Red Hat Advanced Cluster Management add-on.
-
-```sh
-ibmcloud ks cluster addon disable acm --cluster CLUSTER [-f] [-q]
-```
-
-
-#### Command options
-{: #cluster-addon-disable-acm-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-
-#### Examples
-{: #cluster-addon-disable-acm-examples}
-
-Disable the Red Hat Advanced Cluster Management add-on
-
-```sh
-ibmcloud ks cluster addon disable acm --cluster CLUSTER
-```
-{: pre}
-
-
 ### `ibmcloud ks cluster addon disable alb-oauth-proxy`
 {: #cluster-addon-disable-alb-oauth-proxy-cli}
 
@@ -412,40 +378,6 @@ ibmcloud ks cluster addon disable help
 {: pre}
 
 
-### `ibmcloud ks cluster addon disable hpcs-router`
-{: #cluster-addon-disable-hpcs-router-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Disable the HPCS Router Operator add-on for OpenShift.
-
-```sh
-ibmcloud ks cluster addon disable hpcs-router --cluster CLUSTER [-f] [-q]
-```
-
-
-#### Command options
-{: #cluster-addon-disable-hpcs-router-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-
-#### Examples
-{: #cluster-addon-disable-hpcs-router-examples}
-
-Disable the HPCS Router Operator add-on for OpenShift
-
-```sh
-ibmcloud ks cluster addon disable hpcs-router --cluster CLUSTER
-```
-{: pre}
-
-
 ### `ibmcloud ks cluster addon disable ibm-storage-operator`
 {: #cluster-addon-disable-ibm-storage-operator-cli}
 
@@ -479,40 +411,6 @@ Disable the IBM Cloud Storage Operator add-on
 
 ```sh
 ibmcloud ks cluster addon disable ibm-storage-operator --cluster CLUSTER
-```
-{: pre}
-
-
-### `ibmcloud ks cluster addon disable image-key-synchronizer`
-{: #cluster-addon-disable-image-key-synchronizer-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-The IBM Cloud Image Key Synchronizer add-on.
-
-```sh
-ibmcloud ks cluster addon disable image-key-synchronizer --cluster CLUSTER [-f] [-q]
-```
-
-
-#### Command options
-{: #cluster-addon-disable-image-key-synchronizer-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-
-#### Examples
-{: #cluster-addon-disable-image-key-synchronizer-examples}
-
-The IBM Cloud Image Key Synchronizer add-on
-
-```sh
-ibmcloud ks cluster addon disable image-key-synchronizer --cluster CLUSTER
 ```
 {: pre}
 
@@ -693,40 +591,6 @@ ibmcloud ks cluster addon disable kube-terminal --cluster CLUSTER
 {: pre}
 
 
-### `ibmcloud ks cluster addon disable openshift-data-foundation`
-{: #cluster-addon-disable-openshift-data-foundation-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-The Red Hat OpenShift Data Foundation on IBM Cloud add-on
-
-```sh
-ibmcloud ks cluster addon disable openshift-data-foundation --cluster CLUSTER [-f] [-q]
-```
-
-
-#### Command options
-{: #cluster-addon-disable-openshift-data-foundation-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-
-#### Examples
-{: #cluster-addon-disable-openshift-data-foundation-examples}
-
-The Red Hat OpenShift Data Foundation on IBM Cloud add-on
-
-```sh
-ibmcloud ks cluster addon disable openshift-data-foundation --cluster CLUSTER
-```
-{: pre}
-
-
 ### `ibmcloud ks cluster addon disable static-route`
 {: #cluster-addon-disable-static-route-cli}
 
@@ -791,49 +655,6 @@ Disable the VPC Block Storage CSI Driver add-on
 
 ```sh
 ibmcloud ks cluster addon disable vpc-block-csi-driver --cluster CLUSTER
-```
-{: pre}
-
-
-### `ibmcloud ks cluster addon enable acm`
-{: #cluster-addon-enable-acm-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Enable the Red Hat Advanced Cluster Management add-on.
-
-```sh
-ibmcloud ks cluster addon enable acm --cluster CLUSTER [-f] [--param PARAM] [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-enable-acm-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-`--param`
-:    Specify installation options for the add-on. If no parameters are specified, the default values are used. Review the available options with the `ibmcloud ks cluster addon options` command.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Enable all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-enable-acm-examples}
-
-Enable the Red Hat Advanced Cluster Management add-on
-
-```sh
-ibmcloud ks cluster addon enable acm --cluster CLUSTER
 ```
 {: pre}
 
@@ -1013,43 +834,6 @@ ibmcloud ks cluster addon enable help
 {: pre}
 
 
-### `ibmcloud ks cluster addon enable hpcs-router`
-{: #cluster-addon-enable-hpcs-router-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Enable the HPCS Router Operator add-on for OpenShift.
-
-```sh
-ibmcloud ks cluster addon enable hpcs-router --cluster CLUSTER [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-enable-hpcs-router-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Enable all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-enable-hpcs-router-examples}
-
-Enable the HPCS Router Operator add-on for OpenShift
-
-```sh
-ibmcloud ks cluster addon enable hpcs-router --cluster CLUSTER
-```
-{: pre}
-
-
 ### `ibmcloud ks cluster addon enable ibm-storage-operator`
 {: #cluster-addon-enable-ibm-storage-operator-cli}
 
@@ -1086,43 +870,6 @@ Enable the IBM Cloud Storage Operator add-on
 
 ```sh
 ibmcloud ks cluster addon enable ibm-storage-operator --cluster CLUSTER
-```
-{: pre}
-
-
-### `ibmcloud ks cluster addon enable image-key-synchronizer`
-{: #cluster-addon-enable-image-key-synchronizer-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-The IBM Cloud Image Key Synchronizer add-on.
-
-```sh
-ibmcloud ks cluster addon enable image-key-synchronizer --cluster CLUSTER [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-enable-image-key-synchronizer-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Enable all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-enable-image-key-synchronizer-examples}
-
-The IBM Cloud Image Key Synchronizer add-on
-
-```sh
-ibmcloud ks cluster addon enable image-key-synchronizer --cluster CLUSTER
 ```
 {: pre}
 
@@ -1240,49 +987,6 @@ Enable the Istio BookInfo sample application add-on on a cluster (deprecated)
 
 ```sh
 ibmcloud ks cluster addon enable istio-sample-bookinfo --cluster CLUSTER
-```
-{: pre}
-
-
-### `ibmcloud ks cluster addon enable openshift-data-foundation`
-{: #cluster-addon-enable-openshift-data-foundation-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-The Red Hat OpenShift Data Foundation on IBM Cloud add-on
-
-```sh
-ibmcloud ks cluster addon enable openshift-data-foundation --cluster CLUSTER [-f] [--param PARAM] [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-enable-openshift-data-foundation-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-`--param`
-:    Specify installation options for the add-on. If no parameters are specified, the default values are used. Review the available options with the `ibmcloud ks cluster addon options` command.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Enable all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-enable-openshift-data-foundation-examples}
-
-The Red Hat OpenShift Data Foundation on IBM Cloud add-on
-
-```sh
-ibmcloud ks cluster addon enable openshift-data-foundation --cluster CLUSTER
 ```
 {: pre}
 
@@ -1493,46 +1197,6 @@ ibmcloud ks cluster addon options --addon ADDON
 {: pre}
 
 
-### `ibmcloud ks cluster addon update acm`
-{: #cluster-addon-update-acm-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Update the Red Hat Advanced Cluster Management add-on.
-
-```sh
-ibmcloud ks cluster addon update acm --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-update-acm-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Update all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-update-acm-examples}
-
-Update the Red Hat Advanced Cluster Management add-on
-
-```sh
-ibmcloud ks cluster addon update acm --cluster CLUSTER
-```
-{: pre}
-
-
 ### `ibmcloud ks cluster addon update alb-oauth-proxy`
 {: #cluster-addon-update-alb-oauth-proxy-cli}
 
@@ -1720,46 +1384,6 @@ ibmcloud ks cluster addon update help
 {: pre}
 
 
-### `ibmcloud ks cluster addon update hpcs-router`
-{: #cluster-addon-update-hpcs-router-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Update the HPCS Router Operator add-on for OpenShift.
-
-```sh
-ibmcloud ks cluster addon update hpcs-router --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-update-hpcs-router-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Update all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-update-hpcs-router-examples}
-
-Update the HPCS Router Operator add-on for OpenShift
-
-```sh
-ibmcloud ks cluster addon update hpcs-router --cluster CLUSTER
-```
-{: pre}
-
-
 ### `ibmcloud ks cluster addon update ibm-storage-operator`
 {: #cluster-addon-update-ibm-storage-operator-cli}
 
@@ -1799,46 +1423,6 @@ Update the IBM Cloud Storage Operator add-on
 
 ```sh
 ibmcloud ks cluster addon update ibm-storage-operator --cluster CLUSTER
-```
-{: pre}
-
-
-### `ibmcloud ks cluster addon update image-key-synchronizer`
-{: #cluster-addon-update-image-key-synchronizer-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Update the Image Key Synchronizer add-on.
-
-```sh
-ibmcloud ks cluster addon update image-key-synchronizer --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-update-image-key-synchronizer-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Update all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-update-image-key-synchronizer-examples}
-
-Update the Image Key Synchronizer add-on
-
-```sh
-ibmcloud ks cluster addon update image-key-synchronizer --cluster CLUSTER
 ```
 {: pre}
 
@@ -2049,46 +1633,6 @@ ibmcloud ks cluster addon update kube-terminal --cluster CLUSTER
 {: pre}
 
 
-### `ibmcloud ks cluster addon update openshift-data-foundation`
-{: #cluster-addon-update-openshift-data-foundation-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Update the OpenShift Data Foundation add-on.
-
-```sh
-ibmcloud ks cluster addon update openshift-data-foundation --cluster CLUSTER [-f] [-q] [--version VERSION] [-y]
-```
-
-
-#### Command options
-{: #cluster-addon-update-openshift-data-foundation-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-`--version`
-:    Specify the version of the add-on to install. If no version is specified, the default version is installed.
-
-`-y`
-:    Update all add-on dependencies.
-
-
-#### Examples
-{: #cluster-addon-update-openshift-data-foundation-examples}
-
-Update the OpenShift Data Foundation add-on
-
-```sh
-ibmcloud ks cluster addon update openshift-data-foundation --cluster CLUSTER
-```
-{: pre}
-
-
 ### `ibmcloud ks cluster addon update static-route`
 {: #cluster-addon-update-static-route-cli}
 
@@ -2189,7 +1733,7 @@ ibmcloud ks cluster addon versions [--addon ADDON] [--offering OFFERING] [--outp
 :    Specify an add-on name to filter versions for.
 
 `--offering`
-:    Specify an offering to filter versions for. Accepted values: `kubernetes`, `openshift`, `openshift-vs`
+:    Specify an offering to filter versions for. Accepted value: `kubernetes`
 
 `--output`
 :    Prints the command output in the provided format. Accepted values: `json`
@@ -2389,7 +1933,7 @@ ibmcloud ks cluster config --cluster CLUSTER [--admin] [--endpoint ENDPOINT] [--
 :    Specify the cluster name or ID.
 
 `--endpoint`
-:    The server URL to use for the cluster context. If you do not include this flag, the default cluster service endpoint is used. For more info, see [https://ibm.biz/context-kube](https://ibm.biz/context-kube) for Kubernetes or [https://ibm.biz/context-ocp](https://ibm.biz/context-ocp) for OpenShift clusters. Accepted values: `private`, `link`, `vpe`
+:    The server URL to use for the cluster context. If you do not include this flag, the default cluster service endpoint is used. For more info, see [https://ibm.biz/context-kube](https://ibm.biz/context-kube). Accepted values: `private`, `link`, `vpe`
 
 `--network`
 :    Retrieve the Calico network config with the Admin config.
@@ -2420,7 +1964,7 @@ ibmcloud ks cluster config --cluster CLUSTER
 Create a cluster with worker nodes on classic infrastructure.
 
 ```sh
-ibmcloud ks cluster create classic --flavor FLAVOR --name NAME --zone ZONE [--disable-disk-encrypt] [--entitlement ENTITLEMENT] [--hardware HARDWARE] [--location LOCATION] [--no-subnet] [--operating-system SYSTEM] [--pod-subnet SUBNET] [--private-service-endpoint] [--private-vlan VLAN] [--public-service-endpoint] [-q] [--service-subnet SUBNET] [--skip-advance-permissions-check] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT] (--private-only | --public-vlan VLAN)
+ibmcloud ks cluster create classic --flavor FLAVOR --name NAME --zone ZONE [--disable-disk-encrypt] [--hardware HARDWARE] [--location LOCATION] [--no-subnet] [--operating-system SYSTEM] [--pod-subnet SUBNET] [--private-service-endpoint] [--private-vlan VLAN] [--public-service-endpoint] [-q] [--service-subnet SUBNET] [--skip-advance-permissions-check] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT] (--private-only | --public-vlan VLAN)
 ```
 
 
@@ -2430,9 +1974,6 @@ ibmcloud ks cluster create classic --flavor FLAVOR --name NAME --zone ZONE [--di
 
 `--disable-disk-encrypt`
 :    Disable encryption on a worker node.
-
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
 
 `--flavor`
 :    The flavor of a worker node. To see available flavors, run `ibmcloud ks flavor ls --zone <zone name>` (for public IBM Cloud accounts) or `ibmcloud ks flavor ls` (for IBM Cloud Dedicated accounts).
@@ -2483,7 +2024,7 @@ ibmcloud ks cluster create classic --flavor FLAVOR --name NAME --zone ZONE [--di
 :    The CRN of the IBM Cloud Secrets Manager instance.
 
 `--version`
-:    Specify the Kubernetes or OpenShift version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
+:    Specify the Kubernetes version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
 
 `--workers`
 :    The number of cluster worker nodes. Defaults to 1.
@@ -2535,7 +2076,7 @@ ibmcloud ks cluster create help
 Create an IBM Cloud Satellite cluster on your own infrastructure.
 
 ```sh
-ibmcloud ks cluster create satellite --location LOCATION --name NAME --version VERSION [--enable-config-admin] [--entitlement ENTITLEMENT] [--host-label LABEL ...] [--infrastructure-topology TOPOLOGY] [--operating-system SYSTEM] [--pod-network-interface-selection SELECTION] [--pod-subnet SUBNET] [--pull-secret SECRET] [-q] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--workers COUNT] [--zone ZONE]
+ibmcloud ks cluster create satellite --location LOCATION --name NAME --version VERSION [--enable-config-admin] [--host-label LABEL ...] [--infrastructure-topology TOPOLOGY] [--operating-system SYSTEM] [--pod-network-interface-selection SELECTION] [--pod-subnet SUBNET] [-q] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--workers COUNT] [--zone ZONE]
 ```
 
 
@@ -2546,11 +2087,8 @@ ibmcloud ks cluster create satellite --location LOCATION --name NAME --version V
 `--enable-config-admin`
 :    Grant cluster `admin` access to Satellite Config to manage Kubernetes resources.
 
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
-
 `--host-label`, `--hl`
-:    Enter any labels as key-value pairs to identify the host to assign to your Satellite control plane or Red Hat OpenShift cluster. The first host that has this label and is unassigned is automatically assigned to the control plane or cluster. To find available host labels, run `ibmcloud sat host get --host <host_name_or_ID> --location <location_name_or_ID>`.
+:    Enter any labels as key-value pairs to identify the host to assign to your Satellite control plane or cluster. The first host that has this label and is unassigned is automatically assigned to the control plane or cluster. To find available host labels, run `ibmcloud sat host get --host <host_name_or_ID> --location <location_name_or_ID>`.
 
 `--infrastructure-topology`
 :    Specify whether the cluster should run a single worker node or the default number of worker nodes. To create a single-node cluster, specify `single-replica`. To create a default cluster with multiple worker nodes, specify `highly-available`. The `highly-available` option is applied by default. Accepted values: `single-replica`, `highly-available`
@@ -2570,9 +2108,6 @@ ibmcloud ks cluster create satellite --location LOCATION --name NAME --version V
 `--pod-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for pods. The subnet must be at least `/23` or larger. For more info, see [https://ibm.biz/cluster-create-satellite](https://ibm.biz/cluster-create-satellite). Default value: `172.30.0.0/16`
 
-`--pull-secret`
-:    Specify an existing OpenShift entitlement for this cluster's worker nodes by providing your Red Hat account pull secret.
-
 `--service-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for services. The subnet must be at least `/24` or larger. For more info, see [https://ibm.biz/cluster-create-satellite](https://ibm.biz/cluster-create-satellite). Default value: `172.21.0.0/16`
 
@@ -2583,7 +2118,7 @@ ibmcloud ks cluster create satellite --location LOCATION --name NAME --version V
 :    The CRN of the IBM Cloud Secrets Manager instance.
 
 `--version`
-:    The Red Hat OpenShift on IBM Cloud version, including at least the major.minor version. To see available versions, run `ibmcloud ks versions`.
+:    The Kubernetes version, including at least the major.minor version. To see available versions, run `ibmcloud ks versions`.
 
 `--workers`
 :    The number of worker nodes per zone in the default worker pool. Required when `--host-label` is specified.
@@ -2611,7 +2146,7 @@ ibmcloud ks cluster create satellite --location LOCATION --name NAME --version V
 Create a cluster with worker nodes on Virtual Private Cloud (VPC) Gen 1 infrastructure.
 
 ```sh
-ibmcloud ks cluster create vpc-classic --flavor FLAVOR --name NAME --subnet-id ID --vpc-id ID --zone ZONE [--disable-public-service-endpoint] [--entitlement ENTITLEMENT] [--operating-system SYSTEM] [--pod-subnet SUBNET] [-q] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT]
+ibmcloud ks cluster create vpc-classic --flavor FLAVOR --name NAME --subnet-id ID --vpc-id ID --zone ZONE [--disable-public-service-endpoint] [--operating-system SYSTEM] [--pod-subnet SUBNET] [-q] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT]
 ```
 
 
@@ -2621,9 +2156,6 @@ ibmcloud ks cluster create vpc-classic --flavor FLAVOR --name NAME --subnet-id I
 
 `--disable-public-service-endpoint`
 :    Disable the public service endpoint to prevent public access to the master.
-
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
 
 `--flavor`
 :    The flavor of a worker node. To see available flavors, run `ibmcloud ks flavor ls --zone <zone name>` (for public IBM Cloud accounts) or `ibmcloud ks flavor ls` (for IBM Cloud Dedicated accounts).
@@ -2650,13 +2182,13 @@ ibmcloud ks cluster create vpc-classic --flavor FLAVOR --name NAME --subnet-id I
 :    The VPC subnet to assign the cluster. To list available subnets, run `ibmcloud ks subnets --provider vpc-classic --vpc-id <vpc-id> --zone <vpc-zone>`.
 
 `--version`
-:    Specify the Kubernetes or OpenShift version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
+:    Specify the Kubernetes version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
 
 `--vpc-id`
 :    The ID of the VPC in which to create the worker nodes. To list available IDs, run `ibmcloud ks vpcs`.
 
 `--workers`
-:    The number of worker nodes per zone in the default worker pool.  For OpenShift clusters, you must set this value to at least 2. For Kubernetes clusters, this value is optional.
+:    The number of worker nodes per zone in the default worker pool.  This value is optional.
 
 `--zone`
 :    Specify the zone for the worker pool in a multizone cluster. To list available zones, run `ibmcloud ks zone ls`.
@@ -2686,7 +2218,7 @@ ibmcloud ks cluster create vpc-classic \
 Create a cluster with worker nodes on Virtual Private Cloud (VPC) Gen 2 infrastructure.
 
 ```sh
-ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID --vpc-id ID --zone ZONE [--cluster-security-group GROUP ...] [--cni CNI] [--cos-instance INSTANCE] [--crk CRK] [--disable-outbound-traffic-protection] [--disable-public-service-endpoint] [--entitlement ENTITLEMENT] [--kms-account-id ID] [--kms-instance INSTANCE] [--offering OFFERING] [--operating-system SYSTEM] [--pod-subnet SUBNET] [--pull-secret-file FILE] [-q] [--secondary-storage STORAGE] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT]
+ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID --vpc-id ID --zone ZONE [--cluster-security-group GROUP ...] [--crk CRK] [--disable-outbound-traffic-protection] [--disable-public-service-endpoint] [--kms-account-id ID] [--kms-instance INSTANCE] [--offering OFFERING] [--operating-system SYSTEM] [--pod-subnet SUBNET] [-q] [--secondary-storage STORAGE] [--service-subnet SUBNET] [--sm-group GROUP] [--sm-instance INSTANCE] [--version VERSION] [--workers COUNT]
 ```
 
 
@@ -2695,25 +2227,16 @@ ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID -
 
 
 `--cluster-security-group`
-:    Optional. Specify one or more security group IDs to apply to all workers on the cluster. For OpenShift version 4.15 and Kubernetes version 1.30 and later, these security groups are applied in addition to the IBM-managed `kube-clusterID` security group. For earlier cluster versions, specify the `--cluster-security-group cluster` option to apply the `kube-clusterID` security group. If no value is specified, a default set of security groups including `kube-clusterID` are applied.
-
-`--cni`
-:    Set the network plugin for the cluster. Calico is set by default. Accepted values: `Calico`, `OVNKubernetes`
-
-`--cos-instance`
-:    Required for OpenShift clusters only. The CRN for the standard cloud object storage instance to back up the internal registry in your OpenShift cluster. To list the CRNs of your cloud object storage instances, run `ibmcloud resource service-instances --long --service-name cloud-object-storage`.
+:    Optional. Specify one or more security group IDs to apply to all workers on the cluster. For Kubernetes version 1.30 and later, these security groups are applied in addition to the IBM-managed `kube-clusterID` security group. For earlier cluster versions, specify the `--cluster-security-group cluster` option to apply the `kube-clusterID` security group. If no value is specified, a default set of security groups including `kube-clusterID` are applied.
 
 `--crk`
 :    The ID of the root key in your KMS instance to use for local disk encryption. To list available root keys, run `ibmcloud ks kms crk ls --instance-id <kms_instance>`.
 
 `--disable-outbound-traffic-protection`
-:    Include this option to allow public outbound access from the cluster workers. By default, public outbound access is blocked in OpenShift versions 4.15 and later and Kubernetes versions 1.30 and later.
+:    Include this option to allow public outbound access from the cluster workers. By default, public outbound access is blocked in Kubernetes versions 1.30 and later.
 
 `--disable-public-service-endpoint`
 :    Disable the public service endpoint to prevent public access to the master.
-
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
 
 `--flavor`
 :    The flavor of a worker node. To see available flavors, run `ibmcloud ks flavor ls --zone <zone name>` (for public IBM Cloud accounts) or `ibmcloud ks flavor ls` (for IBM Cloud Dedicated accounts).
@@ -2728,16 +2251,13 @@ ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID -
 :    Enter a name for the cluster.
 
 `--offering`
-:    Specify the cluster offering. Accepted values: `kubernetes`, `openshift`, `openshift-vs`
+:    Specify the cluster offering. Accepted value: `kubernetes`
 
 `--operating-system`
 :    Specify the name of the operating system.
 
 `--pod-subnet`
 :    Specify a custom subnet CIDR to provide private IP addresses for pods. The subnet must be at least `/23` or larger. For more info, see [https://ibm.biz/cluster-create-vpc](https://ibm.biz/cluster-create-vpc)
-
-`--pull-secret-file`
-:    OpenShift clusters only. Specify the path to a file that contains your container image pull secret in JSON format. The pull secret can be set only when you create the cluster. This pull secret can be used to enable remote health monitoring via OpenShift telemetry. For more details on OpenShift telemetry, see [https://ibm.biz/telemetry](https://ibm.biz/telemetry)
 
 `--secondary-storage`
 :    The secondary storage option for the flavor. To view the secondary storage options that are available for a flavor, run `ibmcloud ks flavor get --provider vpc-gen2 --zone <zone name>`.
@@ -2755,13 +2275,13 @@ ibmcloud ks cluster create vpc-gen2 --flavor FLAVOR --name NAME --subnet-id ID -
 :    The VPC subnet to assign the cluster. To list available subnets, run `ibmcloud ks subnets --provider vpc-gen2 --vpc-id <vpc-id> --zone <vpc-zone>`.
 
 `--version`
-:    Specify the Kubernetes or OpenShift version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
+:    Specify the Kubernetes version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
 
 `--vpc-id`
 :    The ID of the VPC in which to create the worker nodes. To list available IDs, run `ibmcloud ks vpcs`.
 
 `--workers`
-:    The number of worker nodes per zone in the default worker pool.  For OpenShift clusters, you must set this value to at least 2. For Kubernetes clusters, this value is optional.
+:    The number of worker nodes per zone in the default worker pool.  This value is optional.
 
 `--zone`
 :    Specify the zone for the worker pool in a multizone cluster. To list available zones, run `ibmcloud ks zone ls`.
@@ -3101,101 +2621,6 @@ Remove the audit webhook configuration for a cluster's Kubernetes API server
 
 ```sh
 ibmcloud ks cluster master audit-webhook unset --cluster CLUSTER
-```
-{: pre}
-
-
-### `ibmcloud ks cluster master console-oauth-access get`
-{: #cluster-master-console-oauth-access-get-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Get the OpenShift web console and OAuth server access type.
-
-```sh
-ibmcloud ks cluster master console-oauth-access get --cluster CLUSTER [--output OUTPUT] [-q]
-```
-
-
-#### Command options
-{: #cluster-master-console-oauth-access-get-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`--output`
-:    Prints the command output in the provided format. Accepted values: `json`
-
-
-#### Examples
-{: #cluster-master-console-oauth-access-get-examples}
-
-Get the OpenShift web console and OAuth server access type
-
-```sh
-ibmcloud ks cluster master console-oauth-access get --cluster CLUSTER
-```
-{: pre}
-
-
-### `ibmcloud ks cluster master console-oauth-access help`
-{: #cluster-master-console-oauth-access-help-cli}
-
-
-
-Show help
-
-```sh
-ibmcloud ks cluster master console-oauth-access help
-```
-
-
-
-#### Examples
-{: #cluster-master-console-oauth-access-help-examples}
-
-Show help
-
-```sh
-ibmcloud ks cluster master console-oauth-access help
-```
-{: pre}
-
-
-### `ibmcloud ks cluster master console-oauth-access set`
-{: #cluster-master-console-oauth-access-set-cli}
-
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} [Satellite]{: tag-satellite} 
-
-Set the OpenShift web console and OAuth server access type.
-
-```sh
-ibmcloud ks cluster master console-oauth-access set --cluster CLUSTER [-f] [-q] [--type TYPE]
-```
-
-
-#### Command options
-{: #cluster-master-console-oauth-access-set-options}
-
-
-`-c`, `--cluster`
-:    Specify the cluster name or ID.
-
-`-f`
-:    Force the command to run without user prompts.
-
-`--type`
-:    Specify the OpenShift web console and OAuth server access type. Accepted values: `vpe-gateway`, `legacy`
-
-
-#### Examples
-{: #cluster-master-console-oauth-access-set-examples}
-
-Set the OpenShift web console and OAuth server access type
-
-```sh
-ibmcloud ks cluster master console-oauth-access set --cluster CLUSTER
 ```
 {: pre}
 
@@ -4112,7 +3537,7 @@ ibmcloud ks cluster master update --cluster CLUSTER [-f] [--force-update] [-q] [
 :    Attempt the update even if the change is greater than two minor versions from the worker node's current version.
 
 `--version`
-:    Specify the Kubernetes or OpenShift version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
+:    Specify the Kubernetes version, including at least the major.minor version. If you do not include this flag, the default version is used. To see available versions, run `ibmcloud ks versions`.
 
 
 #### Examples
@@ -4189,7 +3614,7 @@ ibmcloud ks cluster pull-secret help
 Delete a cluster. All worker nodes, apps, and containers are permanently deleted. This action cannot be undone.
 
 ```sh
-ibmcloud ks cluster rm --cluster CLUSTER [--delete-openshift-registry-cos-bucket] [--delete-storage] [-f] [-q] [--skip-advance-permissions-check]
+ibmcloud ks cluster rm --cluster CLUSTER [--delete-storage] [-f] [-q] [--skip-advance-permissions-check]
 ```
 
 
@@ -4200,14 +3625,11 @@ ibmcloud ks cluster rm --cluster CLUSTER [--delete-openshift-registry-cos-bucket
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
 
-`--delete-openshift-registry-cos-bucket`
-:    Remove the COS bucket and the associated service key that holds the OpenShift registry backups on ROKS clusters
-
 `--delete-storage`
 :    Force the removal of the cluster's persistent storage. Deleted data cannot be recovered.
 
 `-f`
-:    Force the command to run without user prompts. The cluster's persistent storage is not deleted unless the `delete-storage` option is also provided. The COS bucket and it's associated service key is not deleted unless the `delete-openshift-registry-cos-bucket` option is also provided.
+:    Force the command to run without user prompts. The cluster's persistent storage is not deleted unless the `delete-storage` option is also provided.
 
 `--skip-advance-permissions-check`
 :    Skip checking for infrastructure permissions before completing this action. Note that if you do not have the correct infrastructure permissions, this action might only partially succeed.
@@ -9970,7 +9392,7 @@ ibmcloud ks versions [--output OUTPUT] [-q] [--show-version VERSION]
 :    Prints the command output in the provided format. Accepted values: `json`
 
 `--show-version`
-:    Show only the versions for the specified container platform. Accepted values: `OpenShift`, `Kubernetes`
+:    Show only the versions for the specified container platform. Accepted value: `Kubernetes`
 
 
 #### Examples
@@ -10756,7 +10178,7 @@ ibmcloud ks worker reboot --cluster CLUSTER --worker WORKER_ID
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} 
 
-Delete the data, reimage, and reinstall Kubernetes with the latest patch version on one or more worker nodes. This action cannot be undone. Classic nodes, bare metal VPC nodes, and VPC virtual server nodes in clusters that run Kubernetes 1.37 or later or Red Hat OpenShift 4.23 or later are supported. For other VPC virtual server nodes, use the `worker replace` command.
+Delete the data, reimage, and reinstall Kubernetes with the latest patch version on one or more worker nodes. This action cannot be undone. Classic nodes, bare metal VPC nodes, and VPC virtual server nodes in clusters that run Kubernetes 1.37 or later are supported. For other VPC virtual server nodes, use the `worker replace` command.
 
 ```sh
 ibmcloud ks worker reload (--worker WORKER ...) [-f] [-q] [--skip-master-health]
@@ -10916,7 +10338,7 @@ View and modify worker pools for a cluster.
 Add a worker pool to a classic cluster. No worker nodes are created until zones are added to the worker pool.
 
 ```sh
-ibmcloud ks worker-pool create classic --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--disable-disk-encrypt] [--entitlement ENTITLEMENT] [--hardware HARDWARE] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q]
+ibmcloud ks worker-pool create classic --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--disable-disk-encrypt] [--hardware HARDWARE] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q]
 ```
 
 
@@ -10929,9 +10351,6 @@ ibmcloud ks worker-pool create classic --cluster CLUSTER --flavor FLAVOR --name 
 
 `--disable-disk-encrypt`
 :    Disable encryption on a worker node.
-
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
 
 `--flavor`
 :    The flavor of a worker node. To see available flavors, run `ibmcloud ks flavor ls --zone <zone name>` (for public IBM Cloud accounts) or `ibmcloud ks flavor ls` (for IBM Cloud Dedicated accounts).
@@ -11002,7 +10421,7 @@ ibmcloud ks worker-pool create help
 Add a worker pool to an IBM Cloud Satellite cluster. No worker nodes are created until zones are added to the worker pool.
 
 ```sh
-ibmcloud ks worker-pool create satellite --cluster CLUSTER (--host-label LABEL ...) --name NAME --size-per-zone SIZE --zone ZONE [--entitlement ENTITLEMENT] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q]
+ibmcloud ks worker-pool create satellite --cluster CLUSTER (--host-label LABEL ...) --name NAME --size-per-zone SIZE --zone ZONE [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q]
 ```
 
 
@@ -11013,11 +10432,8 @@ ibmcloud ks worker-pool create satellite --cluster CLUSTER (--host-label LABEL .
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
 
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
-
 `--host-label`, `--hl`
-:    Enter any labels as key-value pairs to identify the host to assign to your Satellite control plane or Red Hat OpenShift cluster. The first host that has this label and is unassigned is automatically assigned to the control plane or cluster. To find available host labels, run `ibmcloud sat host get --host <host_name_or_ID> --location <location_name_or_ID>`.
+:    Enter any labels as key-value pairs to identify the host to assign to your Satellite control plane or cluster. The first host that has this label and is unassigned is automatically assigned to the control plane or cluster. To find available host labels, run `ibmcloud sat host get --host <host_name_or_ID> --location <location_name_or_ID>`.
 
 `-l`, `--label`
 :    Sets labels on all the workers in the worker pool.
@@ -11062,7 +10478,7 @@ ibmcloud ks worker-pool create satellite \
 Add a worker pool to a VPC Gen 1 cluster. No worker nodes are created until zones are added to the worker pool.
 
 ```sh
-ibmcloud ks worker-pool create vpc-classic --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--entitlement ENTITLEMENT] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q] [--vpc-id ID]
+ibmcloud ks worker-pool create vpc-classic --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q] [--vpc-id ID]
 ```
 
 
@@ -11072,9 +10488,6 @@ ibmcloud ks worker-pool create vpc-classic --cluster CLUSTER --flavor FLAVOR --n
 
 `-c`, `--cluster`
 :    Specify the cluster name or ID.
-
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
 
 `--flavor`
 :    The flavor of a worker node. To see available flavors, run `ibmcloud ks flavor ls --zone <zone name>` (for public IBM Cloud accounts) or `ibmcloud ks flavor ls` (for IBM Cloud Dedicated accounts).
@@ -11121,7 +10534,7 @@ ibmcloud ks worker-pool create vpc-classic \
 Add a worker pool to a VPC Gen 2 cluster. No worker nodes are created until zones are added to the worker pool.
 
 ```sh
-ibmcloud ks worker-pool create vpc-gen2 --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--crk CRK] [--disable-disk-encrypt] [--entitlement ENTITLEMENT] [--kms-account-id ID] [--kms-instance INSTANCE] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q] [--secondary-storage STORAGE] [--security-group GROUP ...] [--vpc-id ID]
+ibmcloud ks worker-pool create vpc-gen2 --cluster CLUSTER --flavor FLAVOR --name NAME --size-per-zone SIZE [--crk CRK] [--disable-disk-encrypt] [--kms-account-id ID] [--kms-instance INSTANCE] [--label LABEL ...] [--operating-system SYSTEM] [--output OUTPUT] [-q] [--secondary-storage STORAGE] [--security-group GROUP ...] [--vpc-id ID]
 ```
 
 
@@ -11137,9 +10550,6 @@ ibmcloud ks worker-pool create vpc-gen2 --cluster CLUSTER --flavor FLAVOR --name
 
 `--disable-disk-encrypt`
 :    Disable encryption on a worker node.
-
-`--entitlement`
-:    Set this flag to `ocp_entitled` only if you use this cluster with a license such as a Cloud Pak that has an OpenShift entitlement.
 
 `--flavor`
 :    The flavor of a worker node. To see available flavors, run `ibmcloud ks flavor ls --zone <zone name>` (for public IBM Cloud accounts) or `ibmcloud ks flavor ls` (for IBM Cloud Dedicated accounts).

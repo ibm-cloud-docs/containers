@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-02-20"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers
@@ -233,7 +233,7 @@ You can use dynamic provisioning to automatically create a {{site.data.keyword.c
     
 1. Create the pod in your cluster.
     ```sh
-    oc apply -f pod.yaml
+    kubectl apply -f pod.yaml
     ```
     {: pre}
     

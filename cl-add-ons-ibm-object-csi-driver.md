@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, IBM Object CSI Driver
@@ -35,8 +35,6 @@ ibmcloud ks cluster addon versions
 {: pre}
 
 
-
-
 ## Supported versions
 {: #cl-add-ons-ibm-object-csi-driver-supported-versions}
 
@@ -44,10 +42,6 @@ ibmcloud ks cluster addon versions
 |---|---|
 | `1.0` | `>=1.31.0 <1.38.0` |
 {: caption="Supported IBM Object CSI Driver add-on versions" caption-side="bottom"}
-
-
-
-
 
 
 
@@ -66,7 +60,6 @@ Review the version history for IBM Object CSI Driver.
 
 - Resolves the following CVEs: [CVE-2026-97054](https://nvd.nist.gov/vuln/detail/cve-2026-97054){: external}, [CVE-2026-128085](https://nvd.nist.gov/vuln/detail/cve-2026-128085){: external}, [CVE-2026-86805](https://nvd.nist.gov/vuln/detail/cve-2026-86805){: external}, [CVE-2026-89092](https://nvd.nist.gov/vuln/detail/cve-2026-89092){: external}, [CVE-2026-95818](https://nvd.nist.gov/vuln/detail/cve-2026-95818){: external}, [CVE-2026-13595](https://nvd.nist.gov/vuln/detail/cve-2026-13595){: external}, [CVE-2026-53613](https://nvd.nist.gov/vuln/detail/cve-2026-53613){: external}, [CVE-2026-53615](https://nvd.nist.gov/vuln/detail/cve-2026-53615){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-8674](https://nvd.nist.gov/vuln/detail/cve-2026-8674){: external}, [CVE-2026-41176](https://nvd.nist.gov/vuln/detail/cve-2026-41176){: external}, [CVE-2026-114437](https://nvd.nist.gov/vuln/detail/cve-2026-114437){: external}, [CVE-2026-78661](https://nvd.nist.gov/vuln/detail/cve-2026-78661){: external}, [CVE-2026-97045](https://nvd.nist.gov/vuln/detail/cve-2026-97045){: external}, and [CVE-2026-111497](https://nvd.nist.gov/vuln/detail/cve-2026-111497){: external}.
 - Updates Go to version `1.26.12`.
--  
 - Added bucket name and object path validation 
 - Added validation for rclone config file content 
 - Added validation for s3fs parameters to reject malformed or reserved options 
@@ -115,7 +108,6 @@ Review the version history for IBM Object CSI Driver.
 
 - Resolves the following CVEs: [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/cve-2026-8286){: external}, [CVE-2026-9547](https://nvd.nist.gov/vuln/detail/cve-2026-9547){: external}, [CVE-2026-1965](https://nvd.nist.gov/vuln/detail/cve-2026-1965){: external}, [CVE-2026-3783](https://nvd.nist.gov/vuln/detail/cve-2026-3783){: external}, [CVE-2026-33818](https://nvd.nist.gov/vuln/detail/cve-2026-33818){: external}, [CVE-2026-39821](https://nvd.nist.gov/vuln/detail/cve-2026-39821){: external}, [CVE-2026-46600](https://nvd.nist.gov/vuln/detail/cve-2026-46600){: external}, [CVE-2026-56853](https://nvd.nist.gov/vuln/detail/cve-2026-56853){: external}, [CVE-2026-56858](https://nvd.nist.gov/vuln/detail/cve-2026-56858){: external}, [CVE-2026-56859](https://nvd.nist.gov/vuln/detail/cve-2026-56859){: external}, [CVE-2026-56860](https://nvd.nist.gov/vuln/detail/cve-2026-56860){: external}, and [CVE-2026-56862](https://nvd.nist.gov/vuln/detail/cve-2026-56862){: external}.
 - Updates Go to version `1.26.6`.
--  
 
 
 ### 20 August 2026, Version 1.0 - v1.0.27_360474192

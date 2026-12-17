@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2022, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers network
@@ -164,8 +164,6 @@ To make your apps accessible from the public internet, you can use public networ
 
 You can use public Kubernetes networking services, such as creating [`LoadBalancer` services](/docs/containers?topic=containers-vpclb-about). For example, when you create a Kubernetes `LoadBalancer` service in your cluster, a load balancer for VPC is automatically created in your VPC outside of your cluster. The VPC load balancer is multizonal and routes requests for your app through the private NodePorts that are automatically opened on your worker nodes. For VPC ALBs and NLBs, a [security group](/docs/containers?topic=containers-vpc-security-group-reference), named in the form of `kube-lbaas-<cluster-id>`, is automatically attached to your load balancers.
 
-
-
 Note that a public gateway is not required on your subnets to allow inbound network traffic from the internet to `LoadBalancer` services or ALBs. Public gateways are required only to allow worker nodes to make outbound requests to public endpoints. For more information, see [Planning public external load balancing](/docs/containers?topic=containers-cs_network_planning#public_access).
 
 ## Example scenarios for VPC cluster network setups
@@ -179,7 +177,6 @@ Now that you understand the basics of cluster networking, check out some example
 
 In this scenario, you run workloads in a VPC cluster that are accessible to requests from the Internet. Public access is controlled by security groups so that end users can access your apps while unwanted public requests to your apps are denied. Additionally, your workers have automatic access to any {{site.data.keyword.cloud_notm}} services that support private cloud service endpoints.
 {: shortdesc}
-
 
 ![Network setup for a VPC cluster that runs internet-facing app workloads.](images/vpc_no_pgw.svg){: caption="Network setup for a VPC cluster that runs internet-facing app workloads" caption-side="bottom"}
 
@@ -206,8 +203,6 @@ If your app workload requires other {{site.data.keyword.cloud_notm}} services, y
 After you test your app, you can expose it to the internet by creating a public Kubernetes `LoadBalancer` service or using the default public Ingress application load balancers (ALBs). The VPC load balancer that is automatically created in your VPC outside of your cluster when you use one of these services routes traffic to your app. You can improve the security of your cluster and control public network traffic to your apps by replacing the `kube-lbaas-<cluster-id>` security group, which is automatically applied to the VPC ALB, with a security group that you create and manage. When applied to ALBs, security groups control which inbound traffic is permitted to your cluster through the ALB. 
 
 Ready to get started with a cluster for this scenario? After you plan your [high availability](/docs/containers?topic=containers-strategy) setup, see [Creating VPC clusters](/docs/containers?topic=containers-clusters).
-
-
 
 ## Scenario: Run internet-facing app workloads in a VPC cluster with limited public egress
 {: #vpc-pgw}
@@ -245,14 +240,11 @@ After you test your app, you can expose it to the internet by creating a public 
 Ready to get started with a cluster for this scenario? After you plan your [high availability](/docs/containers?topic=containers-strategy) setup, see [Creating VPC clusters](/docs/containers?topic=containers-clusters).
 
 
-
-
 ## Extend your on-premises data center to a VPC cluster
 {: #vpc-vpn}
 
 In this scenario, you run workloads in a VPC cluster. However, you want these workloads to be accessible only to services, databases, or other resources in your private networks in an on-premises data center. Your cluster workloads might need to access a few other {{site.data.keyword.cloud_notm}} services that support communication over the private network.
 {: shortdesc}
-
 
 ![Network setup for a VPC cluster that extends an on-prem data center.](images/vpc_extend.svg){: caption="Network setup for a VPC cluster that extends an on-prem data center" caption-side="bottom"}
 

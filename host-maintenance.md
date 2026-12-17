@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-09-28"
+lastupdated: "2026-12-17"
 
 
 keywords: maintenance, host maintenance, notification, workers, offline
@@ -29,7 +29,7 @@ Learn how to prepare your IBM Cloud workers for host maintenance updates, minimi
 If your workers are scheduled to undergo maintenance, you receive a notification before the maintenance window begins. A list of the workers that are affected is included in the notification. 
 {: shortdesc}
 
-The list of impacted components might look similar to the following example. The steps documented here apply to the workers listed in the **IBM Kubernetes Service or {{site.data.keyword.redhat_openshift_notm}} on IBM Cloud Workers** section.
+The list of impacted components might look similar to the following example. The steps documented here apply to the workers listed in the **IBM Kubernetes Service workers** section.
 
 ```sh
 **Virtual Server Instances scheduled for maintenance**
@@ -44,7 +44,7 @@ The list of impacted components might look similar to the following example. The
         Application Load Balancer
             alb-11aa111a-1111111
     
-        IBM Kubernetes Service or Red Hat OpenShift on IBM Cloud workers
+        IBM Kubernetes Service workers
             kube-aaaa1aaa111aa11aa11a-aaaaaaaaaaa-aaaaaaa-00001a11
             kube-aaaa2aaa222aa22aa22a-aaaaaaaaaaa-aaaaaaa-00002a22
             kube-aaaa3aaa333aa33aa33a-aaaaaaaaaaa-aaaaaaa-00003a33
@@ -67,18 +67,12 @@ Follow the steps to reboot the worker before the maintenance period begins.
 
 1. Cordon the worker.
 
-
     ```sh
     kubectl cordon <worker_id>
     ```
     {: pre}
 
-
-
-
 2. Drain the worker.
-
-
 
     Example drain command
     ```sh
@@ -86,14 +80,11 @@ Follow the steps to reboot the worker before the maintenance period begins.
     ```
     {: pre}
 
-    Example drain command for Cloud Pak for Data
+    Example drain command with additional options
     ```sh
     kubectl drain <worker_id> --force --delete-emptydir-data --ignore-daemonsets
     ```
     {: pre}
-
-
-
 
 
 3. Reboot the worker. Make sure that you include the `--hard` option.
@@ -104,14 +95,10 @@ Follow the steps to reboot the worker before the maintenance period begins.
 
 4. Mark the worker as available to be scheduled.
 
-
     ```sh
     kubectl uncordon <worker_id>
     ```
     {: pre}
-
-
-
 
 ### Workers in VPC clusters
 {: #worker-maintenance-vpc}
@@ -123,19 +110,12 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
 
 1. Cordon the worker.
 
-
-
     ```sh
     kubectl cordon <worker_id>
     ```
     {: pre}
 
-
-
-
-2. Drain the worker. In some scenarios, such as Cloud Pak for Data, you might need to specify additional drain options.
-
-
+2. Drain the worker. In some scenarios, you might need to specify additional drain options.
 
     Example drain command
     ```sh
@@ -143,14 +123,11 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
     ```
     {: pre}
 
-    Example drain command for Cloud Pak for Data
+    Example drain command with additional options
     ```sh
     kubectl drain <worker_id> --force --delete-emptydir-data --ignore-daemonsets
     ```
     {: pre}
-
-
-
 
 
 
@@ -162,14 +139,10 @@ For VPC virtual server instance (VSI) workers (workers without local storage):
 
 4. Mark the worker as available to be scheduled.
 
-
     ```sh
     kubectl uncordon <worker_id>
     ```
     {: pre}
-
-
-
 
 For VPC bare metal workers:
 
@@ -183,19 +156,12 @@ VPC bare metal workers support the `worker reload` command, which reloads the no
 
 2. Cordon the worker to prevent new workloads from being scheduled on it.
 
-
-
     ```sh
     kubectl cordon <worker_id>
     ```
     {: pre}
 
-
-
-
-3. Drain the worker to evict existing workloads. In some scenarios, such as Cloud Pak for Data, you might need to specify additional drain options.
-
-
+3. Drain the worker to evict existing workloads. In some scenarios, you might need to specify additional drain options.
 
     Example drain command
     ```sh
@@ -203,14 +169,11 @@ VPC bare metal workers support the `worker reload` command, which reloads the no
     ```
     {: pre}
 
-    Example drain command for Cloud Pak for Data
+    Example drain command with additional options
     ```sh
     kubectl drain <worker_id> --force --delete-emptydir-data --ignore-daemonsets
     ```
     {: pre}
-
-
-
 
 #### Part 2: Apply maintenance
 {: #bm-part2}

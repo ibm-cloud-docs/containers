@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-06"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, upgrade, version, update cluster, update worker nodes, update cluster components, update cluster master, update checklist
@@ -51,10 +51,7 @@ You can also complete the following update-related tasks.
 
 To change the flavor (machine type) of the worker nodes in a worker pool, see [Updating flavors (machine types)](/docs/containers?topic=containers-update-flavors). To learn which worker nodes are removed first when a worker pool shrinks, see [How worker pools are scaled down](/docs/containers?topic=containers-worker-scaledown-logic).
 
-
 To change the operating system version of the worker nodes in a worker pool, see [Migrating to a new Ubuntu version](/docs/containers?topic=containers-ubuntu-migrate).
-
-
 
 ## Troubleshooting update problems
 {: #update-troubleshooting}
@@ -63,10 +60,7 @@ If an update does not complete or a cluster or worker node enters an unexpected 
 
 To check the health of the master, see [Reviewing master health](/docs/containers?topic=containers-debug_master). If a webhook blocks the update, see [Troubleshooting webhook errors](/docs/containers?topic=containers-ts-webhook-debug). If replacing a worker node does not create a new worker node, see [Why doesn't replacing a worker node create a worker node?](/docs/containers?topic=containers-auto-rebalance-off). If duplicate nodes appear after an update, see [After a worker node updates or reloads, why do duplicate nodes and pods appear?](/docs/containers?topic=containers-cs_duplicate_nodes).
 
-
 If the master update fails with a migration in progress error, see [Resolving cluster master upgrade issues: Migration in progress error](/docs/containers?topic=containers-ts-resource-migration).
-
-
 
 For the states that your cluster and worker nodes can show, see [Cluster states and statuses](/docs/containers?topic=containers-cluster-states-reference) and [Worker node states](/docs/containers?topic=containers-worker-node-state-reference).
 

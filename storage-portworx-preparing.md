@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: portworx, kubernetes, containers
@@ -67,7 +67,7 @@ Keep in mind that the networking of non-SDS worker nodes in classic clusters is 
 
 1. [Create a {{site.data.keyword.satelliteshort}} location](/docs/satellite?topic=satellite-locations).
 1. Create VMs in your cloud provider or set up on-premises hosts that have at least 16 vCPU, 64 GB memory, and enough storage to attach to your location, plus additional storage volumes for app data, the Portworx journal, and the KVDB. For highly available data storage, Portworx requires at least 3 worker nodes with raw and unformatted block storage.
-1. If you plan to use separate journal or KVDB devices, log in to the worker node with `oc debug <node>` and run `lsblk` to identify the device paths. Save these device paths because you will need them during the Portworx installation.
+1. If you plan to use separate journal or KVDB devices, log in to the worker node with `kubectl debug node/<node>` and run `lsblk` to identify the device paths. Save these device paths because you will need them during the Portworx installation.
 1. If you want to use [journal devices](https://docs.portworx.com/portworx-enterprise/operations/add-journal-dev.html){: external}, choose from the following options. Journal devices allow Portworx to write logs directly to a local disk on your worker node.
     - Attach an additional 3 GB disk to at least 3 worker nodes in your cluster.
     - Select a device on a worker node where you want Portworx to create the journal.

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, update cluster components, Fluentd, Ingress ALB, managed add-ons, update add-ons
@@ -42,7 +42,6 @@ Are there components that I can't update separately from the cluster?
     * `ibm-storage-watcher`
     * `kubernetes-dashboard` components (version 1.35 and earlier)
     * `metrics-server`
-    * 
     * `vpn`
 
 Can I install other plug-ins or add-ons than the default components?

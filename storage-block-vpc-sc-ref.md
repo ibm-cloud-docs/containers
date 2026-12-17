@@ -1,8 +1,8 @@
 ---
 
 copyright: 
-  years: 2024, 2025
-lastupdated: "2025-10-24"
+  years: 2024, 2026
+lastupdated: "2026-12-17"
 
 
 keywords: containers, block storage, deploy apps, storage class reference
@@ -50,24 +50,16 @@ SSD defined performance profiles (SDP) are available in Dallas, Frankfurt, Londo
 | `ibmc-vpc-block-retain-10iops-tier` | `ext4` | Immediate | Retain | First generation |
 | `ibmc-vpc-block-metro-10iops-tier` | `ext4` | WaitForFirstConsumer | Delete | First generation |
 | `ibmc-vpc-block-metro-retain-10iops-tier` | `ext4` | WaitForFirstConsumer | Retain | First generation |
-| `ibmc-vpcblock-odf-10iops` | `ext4` | WaitForFirstConsumer | Delete | First generation |
-| `ibmc-vpcblock-odf-ret-10iops` | `ext4` | WaitForFirstConsumer | Retain | First generation |
 | `ibmc-vpc-block-5iops-tier` | `ext4` | Immediate | Delete |  First generation |
 | `ibmc-vpc-block-retain-5iops-tier` | `ext4` | Immediate | Retain | First generation |
 | `ibmc-vpc-block-metro-5iops-tier` | `ext4` | WaitforFirstConsumer | Delete |  First generation |
 | `ibmc-vpc-block-metro-retain-5iops-tier` | `ext4` | WaitForFirstConsumer | Retain | First generation |
-| `ibmc-vpcblock-odf-5iops` | `ext4` | WaitForFirstConsumer | Delete |  First generation |
-| `ibmc-vpcblock-odf-ret-5iops` | `ext4` | WaitForFirstConsumer Retain | First generation |
 | `ibmc-vpc-block-custom` | `ext4` | Immediate | Delete | First generation |
 | `ibmc-vpc-block-retain-custom` | `ext4` | Immediate | Retain | First generation |
 | `ibmc-vpc-block-metro-custom` | `ext4` | WaitforFirstConsumer | Delete | First generation |
 | `ibmc-vpc-block-metro-retain-custom` | `ext4` | WaitForFirstConsumer | Retain | First generation |
-| `ibmc-vpcblock-odf-custom` | `ext4` | WaitForFirstConsumer | Delete | First generation |
-| `ibmc-vpcblock-odf-ret-custom` | `ext4` | WaitForFirstConsumer | Retain | First generation |
 | `ibmc-vpc-block-general-purpose` | `ext4` | Immediate | Delete |  First generation |
 | `ibmc-vpc-block-retain-general-purpose` | `ext4` | Immediate | Retain |  First generation |
 | `ibmc-vpc-block-metro-general-purpose` | `ext4` | WaitforFirstConsumer | Delete | First generation |
 | `ibmc-vpc-block-metro-retain-general-purpose` | `ext4` | WaitforFirstConsumer | Retain | First generation |
-| `ibmc-vpcblock-odf-ret-general` | `ext4` | WaitforFirstConsumer | Retain | First generation |
-| `ibmc-vpcblock-odf-general` | `ext4` | WaitforFirstConsumer | Delete | First generation |
 {: caption="VPC Block storage class reference" caption-side="bottom"}

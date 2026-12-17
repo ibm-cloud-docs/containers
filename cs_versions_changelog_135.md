@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-12-16"
+lastupdated: "2026-12-17"
 
 
 keywords: change log, version history, 1.35
@@ -34,8 +34,6 @@ Check the [Security Bulletins on {{site.data.keyword.cloud_notm}} Status](https:
 
 Some change logs are for _worker node fix packs_, and apply only to worker nodes. You must [apply these patches](/docs/containers?topic=containers-kubernetes-service-cli#worker-update-cli) to ensure security compliance for your worker nodes. These worker node fix packs can be at a higher version than the master because some build fix packs are specific to worker nodes. Other change logs are for _master fix packs_, and apply only to the cluster master. Master fix packs might not be automatically applied. You can choose to [apply them manually](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-update-cli). For more information about patch types, see [Update types](/docs/containers?topic=containers-cs_versions#update-types).
 {: note}
-
-
 
 ## Version 1.35
 {: #135_components}

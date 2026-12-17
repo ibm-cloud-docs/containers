@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-10-02"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity
@@ -40,7 +40,6 @@ The state of the Ingress components are reported in an **Ingress Status** and **
 
 Example output
 
-
 ```sh
 Ingress Status:   healthy
 Message:          All Ingress components are healthy.
@@ -61,10 +60,6 @@ example-ae7743ca70a399d9cff4eaf617434c72-0000   default             healthy
 example-ae7743ca70a399d9cff4eaf617434c72-0000   kube-system         healthy
 ```
 {: screen}
-
-
-
-
 
 
 

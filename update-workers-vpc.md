@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, update VPC worker nodes, worker replace, worker reload, bare metal
@@ -25,10 +25,7 @@ VPC worker nodes are updated differently depending on their type. The `ibmcloud 
 ## How VPC worker node updates work
 {: #vpc-worker-faq}
 
-
-
 - **VPC bare metal workers** and **VPC virtual server instance (VSI) workers**: Replaced using `ibmcloud ks worker replace --update` (to match the master version) or `ibmcloud ks worker replace` (patch refresh only). The old node is deleted and a new one is provisioned.
-
 
 You can make two types of updates:
 
@@ -47,8 +44,6 @@ What if I replace multiple worker nodes at the same time?
 What if a replacement worker node is not created?
 :   A replacement worker node is not created if the worker pool does not have [automatic rebalancing enabled](/docs/containers?topic=containers-auto-rebalance-off).
 
-
-
 ## Prerequisites
 {: #vpc-worker-prereqs}
 
@@ -61,7 +56,6 @@ The worker node is deleted and replaced with a new node. Data that is not [store
 Also consider the following storage and networking cases before you update.
 
 * If you have Portworx deployed in your cluster, follow the steps to [update VPC worker nodes with Portworx volumes](/docs/containers?topic=containers-storage_portworx_update#portworx_vpc_up) instead of the steps on this page.
-
 
 1. Complete the steps in [Preparing to update your cluster](/docs/containers?topic=containers-update-prepare).
 2. [Update the master](/docs/containers?topic=containers-update-master). The worker node version can't be higher than the API server version that runs in the master.
@@ -103,8 +97,6 @@ Complete the following steps to update your worker nodes by using the CLI.
 If you are running Portworx in your VPC cluster, you must [manually attach your {{site.data.keyword.block_storage_is_short}} volume to your new worker node.](/docs/containers?topic=containers-storage_portworx_update)
 {: note}
 
-
-
 ## Updating VPC worker nodes in the console
 {: #vpc-worker-ui}
 {: ui}
@@ -113,7 +105,6 @@ You can update your VPC worker nodes in the console. Before you begin, consider 
 {: shortdesc}
 
 What the **Update** action does depends on the worker node type:
-
 - **All VPC workers**: The worker node is replaced with a new node at the updated version.
 
 1. Complete the [prerequisite steps](#vpc-worker-prereqs).

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity
@@ -28,8 +28,6 @@ Troubleshoot persistent volume claims that fail for Cloud Object Storage.
 {: shortdesc}
 
 [Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf}
-
-
 
 
 When you create the PVC, you see an error message similar to one of the following:

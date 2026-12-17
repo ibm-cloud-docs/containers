@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-08-12"
+lastupdated: "2026-12-17"
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, secure by default, {{site.data.keyword.containerlong_notm}}, outbound traffic protection, cluster create, quota, limitations
 
@@ -35,13 +35,13 @@ In each of the following cases, syncing the `kube-<clusterID>` security group an
     ```
     {: screen}
  
-- Running `oc get oc` you see an error similar to the following.
+- Running `kubectl get nodes` you see an error similar to the following.
     ```sh
     dial tcp: lookup s3.direct.eu-de.cloud-object-storage.appdomain.cloud on 172.21.0.10:53: server misbehaving.
     ```
     {: screen}
 
-- Restarting a worker results in pods on that worker being in `Terminating` state, the OpenShift web console no longer opens, or Ingress is in `Critical` state.
+- Restarting a worker results in pods on that worker being in `Terminating` state, or Ingress is in `Critical` state.
 
 
 If you have a custom DNS resolver enabled in your VPC before creating a 1.30 cluster, then {{site.data.keyword.containerlong_notm}} automatically adds rules to allow traffic through the DNS resolver IP addresses to your IBM Cloud managed security group (`kube-<clusterID>`).

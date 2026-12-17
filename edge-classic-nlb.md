@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-07-30"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, kubernetes, affinity, taint, edge node, edge
@@ -60,8 +60,6 @@ If you plan to use an existing worker pool, the pool must span all zones in your
         kubectl describe node <worker_node_private_IP>
         ```
         {: pre}
-
-
 
 1. Retrieve all existing NLBs in the cluster. In the output, note the **namespace** and **name** of each load balancer.
     ```sh
@@ -142,7 +140,5 @@ If you plan to use an existing worker pool, the pool must span all zones in your
         ibm-system                 ibm-cloud-provider-ip-169-46-17-2-76fcb4965d-2z64r                 5m (0%)       0 (0%)      10Mi (0%)        0 (0%)
         ```
         {: screen}
-
-
 
 You labeled worker nodes in a worker pool with `dedicated=edge` and redeployed all the existing NLBs to the edge nodes. All subsequent NLBs that are added to the cluster are also deployed to an edge node in your edge worker pool. Next, prevent other [workloads from running on edge worker nodes](/docs/containers?topic=containers-edge-workload-prevent) and [block inbound traffic to NodePorts on worker nodes](/docs/containers?topic=containers-network_policies#block_ingress).

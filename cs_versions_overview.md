@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-05"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, versions, update, upgrade
@@ -40,7 +40,6 @@ Dates that are marked with a dagger (`†`) are tentative and subject to change.
 
 
 
-
 |Version|Release date|End of support|Operating systems|Related links|
 |---|---|---|---|---|
 |1.37|03 November 2026|26 October 2027†|UBUNTU 24 64| - [1.37 details and update actions](/docs/containers?topic=containers-cs_versions_137)  \n - [Change log](/docs/containers?topic=containers-changelog_137)|
@@ -48,9 +47,6 @@ Dates that are marked with a dagger (`†`) are tentative and subject to change.
 |1.35|05 March 2026|28 April 2027†|UBUNTU 24 64| - [1.35 details and update actions](/docs/containers?topic=containers-cs_versions_135)  \n - [Change log](/docs/containers?topic=containers-changelog_135)|
 |1.34 [Deprecated]{: tag-deprecated} |20 November 2025|20 January 2027|UBUNTU 24 64| - [1.34 details and update actions](/docs/containers?topic=containers-cs_versions_134)  \n - [Change log](/docs/containers?topic=containers-changelog_134)|
 {: caption="Available versions for Kubernetes" caption-side="bottom"}
-
-
-
 
 
 
@@ -85,10 +81,7 @@ Patch updates (x.x.4_1510)
 :   Patches can be for worker nodes, masters, or both.
     - **Worker node patches**: Check monthly to see whether an update is available. The command to use depends on your cluster infrastructure type and worker node flavor.
         - **Classic clusters**: Use the [`ibmcloud ks worker update`](/docs/containers?topic=containers-kubernetes-service-cli#worker-update-cli) or [`ibmcloud ks worker reload`](/docs/containers?topic=containers-kubernetes-service-cli#worker-reload-cli) command. During an update or reload, the worker node machine is reimaged and data is deleted if not [stored outside the worker node](/docs/containers?topic=containers-storage-plan).
-        
-        
         - **VPC workers (virtual server instance and bare metal)**: Use the [`ibmcloud ks worker replace`](/docs/containers?topic=containers-kubernetes-service-cli#worker-replace-cli) command. The old worker node is deleted and a new one is provisioned in its place. Data is deleted if not stored outside the worker node.
-        
     - **Master patches**: Master patches are applied automatically over the course of several days, so a master patch version might show up as available before it is applied to your master. The update automation also skips clusters that are in an unhealthy state or have operations currently in progress. Occasionally, IBM might disable automatic updates for a specific master fix pack, as noted in the change log, such as a patch that is only needed if a master is updated from one minor version to another. In any of these cases, you can choose to safely use the [`ibmcloud ks cluster master update`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply.
 
 ## Release lifecycle

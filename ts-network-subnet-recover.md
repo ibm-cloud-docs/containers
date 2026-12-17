@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, subnet, detach, portable subnet, recover subnet, load balancer failure, classic infrastructure, vlan
@@ -68,8 +68,6 @@ Complete the following steps.
     ibmcloud ks cluster subnet create -c CLUSTER --size 8 --vlan VLAN-ID
     ```
     {: pre}
-
-
 
 1. Disable any ALBs that use the deleted portable subnets.
     1. List your ALBs and note the IDs of ALBS that you want to remove.

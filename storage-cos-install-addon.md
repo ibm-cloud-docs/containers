@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, containers, object storage add-on, cos
@@ -23,7 +23,7 @@ You can enable the {{site.data.keyword.cos_full_notm}} add-on from the {{site.da
 
 Prerequisites:
 - The {{site.data.keyword.cos_full_notm}} add-on requires at least 0.3 vCPU and 360 MB of memory.
-- The add-on is available for Red Hat CoreOS (RHCOS) and Ubuntu worker nodes. If your cluster has both RHEL and RHCOS nodes, then the add-on is deployed only on the RHCOS nodes.
+- The add-on is available for Ubuntu worker nodes.
 - Set up an [{{site.data.keyword.cos_full_notm}} instance](/docs/containers?topic=containers-storage-cos-understand#create_cos_service).
 - **Optional** If you plan to use bucket versioning, your service credentials must have **Manager** or **Writer** permissions to enable or disable bucket versioning on the bucket. For more information, see [Getting started with versioning](/docs/cloud-object-storage?topic=cloud-object-storage-versioning#versioning-getting-started).
 
@@ -387,7 +387,7 @@ You can configure `maxVolumesPerNode` when you enable the add-on, or update it l
     :   Optional. Set to `"true"` to enforce a hard storage quota on the bucket. When enabled, the bucket quota is set equal to the `storage` size requested in the PVC. If the quota is reached, write operations to the bucket fail until data is deleted. Requires `resourceConfigApiKey` to be set. Defaults to `"false"`. Must be a string value.
 
     `mountOptions`
-    :   You can customize the mount options for either `s3fs` or `rclone` by editing the `mountOptions` in your secret. Specify newline-separated key-value pairs for each option you want to configure. To run as a non-root user, uncomment and set `uid=<value>` to match the `runAsUser` field in the `securityContext` of your pod spec. Align the options that you specify with the storage class that your PVC uses. To review the default values for a storage class, run `oc describe storageclass <storageclass_name>` or `kubectl describe storageclass <storageclass_name>`. For more information, see the [s3fs mount options](https://github.com/IBM/ibm-object-csi-driver/blob/main/cos-csi-mounter/server/s3fs.go){: external} and the [`rclone` mount options](https://github.com/IBM/ibm-object-csi-driver/blob/main/cos-csi-mounter/server/rclone.go){: external}.
+    :   You can customize the mount options for either `s3fs` or `rclone` by editing the `mountOptions` in your secret. Specify newline-separated key-value pairs for each option you want to configure. To run as a non-root user, uncomment and set `uid=<value>` to match the `runAsUser` field in the `securityContext` of your pod spec. Align the options that you specify with the storage class that your PVC uses. To review the default values for a storage class, run `kubectl describe storageclass <storageclass_name>`. For more information, see the [s3fs mount options](https://github.com/IBM/ibm-object-csi-driver/blob/main/cos-csi-mounter/server/s3fs.go){: external} and the [`rclone` mount options](https://github.com/IBM/ibm-object-csi-driver/blob/main/cos-csi-mounter/server/rclone.go){: external}.
 
     When configuring `rclone` mount options:
     - **CLI mount flags** must begin with leading double dashes (`--`), such as `--vfs-cache-mode=full`, `--dir-cache-time=5m`, or `--buffer-size=32Mi`.
@@ -743,7 +743,7 @@ Regional
 | ibm-object-storage-standard-s3fs-retain | Standard | Regional | `s3fs` | Retain | Immediate |
 {: caption="COS cluster add-on storage classes" caption-side="bottom"}
 
-To review the detailed bucket configuration for a storage class, run `oc describe storageclass <storageclass_name>` or `kubectl describe storageclass <storageclass_name>`.
+To review the detailed bucket configuration for a storage class, run `kubectl describe storageclass <storageclass_name>`.
 
 ### Storage class parameters
 {: #cos-sc-ref-addon-params}

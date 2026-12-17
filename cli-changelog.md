@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, oc, ks
@@ -47,8 +47,6 @@ Version 1.0.904 of the CLI was released on 30 October 2026.
 - Adds the [`ibmcloud ks vni attach virtual`](/docs/containers?topic=containers-kubernetes-service-cli#vni-attach-virtual-cli) command. Use this command to attach a Virtual Network Interface (VNI) to a VPC virtual server worker node.
 - Updates the [`ibmcloud ks flavor get`](/docs/containers?topic=containers-kubernetes-service-cli#flavor-get-cli) command to display an `Insufficient Capacity` field in the output when the flavor does not have sufficient capacity in the specified zone.
 - Hides the `--coreos-enabled` option of the `ibmcloud sat location create` command. When you don't specify the option, the CLI no longer sends a value and the service applies the default.
-- Removes the requirement to enable Red Hat CoreOS to use the `--pod-network-interface-selection`, `--pod-subnet`, and `--service-subnet` options of the `ibmcloud sat location create` command.
-- Updates the description of the `ibmcloud ks cluster master satellite-service-endpoint allowlist` commands to no longer state that the Satellite cluster must have CoreOS enabled.
 
 ## Version v1.0.901
 {: #cli-01901}
@@ -68,7 +66,7 @@ Version 1.0.899 of the CLI was released on 23 October 2026.
 {: #cli-01896}
 
 Version 1.0.896 of the CLI was released on 20 October 2026.
-- Updates the description for [`ibmcloud ks worker reload`](/docs/containers?topic=containers-kubernetes-service-cli#worker-reload-cli) to reflect that VPC virtual server nodes in clusters that run Kubernetes 1.37 or later or Red Hat OpenShift 4.23 or later are now supported.
+- Updates the description for [`ibmcloud ks worker reload`](/docs/containers?topic=containers-kubernetes-service-cli#worker-reload-cli) to reflect that VPC virtual server nodes in clusters that run Kubernetes 1.37 or later are now supported.
 
 ## Version v1.0.892
 {: #cli-01892}
@@ -128,7 +126,6 @@ Version 1.0.796 of the CLI was released on 22 July 2026.
 {: #cli-01791}
 
 Version 1.0.791 of the CLI was released on 09 July 2026.
-- Fixes an issue where the `_openshift` suffix was not trimmed from version strings in the `Version` column of the table output when a cluster was in an updating state. For example, `4.19.32_1582_openshift --> 4.20.23_1551_openshift` now displays as `4.19.32_1582 --> 4.20.23_1551`. This fix applies to table output only; JSON output is not affected.
 
 ## Version v1.0.775
 {: #cli-01775}
@@ -246,7 +243,6 @@ Version 1.0.745 of the CLI was released on 14 January 2026.
 ## Version v1.0.727
 {: #cli-01727}
 
-- Adds the container network interface `[--cni CNI]` option to the `ibmcloud ks cluster create vpc-gen2` command.
 - Includes general refactoring and improvements.
 - Updates the help text.
 
@@ -350,14 +346,12 @@ Version 1.0.652 of the CLI was released on 23 August 2024.
 - Updates the `ibmcloud sat location dns register` command to no longer require exactly 3 IP addresses.
 - Adds the `ibmcloud sat agent ls` command.
 - Adds the `enable` and `disable` commands to the `ibmcloud sat endpoint` group.
-- Updates entitlement options to use `ocp_entitled` instead of `cloud_pak`, and indicates `worker-pool` as required when it is required.
 - Makes the `--worker-pool` option required for the `zone add`, `zone rm`, and `zone network-set` commands.
 
 ## Version v1.0.640
 {: #cli-010640}
 
 Version 1.0.640 of the CLI was released on 17 July 2024.
-- Changes the `--entitlement cloud_pak` option in the `cluster create` command to be `--entitlement ocp_entitled` to allow for other entitlements besides Cloud Paks.
 - Adds the `--worker-pool POOL` option to the `ibmcloud ks zone add`, `ibmcloud ks zone network set`, and `ibmcloud ks zone network rm` commands.
 
 ## Version v1.0.638
@@ -415,7 +409,6 @@ Version 1.0.617 of the CLI was released on 24 April 2024.
 {: #cli-010613}
 
 Version 1.0.613 of the CLI was released on 18 April 2024.
-- Adds the `ibmcloud ks cluster master console-oauth-access get` and `set` [commands](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-console-oauth-access-get-cli).
 - Adds the `ibmcloud ks security-group ls` [command](/docs/containers?topic=containers-kubernetes-service-cli#security-group-ls-cli).
 - Updates the help text in various languages.
 

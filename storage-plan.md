@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: planning, storage, cluster, container storage, cloud storage, kubernetes service, containers
@@ -86,7 +86,6 @@ Use the following table to quickly compare all available storage options and fin
 | {{site.data.keyword.block_storage_is_short}} | VPC | No | RWO | At rest (default); customer-managed at rest available | Databases, high-performance single-pod workloads | [Set up {{site.data.keyword.block_storage_is_short}}](/docs/containers?topic=containers-vpc-block) |
 | {{site.data.keyword.cos_full_notm}} | Classic, VPC, Satellite | Yes | RWX, ROX | In transit and at rest | Geographically distributed data, backups, static content | [Set up {{site.data.keyword.cos_full_notm}}](/docs/containers?topic=containers-storage-cos-understand) |
 | Portworx | Classic, VPC, Satellite | Yes | RWX, RWO | At rest and in transit (BYOK supported) | Stateful apps, databases, multizone clusters | [Set up Portworx](/docs/containers?topic=containers-storage_portworx_about) |
-| OpenShift Data Foundation | Classic, VPC, Satellite | Yes | RWX, ROX, RWO | At rest and in transit (BYOK with {{site.data.keyword.keymanagementserviceshort}} or HPCS) | Write-intensive workloads, OpenShift stateful apps | [Deploy OpenShift Data Foundation](/docs/openshift?topic=openshift-ocs-storage-prep#odf-deploy-options) |
 | {{site.data.keyword.cloud_notm}} Databases | Classic, VPC, Satellite | Yes | N/A | At rest and in-flight | Managed relational and non-relational databases | [Connect a Cloud Databases deployment](/docs/cloud-databases?topic=cloud-databases-tutorial-k8s-app) |
 {: row-headers}
 {: class="comparison-table"}
@@ -102,7 +101,7 @@ Use the following guidance to narrow down your options based on your workload re
 - **If you need shared file access across multiple pods or worker nodes,** use {{site.data.keyword.filestorage_vpc_short}} (VPC) or {{site.data.keyword.filestorage_short}} (Classic). Both support ReadWriteMany (RWX) access mode. For VPC workloads that need cross-zone resiliency, you can use the regional file share (RFS) profile. For more information about RFS performance tiers and capacity limits, see [Regional file shares overview](/docs/vpc?topic=vpc-file-storage-vpc-about#regional-file-storage-overview).
 - **If you need dedicated, high-performance storage for a single pod** such as a self-managed database, use {{site.data.keyword.block_storage_is_short}} (VPC) or {{site.data.keyword.blockstorageshort}} (Classic). Block storage provides predictable IOPS and strong consistency, but is limited to ReadWriteOnce (RWO).
 - **If you need to store large amounts of unstructured or semi-structured data** such as backups, media files, or static web content, use {{site.data.keyword.cos_full_notm}}. It scales automatically, is accessible across zones and regions, and supports both a file system mount and REST API access.
-- **If you need persistent, highly available storage across multiple zones for stateful Kubernetes apps,** use Portworx or OpenShift Data Foundation. Both support multizone replication and all three Kubernetes access modes. OpenShift Data Foundation is available on OpenShift clusters only.
+- **If you need persistent, highly available storage across multiple zones for stateful Kubernetes apps,** use Portworx. Portworx supports multizone replication and all three Kubernetes access modes.
 - **If your app requires a fully managed database** and you don't want to manage the database infrastructure yourself, use {{site.data.keyword.cloud_notm}} Databases. It provides regional availability by default and scales automatically when auto-scaling is configured.
 - **If you need temporary data that you don't need after the pod or worker node is removed,** such as test data, caches, or logs, see [Non-persistent storage options](#storage-plan-non-persistent). Data in these options does not persist.
 
@@ -275,8 +274,6 @@ The following sections show the options that you have in {{site.data.keyword.con
 | Common use cases | Stateful Kubernetes applications, databases, enterprise applications, and workloads requiring persistent or shared storage. |
 | Non-ideal use cases | Workloads with performance requirements that cannot be met by the available storage configuration. Benchmark and validate demanding random-write and transactional workloads before deployment. |
 {: caption="Portworx characteristics" caption-side="bottom"}
-
-
 
 ### {{site.data.keyword.cloud_notm}} Databases
 {: #storage-plan-databases}

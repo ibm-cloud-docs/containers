@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-04-23"
+lastupdated: "2026-12-17"
 
 keywords: data, portability
 
@@ -41,15 +41,9 @@ For more information, see [Your responsibilities with {{site.data.keyword.contai
 ### Exporting data by using the `kubectl` CLI
 {: #export-procedure-kubectl}
 
-
-
 You can use the `kubectl` CLI to export and save the resources in your cluster. For more information, see the [Kubernetes documentation](https://kubernetes.io/docs/reference/kubectl/){: external}.
 
 Example `kubectl` command.
-
-
-
-
 
 ```sh
 kubectl get pod pod1 -o yaml

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-05-13"
+lastupdated: "2026-12-17"
 
 keywords:
 
@@ -15,7 +15,7 @@ subcollection: containers
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Service dependency map for IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud
+# Service dependency map for IBM Cloud Kubernetes Service
 {: #service-dependencies}
 
 If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues. The dependency severity indicates the impact to the service when the dependency is down.
@@ -61,7 +61,7 @@ The following dependencies apply to the following deployment locations: Amsterda
 | Akamai | Availability, Instance control | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | IBM Cloud File Storage | Availability, Disaster recovery, Instance control | No | Both |  Same data center  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an MZR service dependency information - Critical dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an MZR service dependency information - Critical dependencies" caption-side="top"}
 {: tab-title="Critical dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-MZR"}
 {: class="comparison-tab-table"}
@@ -75,12 +75,11 @@ The following dependencies apply to the following deployment locations: Amsterda
 | {{site.data.keyword.registrylong}} | Availability, Change management, Instance control, Operations | No | Both |  Washington DC (us-east)  |
 | IBM Cloud Business Support Services | Availability | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | IBM Cloud Classic NTP Servers | Availability, Change management, Instance control | No | Both |  Same data center  |
-| Red Hat OpenShift Cluster Manager | Availability | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | Let's Encrypt | Availability | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | IBM Cloud Global Resource Catalog | Availability, Change management, Instance control | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | {{site.data.keyword.keymanagementservicefull}} | Availability, Instance control, Security compliance | Yes | Both |  Washington DC (us-east)  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an MZR service dependency information - Significant dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an MZR service dependency information - Significant dependencies" caption-side="top"}
 {: tab-title="Significant dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-MZR"}
 {: class="comparison-tab-table"}
@@ -92,7 +91,7 @@ The following dependencies apply to the following deployment locations: Amsterda
 | {{site.data.keyword.secrets-manager_full}}| Change management | Yes | Both |  Washington DC (us-east)  |
 | {{site.data.keyword.secrets-manager_full}}| Change management, Disaster recovery, Security compliance | No | Both |  Washington DC (us-east)  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an MZR service dependency information - Medium dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an MZR service dependency information - Medium dependencies" caption-side="top"}
 {: tab-title="Medium dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-MZR"}
 {: class="comparison-tab-table"}
@@ -112,7 +111,7 @@ The following dependencies apply to the following deployment locations: Amsterda
 | {{site.data.keyword.appconfig_full}}| Operations | No | Both |  Same region  |
 | {{site.data.keyword.atracker_full}}| Security compliance | No | Both |  Washington DC (us-east)  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an MZR service dependency information - Minimal dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an MZR service dependency information - Minimal dependencies" caption-side="top"}
 {: tab-title="Minimal dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-MZR"}
 {: class="comparison-tab-table"}
@@ -140,7 +139,7 @@ The following dependencies apply to the following deployment locations: Montreal
 | IBM Cloud Load Balancer for VPC | Availability, Operations | No | Both |  Same zone  |
 | Akamai | Availability, Instance control | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an NGDC MZR service dependency information - Critical dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an NGDC MZR service dependency information - Critical dependencies" caption-side="top"}
 {: tab-title="Critical dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-NGDC-MZR"}
 {: class="comparison-tab-table"}
@@ -153,12 +152,11 @@ The following dependencies apply to the following deployment locations: Montreal
 | IBM Cloud Hyper Protect Crypto | Availability, Instance control | Yes | Both |  Washington DC (us-east)  |
 | {{site.data.keyword.registrylong}} | Availability, Change management, Instance control, Operations | No | Both |  Washington DC (us-east)  |
 | IBM Cloud Business Support Services | Availability | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
-| Red Hat OpenShift Cluster Manager | Availability | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | Let's Encrypt | Availability | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | IBM Cloud Global Resource Catalog | Availability, Change management, Instance control | No | Both |  [Global](/docs/resiliency?topic=resiliency-ha-redundancy#global-platform)  |
 | {{site.data.keyword.keymanagementservicefull}} | Availability, Instance control, Security compliance | Yes | Both |  Washington DC (us-east)  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an NGDC MZR service dependency information - Significant dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an NGDC MZR service dependency information - Significant dependencies" caption-side="top"}
 {: tab-title="Significant dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-NGDC-MZR"}
 {: class="comparison-tab-table"}
@@ -170,7 +168,7 @@ The following dependencies apply to the following deployment locations: Montreal
 | {{site.data.keyword.secrets-manager_full}}| Change management | Yes | Both |  Washington DC (us-east)  |
 | {{site.data.keyword.secrets-manager_full}}| Change management, Disaster recovery, Security compliance | No | Both |  Washington DC (us-east)  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an NGDC MZR service dependency information - Medium dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an NGDC MZR service dependency information - Medium dependencies" caption-side="top"}
 {: tab-title="Medium dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-NGDC-MZR"}
 {: class="comparison-tab-table"}
@@ -190,7 +188,7 @@ The following dependencies apply to the following deployment locations: Montreal
 | {{site.data.keyword.appconfig_full}}| Operations | No | Both |  Same region  |
 | {{site.data.keyword.atracker_full}}| Security compliance | No | Both |  Washington DC (us-east)  |
 {: row-headers}
-{: caption="IBM Cloud Kubernetes Service and Red Hat OpenShift on IBM Cloud - Data and Control plane deployment for an NGDC MZR service dependency information - Minimal dependencies" caption-side="top"}
+{: caption="IBM Cloud Kubernetes Service - Data and Control plane deployment for an NGDC MZR service dependency information - Minimal dependencies" caption-side="top"}
 {: tab-title="Minimal dependencies"}
 {: tab-group="service-dependency-data-for-containers-kubernetes-Data-and-Control-plane-deployment-for-an-NGDC-MZR"}
 {: class="comparison-tab-table"}

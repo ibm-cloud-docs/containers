@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-12-15"
+lastupdated: "2026-12-17"
 
 
 keywords: trusted profiles, containers, block storage, containers
@@ -45,7 +45,6 @@ A minimum set of access policies are required for a trusted profile to be used f
 Create a trust relationship with the following configuration. These permissions are required for VPC clusters.
 - Compute service type (found under the **Compute resource** tab in the UI):
     - `Kubernetes`
-    - `Red Hat OpenShift`
 - Trusted namespace: `kube-system`.
 
 Create access policies with the permissions in the following table.
@@ -67,29 +66,12 @@ Additionally, if you plan to use **Classic infrastructure**, you must enable the
 
 A minimum set of access policies are required for a trusted profile to be used for the following components.
 
-### Advanced Cluster Management (ACM)
-{: #tp-minreqs-acm}
-
-Create a trust relationship with the following configuration.
-- Compute service type (found under the **Compute resource** tab in the UI):
-    - `Red Hat OpenShift`
-- Select **All service resources**.
-- Trusted namespace: `kube-system`.
-
-Create access policies with the permissions in the following table.
-
-| Service name | Required permission | Description |
-| ------------ | ------------------- | ----------- |
-| Kubernetes service | **Reader, Viewer, Operator, Editor** | Enables the hub cluster to interact with managed clusters. |
-{: caption="Minimum permissions for ACM" caption-side="bottom"}
-
 ### Classic block storage
 {: #tp-minreqs-classic-block}
 
 Create a trust relationship with the following configuration.
 - Compute service type (found under the **Compute resource** tab in the UI):
     - `Kubernetes`
-    - `Red Hat OpenShift`
 - Trusted namespace: `kube-system`.
 
 Add the permissions in the following table. To enable these permissions, you must use the UI. Navigate to the [Trusted profile dashboard](https://cloud.ibm.com/iam/trusted-profiles){: external} in the UI and select the relevant trusted profile. Click **Classic infrastructure**, then expand the options to find the permissions.
@@ -106,7 +88,6 @@ Add the permissions in the following table. To enable these permissions, you mus
 Create a trust relationship with the following configuration.
 - Compute service type (found under the **Compute resource** tab in the UI):
     - `Kubernetes`
-    - `Red Hat OpenShift`
 - Trusted namespace: `kube-system`.
 
 Add the permissions in the following table. To enable these permissions, you must use the UI. Navigate to the [Trusted profile dashboard](https://cloud.ibm.com/iam/trusted-profiles){: external} in the UI and select the relevant trusted profile. Click **Classic infrastructure**, then expand the options to find the permissions.
@@ -123,7 +104,6 @@ Add the permissions in the following table. To enable these permissions, you mus
 Create a trust relationship with the following configuration.
 - Compute service type (found under the **Compute resource** tab in the UI):
     - `Kubernetes`
-    - `Red Hat OpenShift`
 - Trusted namespace: `kube-system`.
 
 Create access policies with the permissions in the following table.
@@ -139,7 +119,6 @@ Create access policies with the permissions in the following table.
 Create a trust relationship with the following configuration.
 - Compute service type (found under the **Compute resource** tab in the UI):
     - `Kubernetes`
-    - `Red Hat OpenShift`
 - Trusted namespace: `kube-system`.
 
 Create access policies with the permissions in the following table.
@@ -151,32 +130,12 @@ Create access policies with the permissions in the following table.
 | Resource group | **Viewer** | Specify the resource group where the trusted profile is applied. For operations across multiple resource groups, you must specify all relevant resource groups. |
 {: caption="Minimum permissions for Object storage" caption-side="bottom"}
 
-### ODF billing agent
-{: #tp-minreqs-odf-billing}
-
-Create a trust relationship with the following configuration.
-- Compute service type (found under the **Compute resource** tab in the UI):
-    - `Kubernetes`
-    - `Red Hat OpenShift`
-- Trusted namespace: `kube-system`.
-
-Create access policies with the permissions in the following table.
-
-| Service name | Required permission | Description |
-| ------------ | ------------------- | ----------- |
-| Billing | **Editor** | Allows viewing and managing billing data such as usage, cost, and reports. Useful for automated cost tracking or budget-aware operations. |
-| Kubernetes service | **Editor** | Enables Kubernetes clusters to interact with block storage. |
-| VPC Infrastructure service | **Editor, Writer** | Allows provisioning and management of storage resources. |
-| Resource group | **Viewer** | Specify the resource group where the trusted profile is applied. For operations across multiple resource groups, you must specify all relevant resource groups. |
-{: caption="Minimum permissions for ODF billing agent" caption-side="bottom"}
-
 ### VPC block storage
 {: #tp-minreqs-vpc-block}
 
 Create a trust relationship with the following configuration.
 - Compute service type (found under the **Compute resource** tab in the UI):
     - `Kubernetes`
-    - `Red Hat OpenShift`
 - Trusted namespace: `kube-system`.
 
 Create access policies with the permissions in the following table.
@@ -194,7 +153,6 @@ Create access policies with the permissions in the following table.
 Create a trust relationship with the following configuration.
 - Compute service type (found under the **Compute resource** tab in the UI):
     - `Kubernetes`
-    - `Red Hat OpenShift`
 - Trusted namespace: `kube-system`.
 
 Create access policies with the permissions in the following table.
@@ -626,7 +584,7 @@ Irreversible transition to trusted profile
 :   After a trusted profile is configured at the cluster or resource group level, reverting to using an API key is not supported. Follow the steps carefully to ensure that the trusted profile is configured correctly.
 
 Verification scope is limited to the `kube-system` namespace
-:   Trusted profile trust validation is currently limited to the `kube-system` namespace for Kubernetes and Red Hat OpenShift clusters. Users experimenting with other trusted profile features or configurations outside this scope might encounter issues.
+:   Trusted profile trust validation is currently limited to the `kube-system` namespace for Kubernetes clusters. Users experimenting with other trusted profile features or configurations outside this scope might encounter issues.
 
 User tags for VPC Block Storage volumes
 :   Due to a known issue, updates to user tags on VPC Block Storage volumes might not be displayed when a trusted profile is implemented.

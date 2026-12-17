@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-11"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, infrastructure, rbac, policy, http2, quota, limitations, caveats, app protocol, application protocol
@@ -54,12 +54,9 @@ To view quota limits on cluster-related resources in your {{site.data.keyword.cl
 | Trusted profiles | After a [trusted profile](/docs/containers?topic=containers-trusted-profile) is configured for your cluster or resource group, reverting to using an API key is not supported. Trusted profile verification scope is currently limited to the `kube-system` namespace. |
 | Worker node quota | A maximum 500 worker nodes for any accounts created before 01 January 2024. For accounts created on or after that date, the maximum quota is 200 after a period of lower quotas. Quotas apply per cluster [infrastructure provider](/docs/containers?topic=containers-overview#what-compute-infra-is-offered). If you need more of the resource, [contact IBM Support](/docs/support?topic=support-using-avatar). In the support case, include the new quota limit for the region and infrastructure provider that you want.. To list quotas run, `ibmcloud ks quota ls`. |
 | Worker pool size | You must always have a minimum of 1 node in your cluster. Because of the worker node quota, you are limited in the number of worker pools per cluster and number of worker nodes per worker pool. For example, with the default worker node quota of 500 per region, you might have up to 500 worker pools of 1 worker node each in a region with only 1 cluster. Or, you might have 1 worker pool with up to 500 worker nodes in a region with only 1 cluster. |
-| Red Hat Enterprise Linux CoreOS worker nodes | The maximum amount of zones added to a cluster is 12. For example, 3 RHCOS worker pools with 3 zones each will account for 9/12 of the quota for that cluster. |
 | Number of worker nodes | Clusters can have a maximum of 500 worker nodes. |
 | Resource groups | A cluster can be created in only one resource group that you can't change afterward. If you create a cluster in the wrong resource group, you must delete the cluster and re-create it in the correct resource group. Furthermore, if you need to use the `ibmcloud ks cluster service bind` command to [integrate with an {{site.data.keyword.cloud_notm}} service](/docs/containers?topic=containers-service-binding#bind-services), that service must be in the same resource group as the cluster. Services that don't use resource groups like {{site.data.keyword.registrylong_notm}} or that don't need service binding like {{site.data.keyword.logs_full_notm}} work even if the cluster is in a different resource group. |
 {: caption="{{site.data.keyword.containerlong_notm}} limitations"}
-
-
 
 
 
@@ -169,7 +166,7 @@ Keep in mind that the [service](#tech_limits) limitations also apply.
 
 | Category | Description |
 | -------- | ----------- |
-| {{site.data.keyword.block_storage_is_short}} cluster add-on | The {{site.data.keyword.block_storage_is_short}} cluster add-on is enabled by default on VPC clusters. However, the add-on is not currently supported for clusters with `UBUNTU_18_S390X` worker nodes. When you create a VPC cluster with `UBUNTU_18_S390X` worker nodes, the add-on pods will remain in a `Pending` state. You can disable the add-on by running the `ibmcloud ks cluster addon disable` command. | 
+| {{site.data.keyword.block_storage_is_short}} cluster add-on | The {{site.data.keyword.block_storage_is_short}} cluster add-on is enabled by default on VPC clusters. However, the add-on is not currently supported for clusters with `UBUNTU_18_S390X` worker nodes. When you create a VPC cluster with `UBUNTU_18_S390X` worker nodes, the add-on pods will remain in a `Pending` state. You can disable the add-on by running the `ibmcloud ks cluster addon disable` command. |
 | Storage class for profile sizes | For more information, see [available volume profiles](/docs/vpc?topic=vpc-block-storage-profiles). |
 | Supported types | You can set up {{site.data.keyword.block_storage_is_short}}, [File Storage for VPC](/docs/containers?topic=containers-storage-file-vpc-install), {{site.data.keyword.cos_full_notm}} and {{site.data.keyword.databases-for}} only. \n - [{{site.data.keyword.block_storage_is_short}}](/docs/containers?topic=containers-vpc-block) is available as a cluster add-on. Make sure to [attach a public gateway to all the VPC subnets](/docs/vpc?topic=vpc-creating-vpc-resources-with-cli-and-api&interface=cli#attach-public-gateway-cli) that the cluster uses so that you can provision {{site.data.keyword.block_storage_is_short}}. \n - [{{site.data.keyword.cos_full_notm}}](/docs/containers?topic=containers-storage-cos-install-addon) is available as a cluster add-on, which is the recommended option. The legacy [Helm chart](/docs/containers?topic=containers-storage_cos_install) is also available.  |
 | Volume attachments | See [Volume attachment limits](/docs/vpc?topic=vpc-attaching-block-storage#vol-attach-limits).|

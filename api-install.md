@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-17"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, kubernetes, ic, ks, kubectl, api
@@ -21,7 +21,7 @@ subcollection: containers
 # Setting up the API
 {: #cs_api_install}
 
-You can use the {{site.data.keyword.containerlong}} API to create and manage your community Kubernetes or {{site.data.keyword.redhat_openshift_notm}} clusters. To use the CLI, see [Setting up the CLI](/docs/containers?topic=containers-cli-install).
+You can use the {{site.data.keyword.containerlong}} API to create and manage your community Kubernetes clusters. To use the CLI, see [Setting up the CLI](/docs/containers?topic=containers-cli-install).
 {: shortdesc}
 
 ## About the API
@@ -48,9 +48,8 @@ API architectural style
 :    v2 API: Remote procedure calls (RPC) that focus on actions through only `GET` and `POST` HTTP methods.
 
 Supported container platforms
-:    v1 API: Use the {{site.data.keyword.containerlong_notm}} API to manage your {{site.data.keyword.cloud_notm}} infrastructure resources, such as worker nodes, for **both community Kubernetes and {{site.data.keyword.redhat_openshift_notm}} clusters**.
-:    v2 API: Use the {{site.data.keyword.containerlong_notm}} `v2` API to manage your {{site.data.keyword.cloud_notm}} infrastructure resources, such as worker nodes, for **both community Kubernetes and {{site.data.keyword.redhat_openshift_notm}} VPC clusters**.
-
+:    v1 API: Use the {{site.data.keyword.containerlong_notm}} API to manage your {{site.data.keyword.cloud_notm}} infrastructure resources, such as worker nodes, for **community Kubernetes clusters**.
+:    v2 API: Use the {{site.data.keyword.containerlong_notm}} `v2` API to manage your {{site.data.keyword.cloud_notm}} infrastructure resources, such as worker nodes, for **community Kubernetes VPC clusters**.
   
 Kubernetes API
 :    v1 API: To use the Kubernetes API to manage Kubernetes resources within the cluster, such as pods or namespaces, see [Working with your cluster by using the Kubernetes API](#kube_api).
@@ -245,8 +244,6 @@ Federated ID
 When you use the API for automation, be sure to rely on the responses from the API, not files within those responses. For example, the Kubernetes configuration file for your cluster context is subject to change, so don't build automation based on specific contents of this file when you use the `GET /v1/clusters/{idOrName}/config` call.
 {: note}
 
-
-
 ## Working with your cluster by using the Kubernetes API
 {: #kube_api}
 
@@ -397,8 +394,6 @@ The following instructions require public network access in your cluster to conn
     {: screen}
 
 7. Review the [Kubernetes API documentation](https://kubernetes.io/docs/reference/kubernetes-api/){: external} to find a list of supported APIs for the latest Kubernetes version. Make sure to use the API documentation that matches the Kubernetes version of your cluster. If you don't use the latest Kubernetes version, append your version at the end of the URL. For example, to access the API documentation for version 1.32, add `v1.32`.
-
-
 
 ## Refreshing IAM access tokens with the API
 {: #cs_api_refresh}

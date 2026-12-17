@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-07-27"
+lastupdated: "2026-12-17"
 
 
 keywords: key protect, hpcs, kms, migrate, block storage, vpc, csi driver, encryption, crk
@@ -24,7 +24,7 @@ Migrate your Hyper Protect Crypto Services (HPCS) encryption for VPC Block Stora
 ## Before you begin
 {: #hpcs-kms-block-before}
 
-If you have not already done so, review the information in the [migration overview](/docs/openshift?topic=openshift-migrate_hpcs_kp) to determine if you need to migrate your VPC Block storage volumes to use Key Protect instead of HPCS.
+If you have not already done so, review the information in the [migration overview](/docs/containers?topic=containers-migrate_hpcs_kp) to determine if you need to migrate your VPC Block storage volumes to use Key Protect instead of HPCS.
 
 ## Prerequisites for migration
 {: #hpcs-kms-block-prereqs}
@@ -42,7 +42,7 @@ Complete these steps before you begin the migration.
 
 3. Ensure VPC Block Storage has read access to the Key Protect instance. You might need to [assign access by using IAM](/docs/iam?topic=iam-serviceauth). This access can be cross-account and must be configured correctly before proceeding.
 
-4. If you have not done so, [download the migration tools](/docs/openshift?topic=openshift-migrate_hpcs_kp#request) found in the migration overview.
+4. If you have not done so, [download the migration tools](/docs/containers?topic=containers-migrate_hpcs_kp#request) found in the migration overview.
 
 ## Migration steps
 {: #hpcs-kms-block-steps}

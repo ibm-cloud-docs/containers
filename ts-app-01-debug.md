@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-04-29"
+lastupdated: "2026-12-17"
 
 keywords: kubernetes, containers
 
@@ -24,8 +24,6 @@ Review the options that you have to debug your app deployments and find the root
 {: shortdesc}
 
 Before you begin, ensure you have the [**Writer** or **Manager** {{site.data.keyword.cloud_notm}} IAM service access role](/docs/containers?topic=containers-iam-platform-access-roles) for the namespace where your app is deployed.
-
-
 
 1. Look for abnormalities in the service or deployment resources by running the `describe` command.
     ```sh
