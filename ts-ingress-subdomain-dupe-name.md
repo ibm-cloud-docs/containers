@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-08-03"
+lastupdated: "2026-12-17"
 
 
 keywords: kubernetes, help, network, connectivity
@@ -23,7 +23,7 @@ content-type: troubleshoot
 {: #cs_rate_limit}
 {: support}
 
-[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf} 
+[Virtual Private Cloud]{: tag-vpc} [Classic infrastructure]{: tag-classic-inf}
 
 
 Troubleshoot a missing Ingress subdomain after repeatedly creating and deleting clusters with the same or similar names.
