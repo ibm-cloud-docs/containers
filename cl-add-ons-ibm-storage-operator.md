@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-28"
 
 
 keywords: change log, version history, IBM Storage Operator
@@ -35,6 +35,7 @@ ibmcloud ks cluster addon versions
 {: pre}
 
 
+
 ## Supported versions
 {: #cl-add-ons-ibm-storage-operator-supported-versions}
 
@@ -53,6 +54,14 @@ Review the version history for IBM Storage Operator.
 {: #cl-add-ons-ibm-storage-operator-1.0}
 
 
+### 22 December 2026, Version 1.0 - v1.0.74_389901937
+{: #cl-add-ons-ibm-storage-operator-v1074_389901937}
+
+[Default version]{: tag-green}
+
+- Resolves the following CVEs: [CVE-2026-82049](https://nvd.nist.gov/vuln/detail/cve-2026-82049){: external}, [CVE-2026-121482](https://nvd.nist.gov/vuln/detail/cve-2026-121482){: external}, [CVE-2026-136270](https://nvd.nist.gov/vuln/detail/cve-2026-136270){: external}, [CVE-2026-124851](https://nvd.nist.gov/vuln/detail/cve-2026-124851){: external}, [CVE-2026-95691](https://nvd.nist.gov/vuln/detail/cve-2026-95691){: external}, [CVE-2026-35190](https://nvd.nist.gov/vuln/detail/cve-2026-35190){: external}, [CVE-2026-95692](https://nvd.nist.gov/vuln/detail/cve-2026-95692){: external}, [CVE-2026-107493](https://nvd.nist.gov/vuln/detail/cve-2026-107493){: external}, [CVE-2026-107496](https://nvd.nist.gov/vuln/detail/cve-2026-107496){: external}, [CVE-2026-116566](https://nvd.nist.gov/vuln/detail/cve-2026-116566){: external}, [CVE-2026-88823](https://nvd.nist.gov/vuln/detail/cve-2026-88823){: external}, [CVE-2026-88822](https://nvd.nist.gov/vuln/detail/cve-2026-88822){: external}, [CVE-2026-95690](https://nvd.nist.gov/vuln/detail/cve-2026-95690){: external}, [CVE-2026-84243](https://nvd.nist.gov/vuln/detail/cve-2026-84243){: external}, [CVE-2026-84785](https://nvd.nist.gov/vuln/detail/cve-2026-84785){: external}, [CVE-2026-124709](https://nvd.nist.gov/vuln/detail/cve-2026-124709){: external}, [CVE-2026-84786](https://nvd.nist.gov/vuln/detail/cve-2026-84786){: external}, and [CVE-2026-107494](https://nvd.nist.gov/vuln/detail/cve-2026-107494){: external}.
+
+
 ### 12 December 2026, Version 1.0 - v1.0.72_388064304
 {: #cl-add-ons-ibm-storage-operator-v1072_388064304}
 
@@ -67,7 +76,7 @@ Review the version history for IBM Storage Operator.
 [Default version]{: tag-green}
 
 - Resolves the following CVEs: [CVE-2026-8932](https://nvd.nist.gov/vuln/detail/cve-2026-8932){: external}.
-- Added VolumeAttributesClass support with default throughput (ibmc-vpc-file-1024-throughput-vac) and IOPS (ibmc-vpc-file-2000-iops-vac) classes for Kubernetes ≥ 1.34.
+- Added VolumeAttributesClass support with default throughput (ibmc-vpc-file-1024-throughput-vac) and IOPS (ibmc-vpc-file-2000-iops-vac) classes for Kubernetes ≥ 1.34 and OpenShift ≥ 4.21.
 
 
 ### 09 November 2026, Version 1.0 - v1.0.69_383028708
