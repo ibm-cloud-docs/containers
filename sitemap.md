@@ -522,8 +522,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * VPC File CSI Driver cluster add-on patch updates.
 
-        * ACM cluster add-on patch updates.
-
     * [21 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec2126)
 
         * VPC Block CSI Driver cluster add-on patch updates.
