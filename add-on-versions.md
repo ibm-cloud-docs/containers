@@ -68,9 +68,3 @@ VPC Block CSI Driver `5.2`
 
 VPC File CSI Driver `2.0`
 :   Supported Kubernetes versions: `>=1.29.0 <1.38.0`
-
-csutil `1.0.0`
-:   Supported Kubernetes versions: `>=1.20.0 <1.38.0`
-
-csutil-experimental `1.0.0`
-:   Supported Kubernetes versions: `>=1.20.0 <1.38.0`
