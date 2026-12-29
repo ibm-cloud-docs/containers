@@ -116,11 +116,11 @@ keyword:
   openshift_default_unsupported_certainty: tentative
   openshift_default_unsupported_date: ''
   openshift_default_version: '4.21'
-  openshift_latest_deprecated: ''
+  openshift_latest_deprecated: null
   openshift_latest_docs: /docs/openshift?topic=openshift-openshift_changelog_422
-  openshift_latest_release_date: ''
+  openshift_latest_release_date: null
   openshift_latest_unsupported_certainty: tentative
-  openshift_latest_unsupported_date: ''
+  openshift_latest_unsupported_date: null
   openshift_latest_version: '4.22'
   satellite_418_RHEL_9_unsupported_date: ''
   satellite_418_deprecated: ''
@@ -164,9 +164,9 @@ keyword:
   satellite_default_unsupported_certainty: tentative
   satellite_default_unsupported_date: ''
   satellite_default_version: '4.21'
-  satellite_latest_deprecated: ''
+  satellite_latest_deprecated: null
   satellite_latest_docs: /docs/openshift?topic=openshift-openshift_changelog_422
-  satellite_latest_release_date: ''
+  satellite_latest_release_date: null
   satellite_latest_unsupported_certainty: tentative
-  satellite_latest_unsupported_date: ''
+  satellite_latest_unsupported_date: null
   satellite_latest_version: '4.22'

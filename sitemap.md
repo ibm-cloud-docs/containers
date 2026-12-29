@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-28"
+lastupdated: "2026-12-29"
 
 
 keywords: containers
@@ -516,21 +516,13 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
 
-    * [28 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec2826)
-
-        * Add-on ACM version `2.16.0` is available.
-
-        * Add-on ACM version `2.17.0` is available.
-
-        * Add-on Image Key Synchronizer version `1.0.0` is available.
-
-        * Add-on OpenShift AI add-on updates are available.
-
     * [22 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec2226)
 
         * IBM Storage Operator cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
+
+        * ACM cluster add-on patch updates.
 
     * [21 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec2126)
 
@@ -5596,7 +5588,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [CLI reference](/docs/containers?topic=containers-storage-cos-flex-to-csi#cos-flex-to-csi-cli-reference)
 
-* [Self-upgrade](/docs/containers?topic=containers-storage-cos-flex-to-csi#cos-flex-to-csi-upgrade)
+* [Version check and self-upgrade](/docs/containers?topic=containers-storage-cos-flex-to-csi#cos-flex-to-csi-upgrade)
 
 * [Troubleshooting](/docs/containers?topic=containers-storage-cos-flex-to-csi#cos-flex-to-csi-troubleshooting)
 

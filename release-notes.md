@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-28"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, release notes, containers, {{site.data.keyword.containerlong_notm}}, documentation changes, monthly release notes, changelog, what's new
@@ -29,25 +29,6 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 ## December 2026
 {: #containers-dec26}
 
-### 28 December 2026
-{: #containers-dec2826}
-{: release-note}
-
-Add-on ACM version `2.16.0` is available.
-:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
-
-Add-on ACM version `2.17.0` is available.
-:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
-
-Add-on Image Key Synchronizer version `1.0.0` is available.
-:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
-
-Add-on OpenShift AI add-on updates are available.
-:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
-
-
-
-
 ### 22 December 2026
 {: #containers-dec2226}
 {: release-note}
@@ -57,6 +38,10 @@ IBM Storage Operator cluster add-on patch updates.
 
 VPC File CSI Driver cluster add-on patch updates.
 :   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver).
+{: release-note}
+
+ACM cluster add-on patch updates.
+:   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-acm).
 
 ### 21 December 2026
 {: #containers-dec2126}
