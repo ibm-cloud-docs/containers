@@ -107,7 +107,7 @@ CLI version 1.0.907 is available.
 {: release-note}
 
 Add-on Istio version `1.32` is available.
-:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
+:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons-istio).
 
 ### 3 December 2026
 {: #containers-dec0326}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes
@@ -153,13 +153,13 @@ Create an {{site.data.keyword.containerlong_notm}} cluster in your {{site.data.k
 Create a Kubernetes deployment to deploy a single app instance as a pod to your worker node in your VPC cluster.
 {: shortdesc}
 
-1. Clone the source code for the [Hello world app](https://github.com/IBM/container-service-getting-started-wt){: external} to your user home directory. The repository contains different versions of a similar app in folders that each start with `Lab`. Each version contains the following files:
+1. Clone the source code for the [Hello world app](https://github.com/IBM-Labs/container-service-getting-started-wt){: external} to your user home directory. The repository contains different versions of a similar app in folders that each start with `Lab`. Each version contains the following files:
     * `Dockerfile`: The build definitions for the image.
     * `app.js`: The Hello world app.
     * `package.json`: Metadata about the app.
 
     ```sh
-    git clone https://github.com/IBM/container-service-getting-started-wt.git
+    git clone https://github.com/IBM-Labs/container-service-getting-started-wt.git
     ```
     {: pre}
 

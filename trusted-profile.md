@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2025, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: trusted profiles, containers, block storage, containers
@@ -491,7 +491,7 @@ You can select or create a trusted profile when you create a cluster, or configu
 
 **Setting a trusted profile during cluster creation (Day 0)**:
 
-1. In the {{site.data.keyword.cloud_notm}} console, navigate to the [cluster create page](https://cloud.ibm.com/kubernetes/catalog/create).
+1. In the {{site.data.keyword.cloud_notm}} console, navigate to the [cluster create page](https://cloud.ibm.com/containers/cluster-management/catalog/create).
 2. Configure your cluster infrastructure, location, and worker pool settings.
 3. In the **Cluster details** section, locate the **Trusted profile** field.
 4. Select an existing trusted profile from the dropdown list. If a default trusted profile exists for the selected resource group, it is automatically pre-populated. You can also select another available trusted profile in the resource group.

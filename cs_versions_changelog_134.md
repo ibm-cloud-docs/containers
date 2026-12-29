@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, 1.34
@@ -86,7 +86,7 @@ Cluster health image v1.6.23
 
 
 etcd v3.5.35
-:   See the [etcd release notes](https://github.com/coreos/etcd/releases/v3.5.35){: external}.
+:   See the [etcd release notes](https://github.com/etcd-io/etcd/releases/v3.5.35){: external}.
 
 
 IBM Cloud Block Storage driver and plug-in v2.5.30
@@ -192,7 +192,7 @@ The following list shows the components that are in the master fix pack 1.34.12_
 {: shortdesc}
 
 etcd v3.5.34
-:   See the [etcd release notes](https://github.com/coreos/etcd/releases/v3.5.34){: external}.
+:   See the [etcd release notes](https://github.com/etcd-io/etcd/releases/v3.5.34){: external}.
 
 
 IBM Cloud Controller Manager v1.34.12-2
@@ -334,7 +334,7 @@ Cluster health image v1.6.21
 
 
 etcd v3.5.34
-:   See the [etcd release notes](https://github.com/coreos/etcd/releases/v3.5.34){: external}.
+:   See the [etcd release notes](https://github.com/etcd-io/etcd/releases/v3.5.34){: external}.
 
 
 IBM Cloud Block Storage driver and plug-in v2.5.28
@@ -1381,3 +1381,4 @@ HAProxy fbe9b8146f23bbd12b2566a79fa897d5981e7273
 
 GPU Device Plug-in and Installer 1e3d028d8b22980ae70339db3b7f41575fe5ee5f
 :   Resolves the following CVEs: [CVE-2025-5318](https://nvd.nist.gov/vuln/detail/cve-2025-5318){: external}.
+025-5318){: external}.

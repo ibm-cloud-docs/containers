@@ -3,7 +3,7 @@
 copyright:
   years: 2026, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, 1.37, kubernetes 1.37, worker node updates, patch updates, release notes
@@ -88,7 +88,7 @@ CoreDNS v1.14.7
 
 
 etcd v3.6.16
-:   See the [etcd release notes](https://github.com/coreos/etcd/releases/v3.6.16){: external}.
+:   See the [etcd release notes](https://github.com/etcd-io/etcd/releases/v3.6.16){: external}.
 
 
 IBM Cloud Block Storage driver and plug-in v2.5.30

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-09-18"
+lastupdated: "2026-12-29"
 
 keywords: kubernetes, nginx, ingress controller
 
@@ -825,7 +825,7 @@ By default, the source IP addresses of client requests are not preserved by the 
 ### Enabling the PROXY protocol in VPC clusters
 {: #preserve_source_ip_vpc}
 
-To preserve the source IP address of the client request in a VPC cluster, you can enable the [NGINX PROXY protocol](https://docs.nginx.com/nginx/admin-guide/load-balancer/using-proxy-protocol/){: external} for all load balancers that expose Ingress ALBs in your cluster.
+To preserve the source IP address of the client request in a VPC cluster, you can enable the [NGINX PROXY protocol](https://docs.f5.com/nginx/admin-guide/load-balancer/using-proxy-protocol/){: external} for all load balancers that expose Ingress ALBs in your cluster.
 {: shortdesc}
 
 1. **Optional** Complete the following steps if you are using {{site.data.keyword.cis_short}}. 

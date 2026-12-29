@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: containers, kubernetes, affinity, taint, edge node, edge
@@ -15,7 +15,7 @@ subcollection: containers
 {{site.data.keyword.attribute-definition-list}}
 
 # Isolating Ingress resources to edge worker nodes
-{: #edge}
+{: #edge-traefik}
 
 If you want to schedule ALB pods to edge worker nodes, you must create or use an existing worker pool that has at least two edge worker nodes per zone. This ensures that edge nodes are always present for the ALB pods to be scheduled on.
 {: shortdesc}
