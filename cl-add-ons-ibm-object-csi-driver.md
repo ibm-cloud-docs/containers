@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-28"
 
 
 keywords: change log, version history, IBM Object CSI Driver
@@ -33,6 +33,7 @@ To view a list of add-ons and the supported cluster versions, run the following 
 ibmcloud ks cluster addon versions
 ```
 {: pre}
+
 
 
 ## Supported versions

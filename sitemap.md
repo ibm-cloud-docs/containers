@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-28"
 
 
 keywords: containers
@@ -515,6 +515,26 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 [Release notes](/docs/containers?topic=containers-containers-relnotes#containers-relnotes)
 
 * [December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec26)
+
+    * [28 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec2826)
+
+        * Add-on ACM version `2.16.0` is available.
+
+        * Add-on ACM version `2.17.0` is available.
+
+        * Add-on Image Key Synchronizer version `1.0.0` is available.
+
+        * Add-on OpenShift AI add-on updates are available.
+
+    * [22 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec2226)
+
+        * IBM Storage Operator cluster add-on patch updates.
+
+        * VPC File CSI Driver cluster add-on patch updates.
+
+    * [21 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec2126)
+
+        * VPC Block CSI Driver cluster add-on patch updates.
 
     * [14 December 2026](/docs/containers?topic=containers-containers-relnotes#containers-dec1426)
 
@@ -1324,6 +1344,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * Ingress ALB cluster add-on patch updates.
 
+* [November 2025](/docs/containers?topic=containers-containers-relnotes#containers-nov25)
+
     * [18 November 2025](/docs/containers?topic=containers-containers-relnotes#containers-nov1825)
 
         * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
@@ -1353,6 +1375,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
         * {{site.data.keyword.block_storage_is_short}} cluster add-on patch updates.
 
         * VPC File CSI Driver cluster add-on patch updates.
+
+* [October 2025](/docs/containers?topic=containers-containers-relnotes#containers-oct25)
 
     * [28 October 2025](/docs/containers?topic=containers-containers-relnotes#containers-oct2825)
 
@@ -1538,6 +1562,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 
+* [June 2025](/docs/containers?topic=containers-containers-relnotes#containers-jun25)
+
     * [23 June 2025](/docs/containers?topic=containers-containers-relnotes#containers-june2325)
 
         * ALB OAuth Proxy cluster add-on patch updates.
@@ -1690,6 +1716,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
         * Istio add-on patch updates.
 
+* [February 2025](/docs/containers?topic=containers-containers-relnotes#containers-feb25)
+
     * [26 February 2025](/docs/containers?topic=containers-containers-relnotes#containers-26february25)
 
         * Ingress ALB cluster add-on patch updates.
@@ -1787,6 +1815,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
         * Istio add-on patch updates.
 
         * Ingress ALB cluster add-on patch updates.
+
+* [November 2024](/docs/containers?topic=containers-containers-relnotes#containers-nov24)
 
     * [21 November 2024](/docs/containers?topic=containers-containers-relnotes#containers-nov2124)
 
@@ -1931,6 +1961,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
         * CLI version `1.0.657` is available.
 
         * {{site.data.keyword.containerlong_notm}} worker node fix packs.
+
+* [August 2024](/docs/containers?topic=containers-containers-relnotes#containers-aug24)
 
     * [29 August 2024](/docs/containers?topic=containers-containers-relnotes#containers-aug2924)
 
@@ -6665,6 +6697,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Cluster commands](/docs/containers?topic=containers-kubernetes-service-cli#cluster-cli)
 
+    * [`ibmcloud ks cluster addon disable acm`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-acm-cli)
+
     * [`ibmcloud ks cluster addon disable alb-oauth-proxy`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-alb-oauth-proxy-cli)
 
     * [`ibmcloud ks cluster addon disable cluster-autoscaler`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-cluster-autoscaler-cli)
@@ -6675,7 +6709,11 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon disable help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-help-cli)
 
+    * [`ibmcloud ks cluster addon disable hpcs-router`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-hpcs-router-cli)
+
     * [`ibmcloud ks cluster addon disable ibm-storage-operator`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-ibm-storage-operator-cli)
+
+    * [`ibmcloud ks cluster addon disable image-key-synchronizer`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-image-key-synchronizer-cli)
 
     * [`ibmcloud ks cluster addon disable istio`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-istio-cli)
 
@@ -6687,9 +6725,13 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon disable kube-terminal`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-kube-terminal-cli)
 
+    * [`ibmcloud ks cluster addon disable openshift-data-foundation`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-openshift-data-foundation-cli)
+
     * [`ibmcloud ks cluster addon disable static-route`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-static-route-cli)
 
     * [`ibmcloud ks cluster addon disable vpc-block-csi-driver`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-disable-vpc-block-csi-driver-cli)
+
+    * [`ibmcloud ks cluster addon enable acm`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-acm-cli)
 
     * [`ibmcloud ks cluster addon enable alb-oauth-proxy`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-alb-oauth-proxy-cli)
 
@@ -6701,13 +6743,19 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon enable help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-help-cli)
 
+    * [`ibmcloud ks cluster addon enable hpcs-router`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-hpcs-router-cli)
+
     * [`ibmcloud ks cluster addon enable ibm-storage-operator`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-ibm-storage-operator-cli)
+
+    * [`ibmcloud ks cluster addon enable image-key-synchronizer`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-image-key-synchronizer-cli)
 
     * [`ibmcloud ks cluster addon enable istio`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-istio-cli)
 
     * [`ibmcloud ks cluster addon enable istio-extras`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-istio-extras-cli)
 
     * [`ibmcloud ks cluster addon enable istio-sample-bookinfo`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-istio-sample-bookinfo-cli)
+
+    * [`ibmcloud ks cluster addon enable openshift-data-foundation`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-openshift-data-foundation-cli)
 
     * [`ibmcloud ks cluster addon enable static-route`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-enable-static-route-cli)
 
@@ -6721,6 +6769,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon options`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-options-cli)
 
+    * [`ibmcloud ks cluster addon update acm`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-acm-cli)
+
     * [`ibmcloud ks cluster addon update alb-oauth-proxy`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-alb-oauth-proxy-cli)
 
     * [`ibmcloud ks cluster addon update cluster-autoscaler`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-cluster-autoscaler-cli)
@@ -6731,7 +6781,11 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks cluster addon update help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-help-cli)
 
+    * [`ibmcloud ks cluster addon update hpcs-router`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-hpcs-router-cli)
+
     * [`ibmcloud ks cluster addon update ibm-storage-operator`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-ibm-storage-operator-cli)
+
+    * [`ibmcloud ks cluster addon update image-key-synchronizer`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-image-key-synchronizer-cli)
 
     * [`ibmcloud ks cluster addon update istio`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-istio-cli)
 
@@ -6742,6 +6796,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [`ibmcloud ks cluster addon update knative`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-knative-cli)
 
     * [`ibmcloud ks cluster addon update kube-terminal`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-kube-terminal-cli)
+
+    * [`ibmcloud ks cluster addon update openshift-data-foundation`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-openshift-data-foundation-cli)
 
     * [`ibmcloud ks cluster addon update static-route`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-addon-update-static-route-cli)
 
@@ -6790,6 +6846,12 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [`ibmcloud ks cluster master audit-webhook set`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-audit-webhook-set-cli)
 
     * [`ibmcloud ks cluster master audit-webhook unset`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-audit-webhook-unset-cli)
+
+    * [`ibmcloud ks cluster master console-oauth-access get`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-console-oauth-access-get-cli)
+
+    * [`ibmcloud ks cluster master console-oauth-access help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-console-oauth-access-help-cli)
+
+    * [`ibmcloud ks cluster master console-oauth-access set`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-console-oauth-access-set-cli)
 
     * [`ibmcloud ks cluster master help`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-help-cli)
 
@@ -8009,6 +8071,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.0](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-1.0)
 
+    * [22 December 2026, Version 1.0 - v1.0.74_389901937](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1074_389901937)
+
     * [12 December 2026, Version 1.0 - v1.0.72_388064304](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1072_388064304)
 
     * [01 December 2026, Version 1.0 - v1.0.71_386093802](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator#cl-add-ons-ibm-storage-operator-v1071_386093802)
@@ -8097,6 +8161,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 5.2](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-5.2)
 
+    * [21 December 2026, Version 5.2 - v5.2.66_389482961](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5266_389482961)
+
     * [23 October 2026, Version 5.2 - v5.2.65_379715753](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5265_379715753)
 
     * [12 October 2026, Version 5.2 - v5.2.64_375350429](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5264_375350429)
@@ -8156,6 +8222,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [17 February 2025, Version 5.2 - 5.2.31_687](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-5231_687)
 
 * [Version 5.1](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-5.1)
+
+    * [21 December 2026, Version 5.1 - v5.1.66_389509907](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5166_389509907)
 
     * [23 October 2026, Version 5.1 - v5.1.65_379715791](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5165_379715791)
 
@@ -8238,6 +8306,8 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 * [Supported versions](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-supported-versions)
 
 * [Version 2.0](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-2.0)
+
+    * [22 December 2026, Version 2.0 - v2.0.66_389889489](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2066_389889489)
 
     * [12 December 2026, Version 2.0 - v2.0.65_388064980](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver#cl-add-ons-vpc-file-csi-driver-v2065_388064980)
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-28"
 
 
 keywords: kubernetes, release notes, containers, {{site.data.keyword.containerlong_notm}}, documentation changes, monthly release notes, changelog, what's new
@@ -28,6 +28,42 @@ Looking for {{site.data.keyword.cloud_notm}} status, platform announcements, sec
 
 ## December 2026
 {: #containers-dec26}
+
+### 28 December 2026
+{: #containers-dec2826}
+{: release-note}
+
+Add-on ACM version `2.16.0` is available.
+:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
+
+Add-on ACM version `2.17.0` is available.
+:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
+
+Add-on Image Key Synchronizer version `1.0.0` is available.
+:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
+
+Add-on OpenShift AI add-on updates are available.
+:   For more information, see the [add-on change log](/docs/containers?topic=containers-cl-add-ons).
+
+
+
+
+### 22 December 2026
+{: #containers-dec2226}
+{: release-note}
+
+IBM Storage Operator cluster add-on patch updates.
+:   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-ibm-storage-operator).
+
+VPC File CSI Driver cluster add-on patch updates.
+:   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver).
+
+### 21 December 2026
+{: #containers-dec2126}
+{: release-note}
+
+VPC Block CSI Driver cluster add-on patch updates.
+:   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver).
 
 ### 14 December 2026
 {: #containers-dec1426}
@@ -768,7 +804,6 @@ CLI version 1.0.791 is available.
 :   [Version 1.35 change log](/docs/containers?topic=containers-changelog_135)
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
 
-
 ## June 2026
 {: #containers-jun26}
 
@@ -822,7 +857,6 @@ IBM Object CSI Driver cluster add-on patch updates.
 :   [Version 1.35 change log](/docs/containers?topic=containers-changelog_135)
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
 
-
 ### 17 June 2026
 {: #containers-jun1726}
 {: release-note}
@@ -875,7 +909,6 @@ VPC File CSI Driver cluster add-on patch updates.
 :   [Version 1.35 change log](/docs/containers?topic=containers-changelog_135)
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
 
-
 ### 01 June 2026
 {: #containers-jun0126}
 {: release-note}
@@ -918,7 +951,6 @@ Kubernetes version 1.32 is no longer supported.
 
 Version 1.35 is now the default version for {{site.data.keyword.containerlong_notm}}.
 :   For a complete list of available versions, see the [version information](/docs/containers?topic=containers-cs_versions).
-
 
 ### 25 May 2026
 {: #containers-may2526}
@@ -1290,9 +1322,6 @@ New! {{site.data.keyword.containerlong_notm}} version 1.35.
 ALB OAuth Proxy cluster add-on patch updates.
 :   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-alb-oauth-proxy).
 
-
-
-
 ### 02 March 2026
 {: #containers-mar0226}
 {: release-note}
@@ -1456,7 +1485,6 @@ VPC Block CSI Driver cluster add-on patch updates.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
 
-
 ### 14 January 2026
 {: #containers-jan1426}
 {: release-note}
@@ -1497,7 +1525,6 @@ Ingress ALB patch updates.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
 
-
 ### 16 December 2025
 {: #containers-dec1625}
 {: release-note}
@@ -1506,7 +1533,6 @@ Ingress ALB patch updates.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
 
-
 ### 12 December 2025
 {: #containers-dec1225}
 {: release-note}
@@ -1514,7 +1540,6 @@ Ingress ALB patch updates.
 {{site.data.keyword.containerlong_notm}} master fix packs.
 :   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
-
 
 ### 10 December 2025
 {: #containers-dec1025}
@@ -1551,7 +1576,6 @@ ALB OAuth Proxy cluster add-on patch updates.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   [Version 1.34 change log](/docs/containers?topic=containers-changelog_134)
 
-
 ### 02 December 2025
 {: #containers-dec0225}
 {: release-note}
@@ -1565,7 +1589,8 @@ Cluster autoscaler add-on patch updates for {{site.data.keyword.containerlong_no
 Ingress ALB cluster add-on patch updates.
 :   For more information, see the [change log](/docs/containers?topic=containers-cl-ingress-alb).
 
-
+## November 2025
+{: #containers-nov25}
 
 ### 18 November 2025
 {: #containers-nov1825}
@@ -1574,7 +1599,6 @@ Ingress ALB cluster add-on patch updates.
 {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   Version 1.33 change log
-
 
 ### 17 November 2025
 {: #containers-nov1725}
@@ -1601,7 +1625,6 @@ Ingress ALB cluster add-on patch updates.
 :   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
 :   Version 1.33 change log
 
-
 ### 12 November 2025
 {: #containers-nov1225}
 {: release-note}
@@ -1622,7 +1645,8 @@ CLI version `1.0.732` is available.
 VPC File CSI Driver cluster add-on patch updates.
 :   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-vpc-file-csi-driver).
 
-
+## October 2025
+{: #containers-oct25}
 
 ### 28 October 2025
 {: #containers-oct2825}
@@ -1664,7 +1688,6 @@ CLI version `1.0.727` is available.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   Version 1.33 change log
 
-
 ### 14 October 2025
 {: #containers-oct1425}
 {: release-note}
@@ -1686,7 +1709,6 @@ New! General availability of the {{site.data.keyword.cos_full_notm}} cluster add
 {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   Version 1.33 change log
-
 
 ### 07 October 2025
 {: #containers-oct0725}
@@ -1713,7 +1735,6 @@ Version 1.33 is now the default version for {{site.data.keyword.containerlong_no
 {{site.data.keyword.containerlong_notm}} master fix packs.
 :   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
 :   Version 1.33 change log
-
 
 ### 02 October 2025
 {: #containers-oct0225}
@@ -1747,7 +1768,6 @@ CLI version `1.0.718` is available.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   Version 1.33 change log
 
-
 ### 22 September 2025
 {: #containers-sep2225}
 {: release-note}
@@ -1776,7 +1796,6 @@ Ingress ALB cluster add-on patch updates.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   Version 1.33 change log
 
-
 ### 08 September 2025
 {: #containers-sep0825}
 {: release-note}
@@ -1803,7 +1822,6 @@ CLI version `1.0.717` is available.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 :   Version 1.33 change log
 
-
 ### 22 August 2025
 {: #containers-aug2225}
 {: release-note}
@@ -1817,7 +1835,6 @@ VPC File CSI Driver cluster add-on patch updates.
 {{site.data.keyword.containerlong_notm}} master fix packs.
 :   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
 :   Version 1.33 change log
-
 
 ### 20 August 2025
 {: #containers-aug2025}
@@ -1900,7 +1917,6 @@ New! {{site.data.keyword.containerlong_notm}} version 1.33.
 {{site.data.keyword.containerlong_notm}} worker node fix packs are available.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 
-
 ### 25 July 2025
 {: #containers-25july25}
 {: release-note}
@@ -1966,6 +1982,9 @@ VPC Block CSI Driver cluster add-on patch updates.
 :   Worker node fix packs can be applied by updating or reloading the worker node in classic infrastructure, or replacing the worker node in VPC infrastructure. Review the following change logs for your cluster version.
 
 :   Version 1.29 change log
+
+## June 2025
+{: #containers-jun25}
 
 ### 23 June 2025
 {: #containers-june2325}
@@ -2210,8 +2229,6 @@ Ingress ALB cluster add-on patch updates.
 :   Version 1.29 change log
 :   Version 1.28 change log
 
-
-
 ### 17 March 2025
 {: #containers-17march25}
 {: release-note}
@@ -2269,7 +2286,8 @@ Migrating from the Observability plug-in to {{site.data.keyword.logs_full_notm}}
 Istio add-on patch updates.
 :   For the latest patch information, see the [change log](/docs/containers?topic=containers-cl-add-ons-istio).
 
-
+## February 2025
+{: #containers-feb25}
 
 ### 26 February 2025
 {: #containers-26february25}
@@ -2298,7 +2316,6 @@ Ingress ALB cluster add-on patch updates.
 :   Master fix packs are applied automatically over the course of several days. You can choose to use the [`ibmcloud ks cluster master update`](/docs/containers?topic=containers-kubernetes-service-cli#cluster-master-update-cli) command yourself without waiting for the update automation to apply the patch. Review the following change logs for your cluster version.
 
 :   Version 1.29 change log
-
 
 ### 17 February 2025
 {: #containers-feb1725}
@@ -2384,7 +2401,6 @@ Istio add-on patch updates.
 :   Version 1.29 change log
 :   Version 1.28 change log
 
-
 ### 13 January 2025
 {: #containers-jan1325}
 {: release-note}
@@ -2458,7 +2474,6 @@ Storage Operator cluster add-on patch update.
 :   Version 1.29 change log
 :   Version 1.28 change log
 
-
 ### 03 December 2024
 {: #containers-dec0324}
 {: release-note}
@@ -2467,6 +2482,9 @@ Istio add-on patch updates.
 :   For the latest patch information, see the [change log](/docs/containers?topic=containers-cl-add-ons-istio).
 Ingress ALB cluster add-on patch updates.
 :   For more information, see the [change log](/docs/containers?topic=containers-cl-ingress-alb).
+
+## November 2024
+{: #containers-nov24}
 
 ### 21 November 2024
 {: #containers-nov2124}
@@ -2522,7 +2540,6 @@ CLI version `1.0.673` is available.
 :   Version 1.29 change log
 :   Version 1.28 change log
 
-
 ### 07 November 2024
 {: #containers-nov0724}
 {: release-note}
@@ -2539,7 +2556,6 @@ New! A new tutorial is available for {{site.data.keyword.containerlong_notm}} th
 
 :   Version 1.29 change log
 :   Version 1.28 change log
-
 
 ## October 2024
 {: #containers-oct24}
@@ -2665,7 +2681,6 @@ New! The {{site.data.keyword.cos_full_notm}} cluster add-on is available in Beta
 :   Version 1.29 change log
 :   Version 1.28 change log
 
-
 ### 24 September 2024
 {: #containers-sep2424}
 {: release-note}
@@ -2748,7 +2763,8 @@ CLI version `1.0.657` is available.
 :   Version 1.28 change log
 :   Version 1.27 change log
 
-
+## August 2024
+{: #containers-aug24}
 
 ### 29 August 2024
 {: #containers-aug2924}
@@ -2767,7 +2783,6 @@ CLI version `1.0.657` is available.
 :   Version 1.29 change log
 :   Version 1.28 change log
 :   Version 1.27 change log
-
 
 ### 27 August 2024
 {: #containers-27august24}
@@ -2792,7 +2807,6 @@ Storage Operator cluster add-on patch update.
 :   Version 1.29 change log
 :   Version 1.28 change log
 :   Version 1.27 change log
-
 
 ### 23 August 2024
 {: #containers-aug2324}
@@ -2980,8 +2994,6 @@ Istio add-on versions `1.22.1` is available.
 Istio add-on versions `1.21.3` and `1.20.7` are available.
 :   For more information, see the [change log](/docs/containers?topic=containers-cl-add-ons-istio).
 
-
-
 ### 17 June 2024
 {: #containers-june1724}
 {: release-note}
@@ -3017,7 +3029,6 @@ ALB OAuth Proxy add-on patch updates.
 {{site.data.keyword.containerlong_notm}} version 1.26 is no longer supported.
 :   Update your cluster to at least version 1.27 as soon as possible.
 
-
 ## May 2024
 {: #containers-may24}
 
@@ -3027,8 +3038,6 @@ ALB OAuth Proxy add-on patch updates.
 
 Ingress ALB updates are available for {{site.data.keyword.containerlong_notm}}.
 :   Version 1.6.4 is no longer supported. For more information, see the [change log](/docs/containers?topic=containers-cl-ingress-alb).
-
-
 
 ### 29 May 2024
 {: #containers-may2924}
@@ -3060,7 +3069,6 @@ Managing outbound traffic protection in new version 1.30 VPC clusters.
 :   1.28
 :   1.27
 
-
 ### 23 May 2024
 {: #containers-may2324}
 {: release-note}
@@ -3072,7 +3080,6 @@ Managing outbound traffic protection in new version 1.30 VPC clusters.
 :   1.28
 :   1.27
 :   1.26
-
 
 ### 10 May 2024
 {: #containers-may1024}
@@ -3110,7 +3117,6 @@ ALB OAuth Proxy add-on patch updates.
 :   1.27
 :   1.26
 
-
 ### 05 May 2024
 {: #containers-may0524}
 {: release-note}
@@ -3124,10 +3130,6 @@ ALB OAuth Proxy add-on patch updates.
 
 {{site.data.keyword.containerlong_notm}} CLI version `1.0.618` is available.
 :   For more information, see [Updating the CLI](/docs/containers?topic=containers-cli-update) and the [CLI change log](/docs/containers?topic=containers-cs_cli_changelog).
-
-
-
-
 
 ## April 2024
 {: #containers-apr24}
@@ -3179,7 +3181,6 @@ Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}
 :   1.28
 :   1.27
 :   1.26
-
 
 ### 03 April 2024
 {: #containers-apr0324}
@@ -3251,7 +3252,6 @@ Worker node fix packs are available for {{site.data.keyword.containerlong_notm}}
 
 Version 1.29 is the default version for {{site.data.keyword.containerlong_notm}}.
 :   For a complete list of available versions, see the [version information](/docs/containers?topic=containers-cs_versions).
-
 
 ### 08 March 2024
 {: #containers-mar0824}
