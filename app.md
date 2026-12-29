@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-11-10"
+lastupdated: "2026-12-29"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, node.js, js, java, .net, go, flask, react, python, swift, rails, ruby, spring boot, angular
@@ -22,7 +22,7 @@ subcollection: containers
 # Developing apps
 {: #app}
 
-Build and deploy your app workload to a {{site.data.keyword.containerlong}} cluster by creating Kubernetes resource configurations. You can run stateless, stateful, and data-processing apps in any language.
+Build and deploy your app workload to an {{site.data.keyword.containerlong}} cluster by creating Kubernetes resource configurations. You can run stateless, stateful, and data-processing apps in any language.
 {: shortdesc}
 
 ## Specifying your app requirements in your YAML file

@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2023, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: containers, {{site.data.keyword.containerlong_notm}}, firewall, rules, security group, 1.30, networking, secure by default, outbound traffic protection
@@ -173,7 +173,7 @@ You can add inbound rules to the `kube-vpegw-<vpcID>` security group, for exampl
 Running `ibmcloud ks security-group reset` deletes all rules in the security group, including any rules that you added, and restores only the default {{site.data.keyword.containerlong_notm}} rules.
 {: important}
 
-If your VPC contains VSIs or other resources that need access to shared cloud service endpoints (such as `icr.io` or `s3.direct`) before any cluster is provisioned, you can create the `kube-vpegw-<vpcID>` security group and the shared VPE gateways yourself. When a {{site.data.keyword.containerlong_notm}} cluster is later provisioned in the VPC, it finds the existing security group and reuses it, and adds a new inbound rule for the new cluster's worker security group.
+If your VPC contains VSIs or other resources that need access to shared cloud service endpoints (such as `icr.io` or `s3.direct`) before any cluster is provisioned, you can create the `kube-vpegw-<vpcID>` security group and the shared VPE gateways yourself. When an {{site.data.keyword.containerlong_notm}} cluster is later provisioned in the VPC, it finds the existing security group and reuses it, and adds a new inbound rule for the new cluster's worker security group.
 
 When you create a shared VPE gateway yourself, attach the `kube-vpegw-<vpcID>` security group to it. {{site.data.keyword.containerlong_notm}} does not automatically attach its security group to gateways that it did not create.
 {: note}

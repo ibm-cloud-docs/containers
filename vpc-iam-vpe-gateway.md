@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-29"
 
 keywords: VPE gateway, IAM, virtual private endpoint, private.iam.cloud.ibm.com, DNS, VPC, gateway, security group, network ACL, Calico
 
@@ -18,7 +18,7 @@ subcollection: containers
 
 [Virtual Private Cloud]{: tag-vpc}
 
-On or after December 7, 2026, {{site.data.keyword.containerlong_notm}} automatically creates a Virtual Private Endpoint (VPE) Gateway for {{site.data.keyword.iamshort}} (IAM) in every VPC that contains a {{site.data.keyword.containerlong_notm}} cluster. After this gateway is created, `private.iam.cloud.ibm.com` resolves to VPE Gateway IP addresses in your cluster worker subnets instead of the IBM Cloud private service endpoint range. Depending on how your environment is configured, this change might break applications that make IAM calls to `private.iam.cloud.ibm.com`.
+On or after December 7, 2026, {{site.data.keyword.containerlong_notm}} automatically creates a Virtual Private Endpoint (VPE) Gateway for {{site.data.keyword.iamshort}} (IAM) in every VPC that contains an {{site.data.keyword.containerlong_notm}} cluster. After this gateway is created, `private.iam.cloud.ibm.com` resolves to VPE Gateway IP addresses in your cluster worker subnets instead of the IBM Cloud private service endpoint range. Depending on how your environment is configured, this change might break applications that make IAM calls to `private.iam.cloud.ibm.com`.
 {: shortdesc}
 
 ## Why is {{site.data.keyword.containerlong_notm}} adding an IAM VPE Gateway?
@@ -31,7 +31,7 @@ VPE Gateways are already created for services that {{site.data.keyword.container
 
 Most environments are not affected. You might be affected if any of the following situations apply:
 
-- You run an application on a VSI or other machine in your VPC — outside of a {{site.data.keyword.containerlong_notm}} cluster — that makes IAM calls to `private.iam.cloud.ibm.com`. After the gateway is created, traffic from that machine is likely blocked by the default security group rules on the new VPE Gateway.
+- You run an application on a VSI or other machine in your VPC — outside of an {{site.data.keyword.containerlong_notm}} cluster — that makes IAM calls to `private.iam.cloud.ibm.com`. After the gateway is created, traffic from that machine is likely blocked by the default security group rules on the new VPE Gateway.
 - You customized network ACLs on any VPC subnets and restrict traffic between subnets. The new VPE Gateway IPs are allocated from your cluster worker subnets, and your ACL rules might block traffic to them.
 - You have Kubernetes or Calico network policies that allow egress traffic to the IBM Cloud private service endpoint range (`166.8.0.0/14`) but do not explicitly allow egress to your VPC subnets. Because the VPE Gateway IPs come from your VPC subnets rather than the `166.8.0.0/14` range, those policies block the traffic.
 

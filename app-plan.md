@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, deploy, app, containers
@@ -21,7 +21,7 @@ subcollection: containers
 # Planning app deployments
 {: #plan_deploy}
 
-Understand the key decisions you need to make — such as workload type, access method, and resource requirements — before you deploy an app to a {{site.data.keyword.containerlong_notm}} cluster.
+Understand the key decisions you need to make — such as workload type, access method, and resource requirements — before you deploy an app to an {{site.data.keyword.containerlong_notm}} cluster.
 {: shortdesc}
 
 ## Moving workloads to {{site.data.keyword.containerlong_notm}}
