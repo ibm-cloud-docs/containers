@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2024, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: containers, rclone, migrate, cloud object storage, cos migration, cross account migration, object storage transfer, backup cos
@@ -50,7 +50,7 @@ In Account 1, you must have the following.
 
 In Account 2, the destination account to migrate to, you must have the following.
 
-* A {{site.data.keyword.containerlong_notm}} cluster.
+* An {{site.data.keyword.containerlong_notm}} cluster.
 
 * The [COS plug-in installed in your cluster](/docs/containers?topic=containers-storage_cos_install).
 
