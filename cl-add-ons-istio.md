@@ -3,7 +3,7 @@
 copyright:
   years: 2024, 2026
 
-lastupdated: "2026-12-14"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, Istio
@@ -281,13 +281,6 @@ Review the version history for Istio.
 
 - Resolves the following CVEs: [CVE-2025-32463](https://nvd.nist.gov/vuln/detail/cve-2025-32463){: external}, [CVE-2025-32988](https://nvd.nist.gov/vuln/detail/cve-2025-32988){: external}, [CVE-2025-47268](https://nvd.nist.gov/vuln/detail/cve-2025-47268){: external}, [CVE-2025-5372](https://nvd.nist.gov/vuln/detail/cve-2025-5372){: external}, [CVE-2025-6297](https://nvd.nist.gov/vuln/detail/cve-2025-6297){: external}, [CVE-2025-32989](https://nvd.nist.gov/vuln/detail/cve-2025-32989){: external}, [CVE-2025-4878](https://nvd.nist.gov/vuln/detail/cve-2025-4878){: external}, [CVE-2025-5351](https://nvd.nist.gov/vuln/detail/cve-2025-5351){: external}, [CVE-2025-5987](https://nvd.nist.gov/vuln/detail/cve-2025-5987){: external}, [CVE-2025-4877](https://nvd.nist.gov/vuln/detail/cve-2025-4877){: external}, [CVE-2025-48964](https://nvd.nist.gov/vuln/detail/cve-2025-48964){: external}, [CVE-2025-32990](https://nvd.nist.gov/vuln/detail/cve-2025-32990){: external}, [CVE-2025-9230](https://nvd.nist.gov/vuln/detail/cve-2025-9230){: external}, [CVE-2025-32462](https://nvd.nist.gov/vuln/detail/cve-2025-32462){: external}, [CVE-2025-5318](https://nvd.nist.gov/vuln/detail/cve-2025-5318){: external}, [CVE-2025-40909](https://nvd.nist.gov/vuln/detail/cve-2025-40909){: external}, [CVE-2025-5702](https://nvd.nist.gov/vuln/detail/cve-2025-5702){: external}, [CVE-2024-10963](https://nvd.nist.gov/vuln/detail/cve-2024-10963){: external}, [CVE-2024-8058](https://nvd.nist.gov/vuln/detail/cve-2024-8058){: external}, and [CVE-2024-6395](https://nvd.nist.gov/vuln/detail/cve-2024-6395){: external}.
 - Updates in this version: See the Istio release notes for [Istio 1.26.0](https://istio.io/latest/news/releases/1.26.x/announcing-1.26/){: external}, [Istio 1.26.1](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.1/){: external}, [Istio 1.26.2](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.2/){: external}, [Istio 1.26.3](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.3/){: external}, [Istio 1.26.4](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.4/){: external}, [Istio 1.26.5](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.5/){: external} and [Istio 1.26.6](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.6/){: external}.
-
-
-### 21 January 2025, Version 1.26 - 1.26.8
-{: #cl-add-ons-istio-1268}
-
-- Resolves the following CVEs: [CVE-2025-8114](https://nvd.nist.gov/vuln/detail/cve-2025-8114){: external}.
-- Updates in this version: See the Istio release notes for [Istio 1.26.7](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.7/){: external} and [Istio 1.26.8](https://istio.io/latest/news/releases/1.26.x/announcing-1.26.8/){: external}.
 
 
 ## Unsupported: Version 1.25

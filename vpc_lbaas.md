@@ -2,7 +2,7 @@
 
 copyright: 
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, containers, app protocol, application protocol
@@ -104,13 +104,13 @@ The following diagram illustrates how a user accesses an app from the internet t
 3. If app instances are deployed to multiple worker nodes in the cluster, the load balancer routes the requests between the app pods on various worker nodes. Additionally, if you have a multizone cluster, the VPC ALB routes requests to worker nodes across all subnets and zones in your cluster.
 
 ## Setting up a Network Load Balancer for VPC
-{: #setup_vpc_nlb}
+{: #vpc_lbaas_setup_vpc_nlb}
 
-Expose your app to the public or to the private network by setting up a [public](#setup_vpc_nlb_pub) or [private](#setup_vpc_nlb_priv) Kubernetes `LoadBalancer` service in each zone of your VPC cluster. Then, you can optionally [register the VPC NLB with a DNS record and TLS certificate](#vpc_nlb_dns__). VPC NLBs support both the TCP and UDP protocol types. 
+Expose your app to the public or to the private network by setting up a [public](#vpc_lbaas_setup_vpc_nlb_pub) or [private](#vpc_lbaas_setup_vpc_nlb_priv) Kubernetes `LoadBalancer` service in each zone of your VPC cluster. Then, you can optionally [register the VPC NLB with a DNS record and TLS certificate](#vpc_nlb_dns__). VPC NLBs support both the TCP and UDP protocol types. 
 {: shortdesc}
 
 ## Setting up a public VPC NLB
-{: #setup_vpc_nlb_pub}
+{: #vpc_lbaas_setup_vpc_nlb_pub}
 
 Expose your app to public network traffic by setting up a Kubernetes `LoadBalancer` service in each zone of your cluster. When you create the Kubernetes `LoadBalancer` service, a public Network Load Balancer for VPC (VPC NLB) that routes requests to your app is automatically created for you in your VPC outside of your cluster.
 {: shortdesc}
@@ -403,7 +403,7 @@ Create an NLB that uses a port range by using the following example. The selecto
 
 
 ### Setting up a private VPC NLB
-{: #setup_vpc_nlb_priv}
+{: #vpc_lbaas_setup_vpc_nlb_priv}
 
 Expose your app to private network traffic by setting up a Kubernetes `LoadBalancer` service in each zone of your cluster. When you create the Kubernetes `LoadBalancer` service, a private Network Load Balancer for VPC (VPC NLB) that routes requests to your app is automatically created for you in your VPC outside of your cluster.
 {: shortdesc}
@@ -629,12 +629,12 @@ To enable your app to receive private network requests,
 VPC NLBs provide static external IP addresses through which you can access your app. To register an SSL certificate for your app domain to support HTTPS, you can create an IBM-provided subdomain or bring your own custom domain.
 {: shortdesc}
 
-For example, say that you have a multizone cluster, and run replicas of your app on worker nodes in each zone of your cluster. You [create one VPC NLB](#setup_vpc_nlb) per zone to expose the app replicas. Then, you can register the external IP addresses provided by each VPC NLB with one DNS entry.
+For example, say that you have a multizone cluster, and run replicas of your app on worker nodes in each zone of your cluster. You [create one VPC NLB](#vpc_lbaas_setup_vpc_nlb) per zone to expose the app replicas. Then, you can register the external IP addresses provided by each VPC NLB with one DNS entry.
 
 After you create a DNS subdomain for VPC NLBs, you can't use `nlb-dns health-monitor` commands to create a custom health check. Instead, the default VPC health check is used. For more information, see the [VPC documentation](/docs/vpc?topic=vpc-nlb-health-checks).
 {: note}
 
-- [Create one VPC NLB](#setup_vpc_nlb) per zone for your app. Ensure that you define an HTTPS port in your Kubernetes `LoadBalancer` service that configures the VPC NLB.
+- [Create one VPC NLB](#vpc_lbaas_setup_vpc_nlb) per zone for your app. Ensure that you define an HTTPS port in your Kubernetes `LoadBalancer` service that configures the VPC NLB.
 - To use the SSL certificate to access your app via HTTPS, your app must be able to terminate TLS connections.
 
 To register VPC NLB IP addresses with a DNS subdomain,
@@ -761,7 +761,7 @@ To enable your app to receive public or private requests,
     :   **Optional**. Include a unique name to make your VPC load balancer persistent. Persistent VPC load balancers are not deleted when the cluster they belong to is deleted. For more information, see [Persistent VPC load balancers](#vpc_lb_persist).
 
     `service.kubernetes.io/ibm-load-balancer-cloud-provider-enable-features: "proxy-protocol"`
-    :   **Optional**: Enable the PROXY protocol. The load balancer passes client connection information, including the client IP address, the proxy server IP address, and both port numbers, in request headers to your back-end app. Note that your back-end app must be configured to accept the PROXY protocol. For example, you can configure an NGINX app to accept the PROXY protocol by following [these steps](https://docs.nginx.com/nginx/admin-guide/load-balancer/using-proxy-protocol/){: external}.
+    :   **Optional**: Enable the PROXY protocol. The load balancer passes client connection information, including the client IP address, the proxy server IP address, and both port numbers, in request headers to your back-end app. Note that your back-end app must be configured to accept the PROXY protocol. For example, you can configure an NGINX app to accept the PROXY protocol by following [these steps](https://docs.f5.com/nginx/admin-guide/load-balancer/using-proxy-protocol/){: external}.
 
     `service.kubernetes.io/ibm-load-balancer-cloud-provider-ip-type`
     :   Annotation to specify a service that accepts public or private requests. If you don't include this annotation, a public `LoadBalancer` is created.
@@ -1193,7 +1193,7 @@ After you have created a VPC NLB, you can not reconfigure the listening subnet i
     ```
     {: pre}
 
-1. Update the Kubernetes `LoadBalancer` service definition file with the subnet or zone changes you want to implement. Do not change the name of the `LoadBalancer` service. For details on specifying subnets or zones for network load balancers, see [Setting up a Network Load Balancer for VPC](/docs/containers?topic=containers-vpc-lbaas#setup_vpc_nlb).
+1. Update the Kubernetes `LoadBalancer` service definition file with the subnet or zone changes you want to implement. Do not change the name of the `LoadBalancer` service. For details on specifying subnets or zones for network load balancers, see [Setting up a Network Load Balancer for VPC](/docs/containers?topic=containers-vpc-lbaas#vpc_lbaas_setup_vpc_nlb).
 
 1. Apply the new `LoadBalancer` definition file.
 

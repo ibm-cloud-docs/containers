@@ -1,24 +1,4 @@
 keyword:
-  kubernetes_122_deprecated: 'True'
-  kubernetes_122_release_date: 29 September 2021
-  kubernetes_122_unsupported_certainty: tentative
-  kubernetes_122_unsupported_date: 18 January 2023
-  kubernetes_123_deprecated: 'True'
-  kubernetes_123_release_date: 09 February 2022
-  kubernetes_123_unsupported_certainty: tentative
-  kubernetes_123_unsupported_date: 08 May 2023
-  kubernetes_124_deprecated: 'True'
-  kubernetes_124_release_date: 09 June 2022
-  kubernetes_124_unsupported_certainty: tentative
-  kubernetes_124_unsupported_date: 14 December 2023
-  kubernetes_125_deprecated: 'True'
-  kubernetes_125_release_date: 06 October 2022
-  kubernetes_125_unsupported_certainty: tentative
-  kubernetes_125_unsupported_date: 31 January 2024
-  kubernetes_126_deprecated: 'True'
-  kubernetes_126_release_date: 01 February 2023
-  kubernetes_126_unsupported_certainty: tentative
-  kubernetes_126_unsupported_date: 31 May 2024
   kubernetes_127_deprecated: 'True'
   kubernetes_127_release_date: 24 May 2023
   kubernetes_127_unsupported_certainty: tentative

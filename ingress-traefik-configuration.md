@@ -3,7 +3,7 @@
 copyright:
   years: 2026
 
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-29"
 
 keywords: kubernetes, traefik, ingress controller
 
@@ -1058,6 +1058,6 @@ Traefik ALBs write a JSON-format access log entry for every request that they pr
 {: #traefik-ingress-customization-related}
 
 - [Traefik documentation](https://doc.traefik.io/traefik/){: external}
-- [Traefik Middleware reference](https://doc.traefik.io/traefik/middlewares/overview/){: external}
+- [Traefik Middleware reference](https://doc.traefik.io/traefik/reference/routing-configuration/http/middlewares/overview/){: external}
 - [Traefik CRD reference](https://doc.traefik.io/traefik/reference/install-configuration/providers/kubernetes/kubernetes-crd/){: external}
 - [{{site.data.keyword.appid_full_notm}} documentation](/docs/appid?topic=appid-getting-started)

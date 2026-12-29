@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: kubernetes, infrastructure, rbac, policy, http2, quota, limitations, caveats, app protocol, application protocol
@@ -51,7 +51,7 @@ To view quota limits on cluster-related resources in your {{site.data.keyword.cl
 | Load balancers | Although the Kubernetes [SCTP protocol](https://kubernetes.io/docs/concepts/services-networking/service/#sctp){: external} is generally available in the Kubernetes community release, creating load balancers that use this protocol is not supported in {{site.data.keyword.containerlong_notm}} clusters. |
 | Operating system | Worker nodes must run one of the supported operating systems. You can't create a cluster with worker nodes that run different types of operating systems. For more information, see the [Kubernetes version information](/docs/containers?topic=containers-cs_versions). For Ubuntu 24 worker nodes, `cgroup` v1 is not supported (`cgroup` v2 is enabled by default), and the `/tmp` directory is mounted with `nosuid`, `noexec`, and `nodev` options. |
 | Pod instances | You can run 110 pods per worker node. If you have worker nodes with 11 CPU cores or more, you can support 10 pods per core, up to a limit of 250 pods per worker node. The number of pods includes `kube-system` and `ibm-system` pods that run on the worker node. For improved performance, consider limiting the number of pods that you run per compute core so that you don't overuse the worker node. For example, on a worker node with a `b3c.4x16` flavor, you might run 10 pods per core that use no more than 75% of the worker node total capacity. |
-| Trusted profiles | After a [trusted profile](/docs/containers?topic=containers-trusted-profile) is configured for your cluster or resource group, reverting to using an API key is not supported. Trusted profile verification scope is currently limited to the `kube-system` namespace. |
+| Trusted profiles | After a [trusted profile](/docs/containers?topic=containers-configure-trusted-profile) is configured for your cluster or resource group, reverting to using an API key is not supported. Trusted profile verification scope is currently limited to the `kube-system` namespace. |
 | Worker node quota | A maximum 500 worker nodes for any accounts created before 01 January 2024. For accounts created on or after that date, the maximum quota is 200 after a period of lower quotas. Quotas apply per cluster [infrastructure provider](/docs/containers?topic=containers-overview#what-compute-infra-is-offered). If you need more of the resource, [contact IBM Support](/docs/support?topic=support-using-avatar). In the support case, include the new quota limit for the region and infrastructure provider that you want.. To list quotas run, `ibmcloud ks quota ls`. |
 | Worker pool size | You must always have a minimum of 1 node in your cluster. Because of the worker node quota, you are limited in the number of worker pools per cluster and number of worker nodes per worker pool. For example, with the default worker node quota of 500 per region, you might have up to 500 worker pools of 1 worker node each in a region with only 1 cluster. Or, you might have 1 worker pool with up to 500 worker nodes in a region with only 1 cluster. |
 | Number of worker nodes | Clusters can have a maximum of 500 worker nodes. |

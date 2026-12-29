@@ -4105,7 +4105,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [Deploying a workload](/docs/containers?topic=containers-deploy_app#gpu-workload)
 
-* [Installing self-managed NVIDIA GPU drivers](/docs/containers?topic=containers-deploy_app#gpu-migrate-136)
+* [Installing self-managed NVIDIA GPU drivers](/docs/containers?topic=containers-deploy_app#app-gpu-migrate-136)
 
 [Installing NVIDIA GPU drivers on Kubernetes 1.36 and later](/docs/containers?topic=containers-gpu-migrate-136#gpu-migrate-136)
 
@@ -4293,13 +4293,13 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [Application Load Balancer for VPC](/docs/containers?topic=containers-vpc-lbaas#lb_vpc)
 
-* [Setting up a Network Load Balancer for VPC](/docs/containers?topic=containers-vpc-lbaas#setup_vpc_nlb)
+* [Setting up a Network Load Balancer for VPC](/docs/containers?topic=containers-vpc-lbaas#vpc_lbaas_setup_vpc_nlb)
 
-* [Setting up a public VPC NLB](/docs/containers?topic=containers-vpc-lbaas#setup_vpc_nlb_pub)
+* [Setting up a public VPC NLB](/docs/containers?topic=containers-vpc-lbaas#vpc_lbaas_setup_vpc_nlb_pub)
 
     * [Setting up an NLB using port range](/docs/containers?topic=containers-vpc-lbaas#nlb-setup-portrange)
 
-    * [Setting up a private VPC NLB](/docs/containers?topic=containers-vpc-lbaas#setup_vpc_nlb_priv)
+    * [Setting up a private VPC NLB](/docs/containers?topic=containers-vpc-lbaas#vpc_lbaas_setup_vpc_nlb_priv)
 
     * [Registering a DNS record and TLS certificate](/docs/containers?topic=containers-vpc-lbaas#vpc_nlb_dns__)
 
@@ -4677,13 +4677,13 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [Deleting an Ingress domain secret](/docs/containers?topic=containers-ingress-domains&interface=cli#ingress-domain-manage-secrets-rm)
 
-[Isolating Ingress resources to edge worker nodes](/docs/containers?topic=containers-edge#edge)
+[Isolating Ingress resources to edge worker nodes](/docs/containers?topic=containers-edge-traefik#edge-traefik)
 
-* [Before you begin](/docs/containers?topic=containers-edge#edge-prereqs)
+* [Before you begin](/docs/containers?topic=containers-edge-traefik#edge-prereqs)
 
-* [Isolating workloads to edge worker nodes](/docs/containers?topic=containers-edge#edge-isolate)
+* [Isolating workloads to edge worker nodes](/docs/containers?topic=containers-edge-traefik#edge-isolate)
 
-* [Next steps](/docs/containers?topic=containers-edge#next)
+* [Next steps](/docs/containers?topic=containers-edge-traefik#next)
 
 [Customizing ALB routing](/docs/containers?topic=containers-traefik-ingress-customization#traefik-ingress-customization)
 
@@ -6673,7 +6673,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [`ibmcloud ks help`](/docs/containers?topic=containers-kubernetes-service-cli#help-cli)
 
-* [Api commands](/docs/containers?topic=containers-kubernetes-service-cli#api-cli)
+* [Api commands](/docs/containers?topic=containers-kubernetes-service-cli#api-commands-cli)
 
     * [`ibmcloud ks api`](/docs/containers?topic=containers-kubernetes-service-cli#api-cli)
 
@@ -7135,7 +7135,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks kms instance ls`](/docs/containers?topic=containers-kubernetes-service-cli#kms-instance-ls-cli)
 
-* [Locations commands](/docs/containers?topic=containers-kubernetes-service-cli#locations-cli)
+* [Locations commands](/docs/containers?topic=containers-kubernetes-service-cli#locations-commands-cli)
 
     * [`ibmcloud ks locations`](/docs/containers?topic=containers-kubernetes-service-cli#locations-cli)
 
@@ -7173,7 +7173,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks logging refresh`](/docs/containers?topic=containers-kubernetes-service-cli#logging-refresh-cli)
 
-* [Messages commands](/docs/containers?topic=containers-kubernetes-service-cli#messages-cli)
+* [Messages commands](/docs/containers?topic=containers-kubernetes-service-cli#messages-commands-cli)
 
     * [`ibmcloud ks messages`](/docs/containers?topic=containers-kubernetes-service-cli#messages-cli)
 
@@ -7261,11 +7261,11 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks storage volume ls`](/docs/containers?topic=containers-kubernetes-service-cli#storage-volume-ls-cli)
 
-* [Subnets commands](/docs/containers?topic=containers-kubernetes-service-cli#subnets-cli)
+* [Subnets commands](/docs/containers?topic=containers-kubernetes-service-cli#subnets-commands-cli)
 
     * [`ibmcloud ks subnets`](/docs/containers?topic=containers-kubernetes-service-cli#subnets-cli)
 
-* [Versions commands](/docs/containers?topic=containers-kubernetes-service-cli#versions-cli)
+* [Versions commands](/docs/containers?topic=containers-kubernetes-service-cli#versions-commands-cli)
 
     * [`ibmcloud ks versions`](/docs/containers?topic=containers-kubernetes-service-cli#versions-cli)
 
@@ -7309,7 +7309,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks vpc secure-by-default help`](/docs/containers?topic=containers-kubernetes-service-cli#vpc-secure-by-default-help-cli)
 
-* [Webhook-create commands](/docs/containers?topic=containers-kubernetes-service-cli#webhook-create-cli)
+* [Webhook-create commands](/docs/containers?topic=containers-kubernetes-service-cli#webhook-create-commands-cli)
 
     * [`ibmcloud ks webhook-create`](/docs/containers?topic=containers-kubernetes-service-cli#webhook-create-cli)
 
@@ -7608,7 +7608,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [RemoveVirtualNetworkInterfaceFromNodePayload](/docs/containers?topic=containers-cs-graphql-api#removevirtualnetworkinterfacefromnodepayload)
 
-    * [ResourceGroup](/docs/containers?topic=containers-cs-graphql-api#resourcegroup)
+    * [ResourceGroup](/docs/containers?topic=containers-cs-graphql-api#object-resourcegroup)
 
     * [SatelliteConnector](/docs/containers?topic=containers-cs-graphql-api#satelliteconnector)
 
@@ -7686,7 +7686,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [NetworkAttachment](/docs/containers?topic=containers-cs-graphql-api#networkattachment)
 
-    * [Node](/docs/containers?topic=containers-cs-graphql-api#node)
+    * [Node](/docs/containers?topic=containers-cs-graphql-api#interface-node)
 
     * [VirtualNetworkInterface](/docs/containers?topic=containers-cs-graphql-api#virtualnetworkinterface)
 
@@ -7824,8 +7824,6 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
     * [21 January 2026, Version 1.26 - 1.26.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1268)
 
     * [15 December 2025, Version 1.26 - 1.26.6](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1266)
-
-    * [21 January 2025, Version 1.26 - 1.26.8](/docs/containers?topic=containers-cl-add-ons-istio#cl-add-ons-istio-1268)
 
 * [Unsupported: Version 1.25](/docs/containers?topic=containers-cl-add-ons-istio#v125)
 
@@ -8161,7 +8159,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [28 September 2026, Version 5.2 - v5.2.62_371105267](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267)
 
-    * [23 September 2026, Version 5.2 - v5.2.62_371105267](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267)
+    * [23 September 2026, Version 5.2 - v5.2.62_371105267](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267-sep23)
 
     * [16 September 2026, Version 5.2 - v5.2.61_369265005](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5261_369265005)
 
@@ -8223,7 +8221,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [28 September 2026, Version 5.1 - v5.1.62_371311380](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380)
 
-    * [23 September 2026, Version 5.1 - v5.1.62_371311380](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380)
+    * [23 September 2026, Version 5.1 - v5.1.62_371311380](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380-sep23)
 
     * [16 September 2026, Version 5.1 - v5.1.61_369264966](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5161_369264966)
 

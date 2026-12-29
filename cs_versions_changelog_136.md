@@ -3,7 +3,7 @@
 copyright:
   years: 2026, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, 1.36
@@ -112,7 +112,7 @@ Kubernetes v1.36.6
 
 
 Kubernetes Metrics Server v0.9.1
-:   See the [Kubernetes Metrics Server release notes](https://github.com/kubernetes-incubator/metrics-server/releases/tag/v0.9.1){: external}.
+:   See the [Kubernetes Metrics Server release notes](https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.9.1){: external}.
 
 
 Portieris admission controller v0.16.1
@@ -306,7 +306,7 @@ The following list shows the components that are in the master fix pack 1.36.5_1
 {: shortdesc}
 
 Aqua Security kube-bench v0.16.0
-:   See the [Aqua Security kube-bench release notes](https://github.com/aquasecurity/kube-bench/releases/tag/vv0.16.0){: external}.
+:   See the [Aqua Security kube-bench release notes](https://github.com/aquasecurity/kube-bench/releases/tag/v0.16.0){: external}.
 
 
 Calico v3.31.7
@@ -649,3 +649,4 @@ HAProxy 119de539a7da3c92449b38e1531722802988e50c
 
 GPU Device Plug-in and Installer 0e6e6f89d8902362ba15eaa41555820f61257069
 :   Resolves the following CVEs: [CVE-2026-45447](https://nvd.nist.gov/vuln/detail/cve-2026-45447){: external}, [CVE-2024-4741](https://nvd.nist.gov/vuln/detail/cve-2024-4741){: external}, [CVE-2024-34459](https://nvd.nist.gov/vuln/detail/cve-2024-34459){: external}, and [CVE-2026-4046](https://nvd.nist.gov/vuln/detail/cve-2026-4046){: external}.
+ernal}.

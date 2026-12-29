@@ -1348,7 +1348,7 @@ Response payload for removing a VNI from a node.
 
 
 ### ResourceGroup
-{: #resourcegroup}
+{: #object-resourcegroup}
 
 A ResourceGroup is a way for you to organize your account resources in customizable groupings so that you can quickly assign users access to multiple resources at a time.
 {: shortdesc}
@@ -1905,7 +1905,7 @@ Represents a network interface attachment to a node.
 
 
 ### Node
-{: #node}
+{: #interface-node}
 
 Fetches an object given its ID.
 {: shortdesc}

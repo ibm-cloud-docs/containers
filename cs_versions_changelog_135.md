@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-12-17"
+lastupdated: "2026-12-29"
 
 
 keywords: change log, version history, 1.35
@@ -310,7 +310,7 @@ The following list shows the components that are in the master fix pack 1.35.9_1
 {: shortdesc}
 
 Aqua Security kube-bench v0.16.0
-:   See the [Aqua Security kube-bench release notes](https://github.com/aquasecurity/kube-bench/releases/tag/vv0.16.0){: external}.
+:   See the [Aqua Security kube-bench release notes](https://github.com/aquasecurity/kube-bench/releases/tag/v0.16.0){: external}.
 
 
 Calico v3.31.7
@@ -816,7 +816,7 @@ The following list shows the components that are in the master fix pack 1.35.5_1
 {: shortdesc}
 
 Calico v3.30.7
-:   See the [Calico release notes](https://docs.tigera.io/calico/3.30/release-notes/#calico-open-source-3307-bug-fix-release){: external}.
+:   See the [Calico release notes](https://archive-os-3-30.netlify.app/calico/3.30/release-notes/#calico-open-source-3307-bug-fix-release){: external}.
 
 
 etcd v3.5.29
@@ -914,7 +914,7 @@ The following list shows the components that are in the master fix pack 1.35.4_1
 {: shortdesc}
 
 Calico v3.30.7
-:   See the [Calico release notes](https://docs.tigera.io/calico/3.30/release-notes/#calico-open-source-3307-bug-fix-release){: external}.
+:   See the [Calico release notes](https://archive-os-3-30.netlify.app/calico/3.30/release-notes/#calico-open-source-3307-bug-fix-release){: external}.
 
 
 etcd v3.5.29
