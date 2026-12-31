@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-29"
+lastupdated: "2026-12-31"
 
 
 keywords: containers
@@ -6187,7 +6187,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.37](/docs/containers?topic=containers-changelog_137#137_components)
 
-* [14 December 2026, Worker node fix pack 1.37.2_1524](/docs/containers?topic=containers-changelog_137#cl-boms-1372_1524_W)
+* [28 December 2026, Worker node fix pack 1.37.2_1524](/docs/containers?topic=containers-changelog_137#cl-boms-1372_1524_W)
 
 * [10 December 2026, Master fix pack 1.37.2_1522](/docs/containers?topic=containers-changelog_137#cl-boms_master-1372_1522_M)
 
@@ -6264,7 +6264,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.36](/docs/containers?topic=containers-changelog_136#136_components)
 
-* [14 December 2026, Worker node fix pack 1.36.6_1545](/docs/containers?topic=containers-changelog_136#cl-boms-1366_1545_W)
+* [28 December 2026, Worker node fix pack 1.36.6_1545](/docs/containers?topic=containers-changelog_136#cl-boms-1366_1545_W)
 
 * [10 December 2026, Master fix pack 1.36.6_1543](/docs/containers?topic=containers-changelog_136#cl-boms_master-1366_1543_M)
 
@@ -6363,7 +6363,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.35](/docs/containers?topic=containers-changelog_135#135_components)
 
-* [14 December 2026, Worker node fix pack 1.35.10_1554](/docs/containers?topic=containers-changelog_135#cl-boms-13510_1554_W)
+* [28 December 2026, Worker node fix pack 1.35.10_1554](/docs/containers?topic=containers-changelog_135#cl-boms-13510_1554_W)
 
 * [10 December 2026, Master fix pack 1.35.10_1552](/docs/containers?topic=containers-changelog_135#cl-boms_master-13510_1552_M)
 
@@ -6486,7 +6486,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [Version 1.34](/docs/containers?topic=containers-changelog_134#134_components)
 
-* [14 December 2026, Worker node fix pack 1.34.13_1576](/docs/containers?topic=containers-changelog_134#cl-boms-13413_1576_W)
+* [28 December 2026, Worker node fix pack 1.34.13_1576](/docs/containers?topic=containers-changelog_134#cl-boms-13413_1576_W)
 
 * [10 December 2026, Master fix pack 1.34.13_1574](/docs/containers?topic=containers-changelog_134#cl-boms_master-13413_1574_M)
 
@@ -6673,7 +6673,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
 * [`ibmcloud ks help`](/docs/containers?topic=containers-kubernetes-service-cli#help-cli)
 
-* [Api commands](/docs/containers?topic=containers-kubernetes-service-cli#api-commands-cli)
+* [Api commands](/docs/containers?topic=containers-kubernetes-service-cli#api-cli)
 
     * [`ibmcloud ks api`](/docs/containers?topic=containers-kubernetes-service-cli#api-cli)
 
@@ -7135,7 +7135,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks kms instance ls`](/docs/containers?topic=containers-kubernetes-service-cli#kms-instance-ls-cli)
 
-* [Locations commands](/docs/containers?topic=containers-kubernetes-service-cli#locations-commands-cli)
+* [Locations commands](/docs/containers?topic=containers-kubernetes-service-cli#locations-cli)
 
     * [`ibmcloud ks locations`](/docs/containers?topic=containers-kubernetes-service-cli#locations-cli)
 
@@ -7173,7 +7173,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks logging refresh`](/docs/containers?topic=containers-kubernetes-service-cli#logging-refresh-cli)
 
-* [Messages commands](/docs/containers?topic=containers-kubernetes-service-cli#messages-commands-cli)
+* [Messages commands](/docs/containers?topic=containers-kubernetes-service-cli#messages-cli)
 
     * [`ibmcloud ks messages`](/docs/containers?topic=containers-kubernetes-service-cli#messages-cli)
 
@@ -7261,11 +7261,11 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks storage volume ls`](/docs/containers?topic=containers-kubernetes-service-cli#storage-volume-ls-cli)
 
-* [Subnets commands](/docs/containers?topic=containers-kubernetes-service-cli#subnets-commands-cli)
+* [Subnets commands](/docs/containers?topic=containers-kubernetes-service-cli#subnets-cli)
 
     * [`ibmcloud ks subnets`](/docs/containers?topic=containers-kubernetes-service-cli#subnets-cli)
 
-* [Versions commands](/docs/containers?topic=containers-kubernetes-service-cli#versions-commands-cli)
+* [Versions commands](/docs/containers?topic=containers-kubernetes-service-cli#versions-cli)
 
     * [`ibmcloud ks versions`](/docs/containers?topic=containers-kubernetes-service-cli#versions-cli)
 
@@ -7309,7 +7309,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [`ibmcloud ks vpc secure-by-default help`](/docs/containers?topic=containers-kubernetes-service-cli#vpc-secure-by-default-help-cli)
 
-* [Webhook-create commands](/docs/containers?topic=containers-kubernetes-service-cli#webhook-create-commands-cli)
+* [Webhook-create commands](/docs/containers?topic=containers-kubernetes-service-cli#webhook-create-cli)
 
     * [`ibmcloud ks webhook-create`](/docs/containers?topic=containers-kubernetes-service-cli#webhook-create-cli)
 
@@ -7608,7 +7608,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [RemoveVirtualNetworkInterfaceFromNodePayload](/docs/containers?topic=containers-cs-graphql-api#removevirtualnetworkinterfacefromnodepayload)
 
-    * [ResourceGroup](/docs/containers?topic=containers-cs-graphql-api#object-resourcegroup)
+    * [ResourceGroup](/docs/containers?topic=containers-cs-graphql-api#resourcegroup)
 
     * [SatelliteConnector](/docs/containers?topic=containers-cs-graphql-api#satelliteconnector)
 
@@ -7686,7 +7686,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [NetworkAttachment](/docs/containers?topic=containers-cs-graphql-api#networkattachment)
 
-    * [Node](/docs/containers?topic=containers-cs-graphql-api#interface-node)
+    * [Node](/docs/containers?topic=containers-cs-graphql-api#node)
 
     * [VirtualNetworkInterface](/docs/containers?topic=containers-cs-graphql-api#virtualnetworkinterface)
 
@@ -8159,7 +8159,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [28 September 2026, Version 5.2 - v5.2.62_371105267](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267)
 
-    * [23 September 2026, Version 5.2 - v5.2.62_371105267](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267-sep23)
+    * [23 September 2026, Version 5.2 - v5.2.62_371105267](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5262_371105267)
 
     * [16 September 2026, Version 5.2 - v5.2.61_369265005](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5261_369265005)
 
@@ -8221,7 +8221,7 @@ Browse the site map for {{site.data.keyword.containerlong_notm}} documentation t
 
     * [28 September 2026, Version 5.1 - v5.1.62_371311380](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380)
 
-    * [23 September 2026, Version 5.1 - v5.1.62_371311380](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380-sep23)
+    * [23 September 2026, Version 5.1 - v5.1.62_371311380](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5162_371311380)
 
     * [16 September 2026, Version 5.1 - v5.1.61_369264966](/docs/containers?topic=containers-cl-add-ons-vpc-block-csi-driver#cl-add-ons-vpc-block-csi-driver-v5161_369264966)
 
