@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-12-29"
+lastupdated: "2026-12-31"
 
 keywords: containers, openshift, cli reference, kubernetes cli, {{site.data.keyword.containerlong_notm}}
 
@@ -73,7 +73,7 @@ ibmcloud ks help [COMMAND]
 
 
 ## Api commands
-{: #api-commands-cli}
+{: #api-cli}
 
 View the current API endpoint.
 
@@ -7826,7 +7826,7 @@ ibmcloud ks kms instance ls
 
 
 ## Locations commands
-{: #locations-commands-cli}
+{: #locations-cli}
 
 List supported IBM Cloud Kubernetes Service locations.
 
@@ -8553,7 +8553,7 @@ ibmcloud ks logging refresh --cluster CLUSTER
 
 
 ## Messages commands
-{: #messages-commands-cli}
+{: #messages-cli}
 
 View the current user messages.
 
@@ -9896,7 +9896,7 @@ ibmcloud ks storage volume ls
 
 
 ## Subnets commands
-{: #subnets-commands-cli}
+{: #subnets-cli}
 
 List available portable subnets in your IBM Cloud infrastructure account.
 
@@ -9945,7 +9945,7 @@ ibmcloud ks subnets --provider PROVIDER
 
 
 ## Versions commands
-{: #versions-commands-cli}
+{: #versions-cli}
 
 List all the container platform versions that are available for IBM Cloud Kubernetes Service clusters.
 
@@ -10550,7 +10550,7 @@ ibmcloud ks vpc secure-by-default help
 
 
 ## Webhook-create commands
-{: #webhook-create-commands-cli}
+{: #webhook-create-cli}
 
 Register a webhook in a cluster.
 

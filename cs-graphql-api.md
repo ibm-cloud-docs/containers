@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2026
-lastupdated: "2026-12-29"
+lastupdated: "2026-12-31"
 
 keywords: containers, kubernetes, satellite, graphql, api, reference
 
@@ -1348,7 +1348,7 @@ Response payload for removing a VNI from a node.
 
 
 ### ResourceGroup
-{: #object-resourcegroup}
+{: #resourcegroup}
 
 A ResourceGroup is a way for you to organize your account resources in customizable groupings so that you can quickly assign users access to multiple resources at a time.
 {: shortdesc}
@@ -1905,7 +1905,7 @@ Represents a network interface attachment to a node.
 
 
 ### Node
-{: #interface-node}
+{: #node}
 
 Fetches an object given its ID.
 {: shortdesc}
