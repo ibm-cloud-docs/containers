@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-12-02"
+lastupdated: "2026-12-31"
 
 keywords: containers, classic, vpc, migrate, replatform, api key, IAM, permissions, access policies, prerequisites
 
@@ -129,8 +129,7 @@ The API key owner must have the following access for all migration operations.
 | IAM Access Management | `iam-access-management` | **Editor**. The **Administrator** role is required to grant the **Administrator** role on a target service. | Reading and creating access policies and authorization policies. |
 | Context-based restrictions | `context-based-restrictions` | **Editor** or **Administrator** | Reading and creating context-based restriction rules and network zones. |
 | Tagging and Search | `ghost-tags` and `global-search-tagging` | **Editor** | Searching resources and attaching user tags and access tags. |
-| {{site.data.keyword.cloud_notm}} Backup and Recovery Service (BRS) | `backup-recovery` | **Manager** | Backup connector, data source registration, protection groups, backup, and restore. |
-| Resource Controller on BRS | `resource-controller` | **Viewer** | Reading the BRS resource instance (`GET /v2/resource_instances/{id}`). |
+| {{site.data.keyword.cloud_notm}} Backup and Recovery Service (BRS) | `backup-recovery` | **Viewer** platform role and **Manager** serivce role | Get BRS instance, Connector, data source, protection group, backup, restore. |
 | {{site.data.keyword.secrets-manager_full_notm}} | `secrets-manager` | **Reader** | Ingress secrets: registering and linking {{site.data.keyword.secrets-manager_short}} instances. {{site.data.keyword.containerlong_notm}} performs these operations. |
 | Resource group | Resource group access policy | **Viewer**, on the cluster's resource group and the BRS resource group | Accessing resources in those resource groups. |
 {: caption="Access that the API key owner requires for migration" caption-side="bottom"}
